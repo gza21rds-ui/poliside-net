@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-027",
+    "title": "名刺交換・駅頭のあと有権者はどこを見る？QRコードから公式HPへつなぐ「初見3秒」のWeb導線設計",
+    "slug": "first-three-seconds-web-funnel-from-business-cards",
+    "category": "発信",
+    "lead": "駅頭や名刺交換のあと、興味を持った有権者がスマホでQRコードを読み取った瞬間に「3秒で離脱」されるのを防ぐWeb導線設計を解説。スマホ最適化、ファーストビューの3大要素、PoliSideによる高転換率サイトの作り方をまとめました。",
+    "polidash_note": "名刺やポスターのQRコードから流入した有権者を確実に陣営のファン・支援者へ育てるWeb導線設計。",
+    "polistep_note": "日々の街頭活動や名刺配布で配った枚数を無駄にしない、QRコード着地ページの最適化ノウハウ。",
+    "published_at": "2026-11-29T09:00:00+09:00",
+    "thumbnail": "/images/insight/first-three-seconds-web-funnel-from-business-cards.jpg",
+    "static_url": "/insight/posts/first-three-seconds-web-funnel-from-business-cards",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-026",
     "title": "「SNSでバズったのに落選？」ネットの数字と現場の票の決定的な違い｜地方議会選で本当に追うべき指標",
     "slug": "social-media-buzz-vs-actual-votes-in-local-elections",

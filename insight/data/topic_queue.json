@@ -456,8 +456,8 @@
     "primary_product": "PoliSide",
     "aeo_question": "駅頭や街頭、集会で名刺やチラシを受け取った有権者が、QRコードを読み取って公式HPを開いた瞬間に離脱しないためのWeb導線はどう設計すべきですか？",
     "thumbnail": "/images/insight/first-three-seconds-web-funnel-from-business-cards.jpg",
-    "status": "pending",
-    "published_at": null
+    "status": "published",
+    "published_at": "2026-11-29T09:00:00+09:00"
   },
   {
     "id": "topic-028",
