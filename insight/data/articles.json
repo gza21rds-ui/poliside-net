@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-028",
+    "title": "陣営の身内だけでチラシやHPを作ってはいけない理由｜有権者目線を取り戻す「思考の壁打ち」の重要性",
+    "slug": "why-campaign-insiders-cannot-see-voters-perspective",
+    "category": "考え方",
+    "lead": "陣営の家族や古参スタッフが集まって「これで候補者らしさが出ている！」と大絶賛したチラシが、有権者には全く響かない理由を解説。身内の認知バイアスから脱却し、第三者との「思考の壁打ち（PoliSide伴走サポート）」で言葉を磨く重要性をまとめました。",
+    "polidash_note": "陣営内の独りよがりな判断を防ぎ、有権者目線のポスター・Web戦略を構築するための第三者視点活用法。",
+    "polistep_note": "地域回りの現場で得た「初見の住民の反応」を客観的にフィードバックし、政策を磨き直す思考プロセス。",
+    "published_at": "2026-11-30T09:00:00+09:00",
+    "thumbnail": "/images/insight/why-campaign-insiders-cannot-see-voters-perspective.jpg",
+    "static_url": "/insight/posts/why-campaign-insiders-cannot-see-voters-perspective",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-027",
     "title": "名刺交換・駅頭のあと有権者はどこを見る？QRコードから公式HPへつなぐ「初見3秒」のWeb導線設計",
     "slug": "first-three-seconds-web-funnel-from-business-cards",
