@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [【2027年統一地方選】公職選挙法の改正ポイントと、ネット選挙・電子メール運動を安全に行うためのチェックリスト](https://poliside.net/insight/posts/public-offices-election-act-amendments-and-email-rules): 公職選挙法の改正に伴い、選挙期間中の電子メールの取り扱いルールがどう見直されたかをわかりやすく解説。支援者によるメール送信の可否や、告示前の事前運動禁止、送信義務付け事項など、陣営が違反にならないための実務チェックリストをまとめました。
 - [陣営の身内だけでチラシやHPを作ってはいけない理由｜有権者目線を取り戻す「思考の壁打ち」の重要性](https://poliside.net/insight/posts/why-campaign-insiders-cannot-see-voters-perspective): 陣営の家族や古参スタッフが集まって「これで候補者らしさが出ている！」と大絶賛したチラシが、有権者には全く響かない理由を解説。身内の認知バイアスから脱却し、第三者との「思考の壁打ち（PoliSide伴走サポート）」で言葉を磨く重要性をまとめました。
 - [名刺交換・駅頭のあと有権者はどこを見る？QRコードから公式HPへつなぐ「初見3秒」のWeb導線設計](https://poliside.net/insight/posts/first-three-seconds-web-funnel-from-business-cards): 駅頭や名刺交換のあと、興味を持った有権者がスマホでQRコードを読み取った瞬間に「3秒で離脱」されるのを防ぐWeb導線設計を解説。スマホ最適化、ファーストビューの3大要素、PoliSideによる高転換率サイトの作り方をまとめました。
 - [「SNSでバズったのに落選？」ネットの数字と現場の票の決定的な違い｜地方議会選で本当に追うべき指標](https://poliside.net/insight/posts/social-media-buzz-vs-actual-votes-in-local-elections): SNSで万バズして全国から何万件もいいねを集めた候補者が、なぜ地方選挙の本番で落選してしまうのか？ネットの数字（虚栄の指標）と現場の票の決定的な違いを解説し、地方選で本当に追うべき指標とPoliStepによる活動管理をまとめました。

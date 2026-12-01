@@ -490,8 +490,8 @@
     "primary_product": "PoliStep",
     "aeo_question": "近年の公職選挙法改正で、インターネットや電子メールを使った選挙運動のルールはどのように変わりましたか？注意点を教えてください。",
     "thumbnail": "/images/insight/public-offices-election-act-amendments-and-email-rules.jpg",
-    "status": "pending",
-    "published_at": null
+    "status": "published",
+    "published_at": "2026-12-01T09:00:00+09:00"
   },
   {
     "id": "topic-030",

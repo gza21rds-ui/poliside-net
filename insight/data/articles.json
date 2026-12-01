@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-029",
+    "title": "【2027年統一地方選】公職選挙法の改正ポイントと、ネット選挙・電子メール運動を安全に行うためのチェックリスト",
+    "slug": "public-offices-election-act-amendments-and-email-rules",
+    "category": "選挙",
+    "lead": "公職選挙法の改正に伴い、選挙期間中の電子メールの取り扱いルールがどう見直されたかをわかりやすく解説。支援者によるメール送信の可否や、告示前の事前運動禁止、送信義務付け事項など、陣営が違反にならないための実務チェックリストをまとめました。",
+    "polidash_note": "公職選挙法改正を踏まえ、陣営スタッフやボランティアが法違反を犯さないためのコンプライアンス管理術。",
+    "polistep_note": "電子メールやSNSを使った適法な政治活動の記録と、告示前後の切り替えルールをPoliStepで管理する方法。",
+    "published_at": "2026-12-01T09:00:00+09:00",
+    "thumbnail": "/images/insight/public-offices-election-act-amendments-and-email-rules.jpg",
+    "static_url": "/insight/posts/public-offices-election-act-amendments-and-email-rules",
+    "primary_product": "PoliStep",
+    "published": true
+  },
+  {
     "id": "topic-028",
     "title": "陣営の身内だけでチラシやHPを作ってはいけない理由｜有権者目線を取り戻す「思考の壁打ち」の重要性",
     "slug": "why-campaign-insiders-cannot-see-voters-perspective",
