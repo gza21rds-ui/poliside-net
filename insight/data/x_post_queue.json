@@ -22,11 +22,11 @@
       "reply": "▼ 選挙ポスター作成・掲示管理の無料アプリ徹底比較\nhttps://polidash.jp/guides/free-election-poster-apps-comparison?utm_source=x&utm_medium=organic_social&utm_campaign=day3_poster_apps&utm_content=reply_link"
     },
     {
-      "id": "day4_filing_docs",
-      "label": "Day 4｜立候補の事前審査・届出書類チェックリスト",
-      "product": "PoliSide",
-      "parent": "初立候補で焦る「選管の事前審査」で不備が起きやすい書類5選。\n\n1.供託証明書（法務局は余裕をもって）\n2.選挙公報原稿（枠線・文字規定が厳格）\n3.事務所届・出納責任者届\n4.公費負担の契約・確認書類\n5.通称認定申請書\n\n告示日に慌てない事前審査チェックリストはリプ欄👇",
-      "reply": "▼ 立候補の事前審査・届出書類チェックリスト\nhttps://poliside.net/insight/posts/election-filing-documents-pre-examination-checklist?utm_source=x&utm_medium=organic_social&utm_campaign=day4_filing_docs&utm_content=reply_link"
+      "id": "day4_polistep_simulator",
+      "label": "Day 4｜【無料ツール】地方選挙 活動ノルマ＆費用シミュレーター",
+      "product": "PoliStep",
+      "parent": "「1日何件動けば間に合う？供託金はいくら？」\n\n選挙規模と残日数を選ぶだけで、1日の必要活動件数・平日/土日配分・供託金・自己資金の目安が10秒で出る無料シミュレーターを作りました。\n\n登録不要・完全0円。2027年統一地方選の逆算にも使えます👇",
+      "reply": "▼ 地方選挙 活動ノルマ＆費用・供託金シミュレーター（登録不要・無料）\nhttps://polistep.jp/simulator?utm_source=x&utm_medium=organic_social&utm_campaign=day4_polistep_simulator&utm_content=reply_link"
     },
     {
       "id": "day5_station_log",
@@ -36,11 +36,11 @@
       "reply": "▼ 朝の駅立ちの活動記録と効果測定ガイド\nhttps://polistep.jp/guides/station-speech-log-and-effect-tracking?utm_source=x&utm_medium=organic_social&utm_campaign=day5_station_log&utm_content=reply_link"
     },
     {
-      "id": "day6_poster_day1",
-      "label": "Day 6｜少人数陣営の告示日ポスター貼り vs 外注比較",
-      "product": "PoliDash",
-      "parent": "「ポスター貼り外注は15〜35万円。でも少人数で貼り切れる？」\n\n掲示板120箇所なら4名（自転車2＋車2人組）でも14:30に完遂可能。\n鍵は前日までの3つ：\n①選管リストをAIルート化\n②LINEで登録不要URL配布\n③9:15番号確定で一斉開始\n\n外注比較＆当日タイムラインはリプ欄👇",
-      "reply": "▼ 少人数陣営の告示日ポスター貼りタイムスケジュール＆外注比較\nhttps://polidash.jp/guides/small-team-poster-day1-schedule-vs-outsourcing?utm_source=x&utm_medium=organic_social&utm_campaign=day6_poster_day1&utm_content=reply_link"
+      "id": "day6_polistep_group_reg",
+      "label": "Day 6｜政治団体設立届の出し方（最小2名体制）",
+      "product": "PoliStep",
+      "parent": "「大掛かりな後援会組織を作らないと政治活動できない」は誤解です。\n\n無所属新人が適法に活動開始する最短ルートは：\n①代表・会計の最小2名で選管へ政治団体設立届\n②政策3本柱を決めて即、駅立ち＆地域対話へ\n③スマホ地図（PoliStep・0円）で行動量を可視化\n\n手順はリプ欄👇",
+      "reply": "▼ 政治団体設立届の出し方完全ガイド（PoliStep）\nhttps://polistep.jp/guides/political-group-registration-steps-for-beginners?utm_source=x&utm_medium=organic_social&utm_campaign=day6_polistep_group_reg&utm_content=reply_link"
     },
     {
       "id": "day7_6month_budget",
@@ -51,6 +51,20 @@
     }
   ],
   "sister_guides": [
+    {
+      "id": "polistep:simulator",
+      "product": "PoliStep",
+      "title": "地方選挙 活動ノルマ＆費用・供託金シミュレーター【無料・登録不要】",
+      "lead": "選挙の種類と残り日数を選ぶだけで、1日あたりの必要活動件数・供託金・自己資金目安・無料DXによるコスト削減額を10秒で自動逆算できる登録不要の無料ツール。",
+      "url": "https://polistep.jp/simulator"
+    },
+    {
+      "id": "polistep:political-group-registration-steps-for-beginners",
+      "product": "PoliStep",
+      "title": "政治団体設立届の出し方完全ガイド｜無所属新人が最小2名体制で適法に活動開始する手順",
+      "lead": "無所属新人が最小2名体制（代表・会計）で選管へ政治団体設立届を提出し、適法に駅立ちや地域対話をスタートするための手順とチェックリストを解説します。",
+      "url": "https://polistep.jp/guides/political-group-registration-steps-for-beginners"
+    },
     {
       "id": "polistep:door-to-door-activity-map-dx",
       "product": "PoliStep",

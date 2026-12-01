@@ -124,12 +124,38 @@ def generate_post_with_gemini(item: dict) -> str:
     return trim_to_x_weight(body)
 
 
+def fetch_remote_polistep_guides() -> list:
+    """Fetch latest auto-published PoliStep guides from GitHub main branch so newly generated guides are promoted automatically."""
+    url = "https://raw.githubusercontent.com/gza21rds-ui/polistep/main/src/data/polistepGuides.json"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "PoliSideXNotifier/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        out = []
+        for g in data:
+            slug = g.get("slug")
+            if not slug:
+                continue
+            out.append({
+                "id": f"polistep:{slug}",
+                "product": "PoliStep",
+                "title": g.get("title", ""),
+                "lead": g.get("description", ""),
+                "url": f"https://polistep.jp/guides/{slug}",
+                "published_at": g.get("published_at", "2026-12-01") + "T09:00:00+09:00",
+            })
+        return out
+    except Exception as exc:
+        print(f"[INFO] Remote PoliStep guides fetch skipped ({exc}); using local queue.")
+        return []
+
+
 def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
     sent_map = {}
     for h in history:
         sent_map[h["id"]] = h.get("sent_at", "")
 
-    # 1. Initial curated 7-day sequence first
+    # 1. Initial curated 7-day sequence first (PoliStep-heavy from Day 4 onwards)
     for entry in queue_data.get("initial_week", []):
         if entry["id"] not in sent_map:
             return {
@@ -141,13 +167,37 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
                 "source": "initial_week",
             }
 
-    # 2. Build full evergreen + newly published pool (PoliSide + PoliStep + PoliDash)
-    pool = []
+    # 2. Build PoliStep-first pool (80% PoliStep = 4 of every 5 days, 20% PoliSide/PoliDash)
+    polistep_pool = []
+    other_pool = []
+    seen_ps = set()
+
+    for g in fetch_remote_polistep_guides():
+        if g["id"] not in seen_ps:
+            polistep_pool.append(g)
+            seen_ps.add(g["id"])
+
+    for g in queue_data.get("sister_guides", []):
+        item = {
+            "id": g["id"],
+            "product": g.get("product", "PoliSide"),
+            "title": g["title"],
+            "lead": g.get("lead", ""),
+            "url": g["url"],
+            "published_at": "2026-12-01T00:00:00+09:00",
+        }
+        if item["product"] == "PoliStep":
+            if item["id"] not in seen_ps:
+                polistep_pool.append(item)
+                seen_ps.add(item["id"])
+        else:
+            other_pool.append(item)
+
     for art in articles:
         slug = art.get("slug")
         if not slug:
             continue
-        pool.append({
+        other_pool.append({
             "id": f"poliside:{slug}",
             "product": art.get("primary_product", "PoliSide"),
             "title": art["title"],
@@ -155,25 +205,18 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
             "url": f"https://poliside.net/insight/posts/{slug}",
             "published_at": art.get("published_at", ""),
         })
-    for g in queue_data.get("sister_guides", []):
-        pool.append({
-            "id": g["id"],
-            "product": g.get("product", "PoliSide"),
-            "title": g["title"],
-            "lead": g.get("lead", ""),
-            "url": g["url"],
-            "published_at": "2026-11-28T00:00:00+09:00",
-        })
 
-    # Prioritize unseen articles (newest published_at first)
-    unseen = [p for p in pool if p["id"] not in sent_map]
+    # Target 80% PoliStep ratio: 4 out of every 5 auto-rotation posts promote PoliStep
+    is_other_slot = (len(history) % 5 == 4) and len(other_pool) > 0
+    active_pool = other_pool if is_other_slot else (polistep_pool or other_pool)
+
+    unseen = [p for p in active_pool if p["id"] not in sent_map]
     if unseen:
         unseen.sort(key=lambda x: x.get("published_at", ""), reverse=True)
         chosen = unseen[0]
     else:
-        # Rotate oldest sent item
-        pool.sort(key=lambda x: sent_map.get(x["id"], ""))
-        chosen = pool[0]
+        active_pool.sort(key=lambda x: sent_map.get(x["id"], ""))
+        chosen = active_pool[0]
 
     parent_text = generate_post_with_gemini(chosen)
     short_title = chosen["title"].split("｜")[0].strip()
@@ -188,7 +231,7 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
         "product": chosen["product"],
         "parent": parent_text,
         "reply": reply_text,
-        "source": "auto_rotation",
+        "source": "auto_rotation_polistep_first",
     }
 
 
