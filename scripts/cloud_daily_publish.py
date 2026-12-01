@@ -59,7 +59,11 @@ def resolve_or_generate_thumbnail(topic):
         except Exception as exc:
             print(f"[WARN] Thumbnail generation skipped/failed ({exc}); falling back to topic thumbnail.")
 
-    return topic.get("thumbnail", "/images/insight/political_mindset.jpg")
+    fallback = topic.get("thumbnail", "/images/insight/political_mindset.jpg")
+    fallback_abs = os.path.join(BASE_DIR, fallback.lstrip("/"))
+    if os.path.exists(fallback_abs):
+        return fallback
+    return "/images/insight/political_mindset.jpg"
 
 
 def build_fallback_article(topic, published_at):
