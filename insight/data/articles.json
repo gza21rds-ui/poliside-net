@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-030",
+    "title": "「検索されずに要約だけで判断される」ゼロクリック時代に選ばれる地方議員のWeb・SNS発信術",
+    "slug": "zero-click-marketing-for-local-politicians",
+    "category": "発信",
+    "lead": "有権者がWebサイトのリンクをクリックせず、検索結果のAI要約（AI Overview）やSNSのタイムラインの見出しだけで判断を完結させる「ゼロクリック時代」。この変化に対応し、1行で政策と人柄を伝える発信術と公式HPの最適化法を解説します。",
+    "polidash_note": "有権者が瞬時に判断するゼロクリック時代に、ポスターやWebで一瞬で伝わる見出し設計のコツ。",
+    "polistep_note": "PoliStepで生成する日報画像を使って、タイムラインをスクロールする有権者の目を止めるゼロクリック発信術。",
+    "published_at": "2026-12-03T09:00:00+09:00",
+    "thumbnail": "/images/insight/zero-click-marketing-for-local-politicians.jpg",
+    "static_url": "/insight/posts/zero-click-marketing-for-local-politicians",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-029",
     "title": "【2027年統一地方選】公職選挙法の改正ポイントと、ネット選挙・電子メール運動を安全に行うためのチェックリスト",
     "slug": "public-offices-election-act-amendments-and-email-rules",
