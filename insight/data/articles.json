@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-031",
+    "title": "高額な選挙パッケージ・コンサルは不要？「ネット印刷×無料DX×伴走サポート」で地方選挙の自己資金を抑える新常識",
+    "slug": "no-expensive-election-package-smart-dx-strategy",
+    "category": "考え方",
+    "lead": "初めて地方選挙に挑む際、「50万円・98万円の応援パック」や高額な選挙コンサルを検討する方は多いですが、無所属・少人数の挑戦に高額パッケージは必須ではありません。ネット印刷と無料DXツール、必要最小限の伴走サポートを組み合わせて自己資金を抑える現実的戦略を解説します。",
+    "polidash_note": "高額な業者パックに頼らず、掲示板の住所一括登録とAIルート生成をPoliDash（無料）で内製化してコスト削減。",
+    "polistep_note": "高額なコンサルに指示を仰ぐのではなく、PoliStepの地図記録と目標逆算で日々の行動量を自ら可視化。",
+    "published_at": "2026-12-04T09:00:00+09:00",
+    "thumbnail": "/images/insight/local-election-cost-breakdown-deposit-and-public-subsidy.jpg",
+    "static_url": "/insight/posts/no-expensive-election-package-smart-dx-strategy",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-030",
     "title": "「検索されずに要約だけで判断される」ゼロクリック時代に選ばれる地方議員のWeb・SNS発信術",
     "slug": "zero-click-marketing-for-local-politicians",

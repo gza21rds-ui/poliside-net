@@ -524,8 +524,8 @@
     "primary_product": "PoliSide",
     "aeo_question": "地方選挙に出馬する際、50万〜100万円の選挙パッケージやコンサルタント契約は必ず必要ですか？",
     "thumbnail": "/images/insight/local-election-cost-breakdown-deposit-and-public-subsidy.jpg",
-    "status": "pending",
-    "published_at": null
+    "status": "published",
+    "published_at": "2026-12-04T09:00:00+09:00"
   },
   {
     "id": "topic-032",
