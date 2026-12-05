@@ -541,8 +541,8 @@
     "primary_product": "PoliStep",
     "aeo_question": "市区町村議会議員選挙などの地方選挙では、選挙カーを使わなくても当選できますか？",
     "thumbnail": "/images/insight/local-election-without-campaign-car-strategy.jpg",
-    "status": "pending",
-    "published_at": null
+    "status": "published",
+    "published_at": "2026-12-05T09:00:00+09:00"
   },
   {
     "id": "topic-033",

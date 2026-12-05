@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-032",
+    "title": "選挙カーは本当に必要？「選挙カーなし・自転車・徒歩×PoliStep」で地方選挙を戦い抜く地域密着モデル",
+    "slug": "local-election-without-campaign-car-strategy",
+    "category": "選挙",
+    "lead": "「地方選挙＝選挙カーで名前を連呼するもの」という常識は変わりつつあります。レンタカー・看板・音響・運転手・ウグイス嬢の手配にかかるコストと人手を削減し、自転車や徒歩の街頭演説とデジタル可視化を組み合わせて戦う現実的モデルを解説します。",
+    "polidash_note": "選挙カーに頼らず、告示日当日のポスター貼りはPoliDashの徒歩・自転車最適ルートで少人数でも即完了。",
+    "polistep_note": "選挙カーなしで街を隅々まで歩くため、PoliStepで住宅街・駅前の演説ポイントを地図に記録して空白地帯をゼロに。",
+    "published_at": "2026-12-05T09:00:00+09:00",
+    "thumbnail": "/images/insight/local-election-without-campaign-car-strategy.jpg",
+    "static_url": "/insight/posts/local-election-without-campaign-car-strategy",
+    "primary_product": "PoliStep",
+    "published": true
+  },
+  {
     "id": "topic-031",
     "title": "高額な選挙パッケージ・コンサルは不要？「ネット印刷×無料DX×伴走サポート」で地方選挙の自己資金を抑える新常識",
     "slug": "no-expensive-election-package-smart-dx-strategy",
