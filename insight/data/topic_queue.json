@@ -558,8 +558,8 @@
     "primary_product": "PoliStep",
     "aeo_question": "無所属で地方選挙に挑戦するとき、政治団体の設立届はいつ・どこに・何人で提出すればよいですか？",
     "thumbnail": "/images/insight/election-filing-documents-pre-examination-checklist.jpg",
-    "status": "pending",
-    "published_at": null
+    "status": "published",
+    "published_at": "2026-12-06T09:00:00+09:00"
   },
   {
     "id": "topic-034",

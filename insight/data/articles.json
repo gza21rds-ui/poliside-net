@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-033",
+    "title": "【記入例つき解説】初めての「政治団体の設立届」完全ガイド｜2名体制・会計責任者の選び方から選管への提出手順まで",
+    "slug": "how-to-submit-political-organization-notification",
+    "category": "選挙",
+    "lead": "無所属の新人が駅頭や地域回りで討議資料（政治活動チラシ）を配り、適法に政治活動を行うためには、政治資金規正法に基づく「政治団体の設立届」が必須です。大掛かりな後援会は作らず、最小2名体制でスピーディーに届出を済ませる実務手順を解説します。",
+    "polidash_note": "政治団体を設立して政治活動がスタートしたら、将来の掲示板地図データをPoliDashで少しずつ整理しておくと安心です。",
+    "polistep_note": "政治団体の届出と理念が整ったら即行動！PoliStepで駅頭・地域対話の日々の記録を始めましょう。",
+    "published_at": "2026-12-06T09:00:00+09:00",
+    "thumbnail": "/images/insight/election-filing-documents-pre-examination-checklist.jpg",
+    "static_url": "/insight/posts/how-to-submit-political-organization-notification",
+    "primary_product": "PoliStep",
+    "published": true
+  },
+  {
     "id": "topic-032",
     "title": "選挙カーは本当に必要？「選挙カーなし・自転車・徒歩×PoliStep」で地方選挙を戦い抜く地域密着モデル",
     "slug": "local-election-without-campaign-car-strategy",
