@@ -46,5 +46,11 @@
     "label": "PoliStep｜討議資料チラシのポスティング反応率を上げるエリア戦略",
     "sent_at": "2026-12-06T12:30:10.269938+09:00",
     "parent_weight": 276
+  },
+  {
+    "id": "polistep:two-shot-poster-rules-and-negotiation-tips",
+    "label": "PoliStep｜2連ポスターの公選法ルールと掲示交渉のコツ",
+    "sent_at": "2026-12-07T12:48:18.318836+09:00",
+    "parent_weight": 276
   }
 ]
