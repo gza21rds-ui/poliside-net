@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-035",
+    "title": "政治家ホームページは自作（WordPress・Wix）と制作会社・PoliSideどれが正解？費用と更新の落とし穴を比較",
+    "slug": "politician-website-comparison-diy-agency-poliside",
+    "category": "発信",
+    "lead": "「お金がないからWordPressやWixで自作しよう」「制作会社に30万円払えば安心か」——政治家・候補者のHP選びで多くの方が陥る落とし穴（更新停止・セキュリティ事故・高額追加費用）を徹底比較し、本当に成果が出る選び方を解説します。",
+    "polidash_note": "HPの費用を抑えられた分、告示日のポスター貼りもPoliDash（無料）で徹底的にコスト最適化できます。",
+    "polistep_note": "PoliStepの活動実績リンクや日報を、更新しやすい公式HP（PoliSide）へ即座に反映させる連携が効果的です。",
+    "published_at": "2026-12-08T09:00:00+09:00",
+    "thumbnail": "/images/insight/politician-website-creation-guide-cost-and-elements.jpg",
+    "static_url": "/insight/posts/politician-website-comparison-diy-agency-poliside",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-034",
     "title": "「2027年統一地方選挙」に無所属新人で挑む準備カレンダー｜会社員・子育て世代が今月から動くべき理由",
     "slug": "unified-local-elections-2027-preparation-calendar",

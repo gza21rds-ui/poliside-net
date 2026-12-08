@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [政治家ホームページは自作（WordPress・Wix）と制作会社・PoliSideどれが正解？費用と更新の落とし穴を比較](https://poliside.net/insight/posts/politician-website-comparison-diy-agency-poliside): 「お金がないからWordPressやWixで自作しよう」「制作会社に30万円払えば安心か」——政治家・候補者のHP選びで多くの方が陥る落とし穴（更新停止・セキュリティ事故・高額追加費用）を徹底比較し、本当に成果が出る選び方を解説します。
 - [「2027年統一地方選挙」に無所属新人で挑む準備カレンダー｜会社員・子育て世代が今月から動くべき理由](https://poliside.net/insight/posts/unified-local-elections-2027-preparation-calendar): 2027年春の統一地方選挙は、無所属・新人にとって最大のチャンスである一方、印刷会社・ポスター掲示・他候補との場所取りが全国同時に集中します。会社員や子育て世代が無理なく勝てる状態を作るための逆算準備カレンダーを解説します。
 - [【記入例つき解説】初めての「政治団体の設立届」完全ガイド｜2名体制・会計責任者の選び方から選管への提出手順まで](https://poliside.net/insight/posts/how-to-submit-political-organization-notification): 無所属の新人が駅頭や地域回りで討議資料（政治活動チラシ）を配り、適法に政治活動を行うためには、政治資金規正法に基づく「政治団体の設立届」が必須です。大掛かりな後援会は作らず、最小2名体制でスピーディーに届出を済ませる実務手順を解説します。
 - [選挙カーは本当に必要？「選挙カーなし・自転車・徒歩×PoliStep」で地方選挙を戦い抜く地域密着モデル](https://poliside.net/insight/posts/local-election-without-campaign-car-strategy): 「地方選挙＝選挙カーで名前を連呼するもの」という常識は変わりつつあります。レンタカー・看板・音響・運転手・ウグイス嬢の手配にかかるコストと人手を削減し、自転車や徒歩の街頭演説とデジタル可視化を組み合わせて戦う現実的モデルを解説します。
