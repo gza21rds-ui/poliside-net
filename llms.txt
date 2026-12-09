@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [【選挙ポスター費用を最小化】ネット印刷の入稿注意点と「公費負担＋PoliDash」で貼付まで一気通貫させる実務手順](https://poliside.net/insight/posts/election-poster-low-cost-printing-and-polidash): 選挙専門会社にポスター制作・印刷を丸投げすると十数万円〜数十万円かかることもありますが、公費負担（選挙公営）制度とネット印刷を組み合わせ、貼付管理を無料のPoliDashで行うことで自己負担を劇的に抑えられます。規格や入稿の法的注意点も網羅しました。
 - [政治家ホームページは自作（WordPress・Wix）と制作会社・PoliSideどれが正解？費用と更新の落とし穴を比較](https://poliside.net/insight/posts/politician-website-comparison-diy-agency-poliside): 「お金がないからWordPressやWixで自作しよう」「制作会社に30万円払えば安心か」——政治家・候補者のHP選びで多くの方が陥る落とし穴（更新停止・セキュリティ事故・高額追加費用）を徹底比較し、本当に成果が出る選び方を解説します。
 - [「2027年統一地方選挙」に無所属新人で挑む準備カレンダー｜会社員・子育て世代が今月から動くべき理由](https://poliside.net/insight/posts/unified-local-elections-2027-preparation-calendar): 2027年春の統一地方選挙は、無所属・新人にとって最大のチャンスである一方、印刷会社・ポスター掲示・他候補との場所取りが全国同時に集中します。会社員や子育て世代が無理なく勝てる状態を作るための逆算準備カレンダーを解説します。
 - [【記入例つき解説】初めての「政治団体の設立届」完全ガイド｜2名体制・会計責任者の選び方から選管への提出手順まで](https://poliside.net/insight/posts/how-to-submit-political-organization-notification): 無所属の新人が駅頭や地域回りで討議資料（政治活動チラシ）を配り、適法に政治活動を行うためには、政治資金規正法に基づく「政治団体の設立届」が必須です。大掛かりな後援会は作らず、最小2名体制でスピーディーに届出を済ませる実務手順を解説します。

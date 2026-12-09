@@ -609,8 +609,8 @@
     "primary_product": "PoliDash",
     "aeo_question": "選挙ポスターの印刷費用を安く抑えつつ、公費負担（選挙公営）の適用と告示日当日の貼り出しをスムーズに行うにはどうすればよいですか？",
     "thumbnail": "/images/insight/election-poster-board-mapping-and-volunteer-routing.jpg",
-    "status": "pending",
-    "published_at": null
+    "status": "published",
+    "published_at": "2026-12-09T09:00:00+09:00"
   },
   {
     "id": "topic-037",

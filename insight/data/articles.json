@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-036",
+    "title": "【選挙ポスター費用を最小化】ネット印刷の入稿注意点と「公費負担＋PoliDash」で貼付まで一気通貫させる実務手順",
+    "slug": "election-poster-low-cost-printing-and-polidash",
+    "category": "選挙",
+    "lead": "選挙専門会社にポスター制作・印刷を丸投げすると十数万円〜数十万円かかることもありますが、公費負担（選挙公営）制度とネット印刷を組み合わせ、貼付管理を無料のPoliDashで行うことで自己負担を劇的に抑えられます。規格や入稿の法的注意点も網羅しました。",
+    "polidash_note": "印刷費を最小化したあと、当日のポスター貼り作業をPoliDash（無料）で一括ルート化＆リアルタイム同期できます。",
+    "polistep_note": "選挙期間前の政治活動用ポスターの掲出場所管理にはPoliStepのマップ機能が活躍します。",
+    "published_at": "2026-12-09T09:00:00+09:00",
+    "thumbnail": "/images/insight/election-poster-board-mapping-and-volunteer-routing.jpg",
+    "static_url": "/insight/posts/election-poster-low-cost-printing-and-polidash",
+    "primary_product": "PoliDash",
+    "published": true
+  },
+  {
     "id": "topic-035",
     "title": "政治家ホームページは自作（WordPress・Wix）と制作会社・PoliSideどれが正解？費用と更新の落とし穴を比較",
     "slug": "politician-website-comparison-diy-agency-poliside",
