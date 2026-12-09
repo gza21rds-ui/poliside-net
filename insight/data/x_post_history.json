@@ -58,5 +58,11 @@
     "label": "PoliSide｜「2027年統一地方選挙」に無所属新人で挑む準備カレンダ",
     "sent_at": "2026-12-08T16:52:25.511871+09:00",
     "parent_weight": 276
+  },
+  {
+    "id": "polistep:local-election-deposit-and-forfeiture-line-guide",
+    "label": "PoliStep｜地方選挙の供託金と没収ラインの計算方法",
+    "sent_at": "2026-12-09T16:09:29.774378+09:00",
+    "parent_weight": 274
   }
 ]
