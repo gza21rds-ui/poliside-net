@@ -64,5 +64,11 @@
     "label": "PoliStep｜地方選挙の供託金と没収ラインの計算方法",
     "sent_at": "2026-12-09T16:09:29.774378+09:00",
     "parent_weight": 274
+  },
+  {
+    "id": "polistep:public-subsidy-election-car-poster-flyer-limits",
+    "label": "PoliStep｜選挙公営（公費負担）で無料になる項目と上限額の仕組み",
+    "sent_at": "2026-12-10T19:49:50.359560+09:00",
+    "parent_weight": 276
   }
 ]
