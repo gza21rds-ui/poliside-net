@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-037",
+    "title": "公営ポスター掲示板の管理はGoogleマイマップとPoliDashどっちが速い？告示日当日の進捗共有を徹底比較",
+    "slug": "election-poster-board-csv-google-maps-vs-polidash",
+    "category": "選挙",
+    "lead": "公営ポスター掲示板の管理はGoogleマイマップとPoliDashどっちが速い？告示日当日の進捗共有を徹底比較について、公職選挙法・政治資金規正法を厳格に遵守しながら若手候補者・地方議員が実践できる具体的なステップと、PoliSide・PoliDash・PoliStepの活用法をわかりやすく解説します。適法な政治活動のため選管への政治団体届出を最小限（代表・会計の2名）で済ませ、理念が整ったら即座に駅頭や個別訪問（地域対話）へ動き出す実践論を整理しました。",
+    "polidash_note": "【選挙実践解説】公営ポスター掲示板の管理はGoogleマイマップとPoliDasの要点と陣営オペレーション効率化の手順。",
+    "polistep_note": "【選挙実践解説】公営ポスター掲示板の管理はGoogleマイマップとPoliDasと日々のフィールド活動への活かし方。",
+    "published_at": "2026-12-10T09:00:00+09:00",
+    "thumbnail": "/images/insight/election-poster-management-route-optimization-polidash.jpg",
+    "static_url": "/insight/posts/election-poster-board-csv-google-maps-vs-polidash",
+    "primary_product": "PoliDash",
+    "published": true
+  },
+  {
     "id": "topic-036",
     "title": "【選挙ポスター費用を最小化】ネット印刷の入稿注意点と「公費負担＋PoliDash」で貼付まで一気通貫させる実務手順",
     "slug": "election-poster-low-cost-printing-and-polidash",

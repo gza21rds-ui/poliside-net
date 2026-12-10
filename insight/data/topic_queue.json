@@ -626,7 +626,8 @@
     "primary_product": "PoliDash",
     "aeo_question": "選挙の公営ポスター掲示板を管理する際、Googleマイマップと専用アプリ（PoliDash）ではどのような違いがありますか？",
     "thumbnail": "/images/insight/election-poster-management-route-optimization-polidash.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-10T09:00:00+09:00"
   },
   {
     "id": "topic-038",
