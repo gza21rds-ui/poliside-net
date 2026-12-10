@@ -42,7 +42,7 @@
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" as="style">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/style.css?v=20261113b">
+  <link rel="stylesheet" href="css/style.css?v=20261211">
 
   <!-- JSON-LD: WebSite / Organization / Service -->
   <script type="application/ld+json">
@@ -86,7 +86,13 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "初期制作パッケージ（HP構築＋政策言語化・相談）",
+          "name": "先着10名限定 初期HP制作費0円モニター（月額継続サポート＋ポスター印刷委託条件あり）",
+          "price": "0",
+          "priceCurrency": "JPY"
+        },
+        {
+          "@type": "Offer",
+          "name": "初期制作パッケージ（HP構築＋政策言語化・相談 / 通常価格）",
           "price": "50000",
           "priceCurrency": "JPY"
         },
@@ -163,8 +169,8 @@
             <i class="fas fa-arrow-right cta-btn__arrow"></i>
           </a>
           <div class="hero-cta-annotation">
-            <span class="badge-accent">初回0円</span>
-            <span>LINE追加後、簡単なアンケート回答で日程調整できます</span>
+            <span class="badge-accent">先着10名</span>
+            <span>初回相談無料・初期HP制作費0円モニター受付中（月額5,000円〜）</span>
           </div>
         </div>
       </div>
@@ -296,7 +302,7 @@
             <span class="hp-mockup-showcase__eyebrow"><i class="fas fa-desktop"></i> 候補者HP構築イメージ</span>
             <h3 class="hp-mockup-showcase__title">有権者が検索した瞬間に、<br>信頼と人柄が伝わる公式HP</h3>
             <p class="hp-mockup-showcase__desc">
-              初めての選挙だからこそ、政策や想いが一目でわかるスマホ最適化済みの公式サイトが必要です。初期費用5万円で最短公開まで伴走します。
+              初めての選挙だからこそ、政策や想いが一目でわかるスマホ最適化済みの公式サイトが必要です。通常初期費用5万円のところ、先着10名限定モニターなら初期制作費0円（月額5,000円〜）で最短公開まで伴走します。
             </p>
             <ul class="hp-mockup-showcase__points">
               <li><i class="fas fa-check-circle"></i> スマホ・PC両対応のレスポンシブ設計</li>
@@ -442,20 +448,36 @@
           <h2 class="section-header__title">シンプルで明朗な<br><span class="text-gradient">料金プラン</span></h2>
           <p class="section-header__lead">初期構築から毎月の伴走まで、若手候補者が無理なく続けられる安心の適正価格です。</p>
         </div>
+
+        <!-- 先着10名限定モニターキャンペーンバナー -->
+        <div class="pricing-monitor-banner animate-on-scroll">
+          <div>
+            <span class="pricing-monitor-banner__tag"><i class="fas fa-bolt"></i> 先着10名様限定・モニター開放中</span>
+            <h3 class="pricing-monitor-banner__title">通常50,000円の<span>初期HP制作費を0円</span>で開放中</h3>
+            <p class="pricing-monitor-banner__sub">月額継続サポート（5,000円/月）のみで公式サイトを立ち上げ可能。まずは初回無料相談でご案内します。</p>
+          </div>
+          <a href="https://lin.ee/en5smI7" data-cta-location="home_pricing_monitor" target="_blank" rel="noopener" class="pricing-monitor-banner__cta">
+            <i class="fab fa-line"></i> モニター枠を相談する
+          </a>
+        </div>
         
         <div class="pricing-grid-wrap">
           <!-- 初期構築プラン -->
           <div class="pricing-card animate-on-scroll">
             <div class="pricing-card__header">
-              <span class="pricing-badge">HP作成</span>
+              <span class="pricing-badge">HP作成 / 先着10名モニター</span>
               <h3 class="pricing-card__title">初期構築プラン</h3>
               <p class="pricing-card__desc">想いと政策を有権者に届けるための公式Web基盤づくり</p>
             </div>
             <div class="pricing-card__price-box">
+              <div class="price-strike-row">
+                <span>通常 <span class="price-strike-val">¥50,000</span></span>
+                <span class="price-monitor-pill">先着10名限定</span>
+              </div>
               <div class="price-main">
-                <span class="price-currency">¥</span>
-                <span class="price-amount-large">50,000</span>
-                <span class="price-tax-label">（税別 / 初回のみ）</span>
+                <span class="price-currency price-currency--accent">¥</span>
+                <span class="price-amount-large price-amount-large--accent">0</span>
+                <span class="price-tax-label">（モニター適用時）</span>
               </div>
             </div>
             <ul class="pricing-feature-list">
@@ -478,7 +500,7 @@
             </ul>
             <div class="pricing-card__btn-box">
               <a href="https://lin.ee/en5smI7" data-cta-location="home_pricing_sub" target="_blank" rel="noopener" class="pricing-btn pricing-btn--sub">
-                まずはプランを相談する
+                モニター枠の空きを確認する
               </a>
             </div>
           </div>
@@ -486,7 +508,7 @@
           <!-- 月額継続サポート（推奨） -->
           <div class="pricing-card pricing-card--featured animate-on-scroll delay-1">
             <div class="pricing-featured-tag">
-              <i class="fas fa-crown"></i> 一番人気・おすすめ
+              <i class="fas fa-crown"></i> モニターの方も月額費用のみ
             </div>
             <div class="pricing-card__header">
               <span class="pricing-badge pricing-badge--accent">伴走サポート</span>
@@ -508,7 +530,7 @@
               </li>
               <li>
                 <i class="fas fa-check-circle"></i>
-                <span>独自ドメイン管理＆HP保守運用（サーバー代込）</span>
+                <span>HP保守運用＆ドメイン管理（サーバー代込）</span>
               </li>
               <li>
                 <i class="fas fa-check-circle"></i>
@@ -528,6 +550,22 @@
               </a>
             </div>
           </div>
+        </div>
+
+        <!-- 先着10名モニター適用条件 -->
+        <div class="pricing-monitor-box animate-on-scroll">
+          <div class="pricing-monitor-box__head">
+            <i class="fas fa-clipboard-check"></i>
+            <span>先着10名限定「初期HP制作費0円モニター」の適用条件</span>
+          </div>
+          <ul class="pricing-monitor-list">
+            <li><i class="fas fa-check"></i><span><strong>月額継続サポート（5,000円/月・税別）</strong>をご契約いただけること</span></li>
+            <li><i class="fas fa-check"></i><span><strong>選挙時のポスター印刷はPoliSideへご委託</strong>いただくこと（適正価格・事前見積提示）</span></li>
+            <li><i class="fas fa-check"></i><span>初回60分無料相談にて出馬準備の方針を確認でき、<strong>制作実績・ご利用の声の掲載</strong>にご協力いただけること</span></li>
+          </ul>
+          <p class="pricing-monitor-note">
+            ※法令遵守の徹底について：本モニターは公開条件を満たす方すべてが対象の商業キャンペーンです。選挙ポスター印刷は各自治体の公費負担（選挙公営）上限内の適正価格にて独立して見積・契約し、HP制作費の上乗せ請求は一切行いません。なお、供託金没収点未満等により公費負担の対象外となった場合は、ポスター印刷の実費分をご負担いただきます。
+          </p>
         </div>
       </div>
     </section>
@@ -605,6 +643,16 @@
             </button>
             <div class="faq-answer">
               <p>初回の60分相談は完全無料です。まずはLINE公式アカウントからお気軽にお問い合わせいただき、現状の課題を整理する場としてご活用ください。</p>
+            </div>
+          </div>
+          <div class="faq-item animate-on-scroll delay-3">
+            <button class="faq-question">
+              <span class="faq-icon">Q</span>
+              <span class="faq-text">先着10名限定の「初期HP制作費0円モニター」に隠れた追加費用はありますか？</span>
+              <i class="fas fa-chevron-down faq-toggle"></i>
+            </button>
+            <div class="faq-answer">
+              <p>隠れた追加費用は一切ありません。月額継続サポート（5,000円/月・税別）のご利用と、選挙時のポスター印刷の当方へのご委託（自治体の公費負担上限内の適正価格で事前見積提示／HP制作費の上乗せなし）、および制作実績掲載へのご協力を条件に初期制作費を無料開放しています。</p>
             </div>
           </div>
         </div>
@@ -836,6 +884,13 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "初回の60分相談は完全無料です。まずはLINE公式アカウントからお気軽にお問い合わせいただき、現状の課題を整理する場としてご活用ください。"
+      }
+    }, {
+      "@type": "Question",
+      "name": "先着10名限定の「初期HP制作費0円モニター」に隠れた追加費用はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "隠れた追加費用は一切ありません。月額継続サポート（5,000円/月・税別）のご利用と、選挙時のポスター印刷の当方へのご委託（公費負担上限内の適正価格で事前見積提示／HP制作費の上乗せなし）、および制作実績掲載へのご協力を条件に初期制作費を無料開放しています。"
       }
     }]
   }
