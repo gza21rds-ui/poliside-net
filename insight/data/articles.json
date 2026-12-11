@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-038",
+    "title": "選挙ポスターのサイズ規定・裏面両面テープ（タック紙）・雨天対策まで｜告示日当日の失敗を防ぐ準備完全ガイド",
+    "slug": "election-poster-size-tack-seal-and-weatherproof-tips",
+    "category": "選挙",
+    "lead": "公営掲示板用の選挙ポスター準備で迷いやすいサイズ規定、用紙選び（ユポ紙・タック紙）、雨天・強風対策、掲示責任者等の必須記載事項まで実務ポイントを整理。告示日当日に少人数で確実に貼り切る段取りとPoliDashの活用法も解説します。",
+    "polidash_note": "サイズ規定・タック紙選び・雨天時の貼付対策まで準備手順を整理。PoliDashの最適ルートで告示日当日の貼り出しを確実に。",
+    "polistep_note": "告示前の政治活動（PoliStepでの日常記録）から選挙期間のポスター準備まで、法令を区別して段取りを整える実務ガイド。",
+    "published_at": "2026-12-11T09:12:00+09:00",
+    "thumbnail": "/images/insight/election-poster-board-mapping-and-volunteer-routing.jpg",
+    "static_url": "/insight/posts/election-poster-size-tack-seal-and-weatherproof-tips",
+    "primary_product": "PoliDash",
+    "published": true
+  },
+  {
     "id": "topic-037",
     "title": "公営ポスター掲示板の管理はGoogleマイマップとPoliDashどっちが速い？告示日当日の進捗共有を徹底比較",
     "slug": "election-poster-board-csv-google-maps-vs-polidash",

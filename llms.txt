@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [選挙ポスターのサイズ規定・裏面両面テープ（タック紙）・雨天対策まで｜告示日当日の失敗を防ぐ準備完全ガイド](https://poliside.net/insight/posts/election-poster-size-tack-seal-and-weatherproof-tips): 公営掲示板用の選挙ポスター準備で迷いやすいサイズ規定、用紙選び（ユポ紙・タック紙）、雨天・強風対策、掲示責任者等の必須記載事項まで実務ポイントを整理。告示日当日に少人数で確実に貼り切る段取りとPoliDashの活用法も解説します。
 - [公営ポスター掲示板の管理はGoogleマイマップとPoliDashどっちが速い？告示日当日の進捗共有を徹底比較](https://poliside.net/insight/posts/election-poster-board-csv-google-maps-vs-polidash): 公営ポスター掲示板の管理はGoogleマイマップとPoliDashどっちが速い？告示日当日の進捗共有を徹底比較について、公職選挙法・政治資金規正法を厳格に遵守しながら若手候補者・地方議員が実践できる具体的なステップと、PoliSide・PoliDash・PoliStepの活用法をわかりやすく解説します。適法な政治活動のため選管への政治団体届出を最小限（代表・会計の2名）で済ませ、理念が整ったら即座に駅頭や個別訪問（地域対話）へ動き出す実践論を整理しました。
 - [【選挙ポスター費用を最小化】ネット印刷の入稿注意点と「公費負担＋PoliDash」で貼付まで一気通貫させる実務手順](https://poliside.net/insight/posts/election-poster-low-cost-printing-and-polidash): 選挙専門会社にポスター制作・印刷を丸投げすると十数万円〜数十万円かかることもありますが、公費負担（選挙公営）制度とネット印刷を組み合わせ、貼付管理を無料のPoliDashで行うことで自己負担を劇的に抑えられます。規格や入稿の法的注意点も網羅しました。
 - [政治家ホームページは自作（WordPress・Wix）と制作会社・PoliSideどれが正解？費用と更新の落とし穴を比較](https://poliside.net/insight/posts/politician-website-comparison-diy-agency-poliside): 「お金がないからWordPressやWixで自作しよう」「制作会社に30万円払えば安心か」——政治家・候補者のHP選びで多くの方が陥る落とし穴（更新停止・セキュリティ事故・高額追加費用）を徹底比較し、本当に成果が出る選び方を解説します。

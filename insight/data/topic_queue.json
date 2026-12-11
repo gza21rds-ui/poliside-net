@@ -643,7 +643,8 @@
     "primary_product": "PoliDash",
     "aeo_question": "地方選挙の公営掲示板に貼る選挙ポスターのサイズ規定や、雨天でも剥がれにくい貼り方・準備物のポイントは何ですか？",
     "thumbnail": "/images/insight/election-poster-board-mapping-and-volunteer-routing.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-11T09:12:00+09:00"
   },
   {
     "id": "topic-039",
