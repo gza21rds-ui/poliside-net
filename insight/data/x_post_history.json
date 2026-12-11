@@ -70,5 +70,11 @@
     "label": "PoliStep｜選挙公営（公費負担）で無料になる項目と上限額の仕組み",
     "sent_at": "2026-12-10T19:49:50.359560+09:00",
     "parent_weight": 276
+  },
+  {
+    "id": "polistep:political-group-registration-steps-for-beginners",
+    "label": "PoliStep｜政治団体設立届の出し方完全ガイド",
+    "sent_at": "2026-12-11T20:48:03.670474+09:00",
+    "parent_weight": 268
   }
 ]
