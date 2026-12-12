@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-039",
+    "title": "紙の住宅地図と蛍光ペンでの地域回りは限界？スマホ地図アプリで重複訪問ゼロ＆対話ログを残す政治活動DX",
+    "slug": "door-to-door-residential-map-vs-polistep-dx",
+    "category": "選挙",
+    "lead": "地域回りやポスティングで紙の住宅地図と蛍光ペンを使い続けると、共有の手間や重複・情報散逸が課題になります。公職選挙法上の戸別訪問禁止と政治活動の違いを整理しつつ、PoliStep等を活用した記録・共有の政治活動DXを解説します。",
+    "polidash_note": "平時の地域回り記録はPoliStepで可視化し、告示日の公営掲示板ポスター貼りはPoliDashへ引き継ぐ連携術を解説。",
+    "polistep_note": "紙の住宅地図と蛍光ペンの限界を解消し、地域訪問や対話ログ・行動ノルマをスマホ地図で一元管理する手順を紹介。",
+    "published_at": "2026-12-12T09:21:42+09:00",
+    "thumbnail": "/images/insight/small-team-election-operation-with-digital-tools.jpg",
+    "static_url": "/insight/posts/door-to-door-residential-map-vs-polistep-dx",
+    "primary_product": "PoliStep",
+    "published": true
+  },
+  {
     "id": "topic-038",
     "title": "選挙ポスターのサイズ規定・裏面両面テープ（タック紙）・雨天対策まで｜告示日当日の失敗を防ぐ準備完全ガイド",
     "slug": "election-poster-size-tack-seal-and-weatherproof-tips",

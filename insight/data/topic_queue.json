@@ -660,7 +660,8 @@
     "primary_product": "PoliStep",
     "aeo_question": "政治活動の地域回りやポスティングで紙の住宅地図を使う課題と、スマホ地図アプリ（PoliStep）に切り替えるメリットは何ですか？",
     "thumbnail": "/images/insight/small-team-election-operation-with-digital-tools.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-12T09:21:42+09:00"
   },
   {
     "id": "topic-040",
