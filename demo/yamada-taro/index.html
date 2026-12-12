@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>山田 太郎 公式ホームページ｜PoliSide 制作サンプル（AIEO・SEO・SNS連動・LINE活用）</title>
-  <meta name="description" content="PoliSideの候補者公式HP制作サンプル（架空モデル：山田 太郎）。LINE公式アカウント連携・SNS連動フィード・AIEO/SEO構造化データ・レスポンシブモダンUIを体験いただけます。">
+  <title>山田 太郎 公式ホームページ｜PoliSide 制作サンプル</title>
+  <meta name="description" content="PoliSideの候補者公式HP制作サンプル（架空モデル：山田 太郎）。公式LINE窓口・SNS連動・AIEO/SEO構造化データ対応の完成イメージをご確認いただけます。">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;600;700;800&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
 
-  <!-- AIEO + SEO 構造化データ実装例（Person + FAQPage） -->
+  <!-- AIEO + SEO 構造化データ（Person + FAQPage） -->
   <script type="application/ld+json">
   [
     {
@@ -20,9 +20,9 @@
       "@type": "Person",
       "name": "山田 太郎",
       "alternateName": "やまだ たろう",
-      "description": "〇〇市在住・34歳・2児の父・元IT企業プロジェクトマネージャー。子育て支援、スマホ完結の行政DX、地域防災・移動支援の3本柱を掲げる制作サンプルモデル。",
+      "description": "〇〇市在住・34歳・2児の父・元IT企業プロジェクトマネージャー。子育て支援・行政DX・防災と移動支援の3本柱を掲げる制作サンプルモデル。",
       "jobTitle": "〇〇市の未来をつくる会 代表（制作サンプル）",
-      "knowsAbout": ["子育て支援", "自治体DX", "オープンデータ", "地域防災", "オンデマンド交通"]
+      "knowsAbout": ["子育て支援", "行政DX", "地域防災", "オンデマンド交通"]
     },
     {
       "@context": "https://schema.org",
@@ -33,15 +33,15 @@
           "name": "山田太郎の重点政策は何ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "①子育て・教育の経済的負担軽減とスマホ予約化、②市役所に行かずに済む行政DXと予算の見える化、③オンデマンド交通や防災拠点整備による安心して歩ける街づくりの3本柱です。"
+            "text": "①子育て・教育の負担軽減とスマホ予約化、②市役所に行かずに済む行政DXと予算の見える化、③オンデマンド交通や防災整備による安心な街づくりの3本柱です。"
           }
         },
         {
           "@type": "Question",
-          "name": "日々の意見や地域の困りごとはどこから相談できますか？",
+          "name": "ご意見や地域の困りごとはどこから相談できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "公式LINEアカウントのリッチメニューから24時間いつでも気軽にメッセージ・写真をお送りいただけます。いただいた声は現地確認の上、政策提案や活動レポートへ反映します。"
+            "text": "公式LINEアカウントから24時間いつでもメッセージや写真をお送りいただけます。"
           }
         }
       ]
@@ -51,15 +51,14 @@
 
   <style>
     :root {
-      --navy: #0B1F3A;
-      --navy-mid: #143258;
-      --slate: #0F172A;
-      --sky: #0284C7;
-      --sky-bright: #38BDF8;
-      --sky-pale: #F0F9FF;
-      --amber: #F97316;
-      --amber-deep: #EA580C;
-      --amber-pale: #FFF7ED;
+      --navy: #0F172A;
+      --navy-soft: #1E293B;
+      --sky: #0EA5E9;
+      --sky-deep: #0284C7;
+      --sky-pale: #EFF6FF;
+      --accent: #F97316;
+      --accent-deep: #EA580C;
+      --accent-pale: #FFF7ED;
       --line: #06C755;
       --line-dark: #05A847;
       --bg: #FFFFFF;
@@ -68,47 +67,45 @@
       --text-sub: #475569;
       --text-muted: #64748B;
       --border: #E2E8F0;
-      --font-sans: 'Noto Sans JP', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-serif: 'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+      --font: 'Noto Sans JP', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-num: 'Inter', 'Noto Sans JP', sans-serif;
       --ease: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; overflow-x: hidden; }
     body {
-      font-family: var(--font-sans);
+      font-family: var(--font);
       color: var(--text);
       background: var(--bg);
-      line-height: 1.8;
+      line-height: 1.75;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
-    img { max-width: 100%; display: block; }
     a { color: inherit; }
     button { font-family: inherit; }
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
-    /* ===== Scroll Progress Bar ===== */
+    /* ===== Scroll Progress ===== */
     .scroll-progress {
       position: fixed;
       top: 0;
       left: 0;
       width: 0%;
       height: 3px;
-      background: linear-gradient(90deg, var(--sky-bright), var(--amber));
+      background: linear-gradient(90deg, var(--sky), var(--accent));
       z-index: 2000;
-      transition: width 0.08s linear;
     }
 
-    /* ===== Sample Notice Ribbon ===== */
+    /* ===== Top Sample Ribbon ===== */
     .sample-ribbon {
-      background: #091324;
+      background: var(--navy);
       color: #CBD5E1;
       font-size: 0.78rem;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
     .sample-ribbon__inner {
-      max-width: 1140px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 8px 24px;
       display: flex;
@@ -124,64 +121,93 @@
       flex-wrap: wrap;
     }
     .sample-ribbon__badge {
-      background: linear-gradient(135deg, var(--amber), var(--amber-deep));
+      background: var(--accent);
       color: #FFFFFF;
       font-weight: 800;
       font-size: 0.68rem;
       padding: 2px 9px;
       border-radius: 999px;
-      letter-spacing: 0.04em;
     }
-    .sample-ribbon__actions {
+    .sample-ribbon__right {
       display: flex;
       align-items: center;
       gap: 14px;
+      flex-wrap: wrap;
     }
-    .sample-ribbon__spec-btn {
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: #7DD3FC;
+    .tip-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
       font-size: 0.74rem;
       font-weight: 700;
       padding: 4px 11px;
       border-radius: 999px;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: background 0.2s ease;
     }
-    .sample-ribbon__spec-btn:hover { background: rgba(56, 189, 248, 0.26); }
+    .tip-toggle__dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #38BDF8;
+    }
+    body.hide-tips .tip-toggle__dot { background: #64748B; }
     .sample-ribbon__back {
-      color: #FFFFFF;
+      color: #7DD3FC;
       text-decoration: none;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      white-space: nowrap;
     }
-    .sample-ribbon__back:hover { color: var(--sky-bright); }
+    .sample-ribbon__back:hover { text-decoration: underline; }
+
+    /* ===== Inline PoliSide Tech Annotation Chip (Toggleable) ===== */
+    .tech-note {
+      margin: 22px auto 0;
+      max-width: 780px;
+      background: #F0F9FF;
+      border: 1px solid #BAE6FD;
+      border-left: 4px solid var(--sky);
+      border-radius: 0 12px 12px 0;
+      padding: 11px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: var(--navy-soft);
+      line-height: 1.55;
+    }
+    .tech-note--left { margin-left: 0; margin-right: 0; }
+    .tech-note__tag {
+      background: var(--sky-deep);
+      color: #FFFFFF;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    body.hide-tips .tech-note { display: none; }
 
     /* ===== Header ===== */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 950;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
-      transition: box-shadow 0.25s ease;
-    }
-    .site-header.is-scrolled {
-      box-shadow: 0 8px 28px rgba(11, 31, 58, 0.07);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
     }
     .site-header__inner {
-      max-width: 1140px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 0 24px;
-      height: 70px;
+      height: 68px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -190,37 +216,35 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
       text-decoration: none;
     }
     .brand__mark {
       width: 34px;
       height: 34px;
       border-radius: 10px;
-      background: linear-gradient(135deg, var(--navy) 0%, var(--sky) 100%);
+      background: linear-gradient(135deg, var(--navy) 0%, var(--sky-deep) 100%);
       color: #FFFFFF;
-      font-family: var(--font-serif);
       font-weight: 800;
-      font-size: 1.05rem;
+      font-size: 0.96rem;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.26);
     }
-    .brand__text { display: flex; flex-direction: column; line-height: 1.15; }
     .brand__name {
-      font-family: var(--font-serif);
-      font-size: 1.28rem;
+      font-size: 1.15rem;
       font-weight: 800;
       color: var(--navy);
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
     }
-    .brand__kana {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.64rem;
+    .brand__sub {
+      display: block;
+      font-family: var(--font-num);
+      font-size: 0.62rem;
       font-weight: 700;
-      color: var(--sky);
-      letter-spacing: 0.16em;
+      color: var(--sky-deep);
+      letter-spacing: 0.14em;
+      line-height: 1.1;
     }
     .site-nav {
       display: flex;
@@ -232,56 +256,42 @@
       font-size: 0.88rem;
       font-weight: 600;
       color: var(--text-sub);
-      position: relative;
-      padding: 4px 0;
       transition: color 0.2s ease;
     }
-    .site-nav a:not(.site-nav__cta)::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      bottom: -2px;
-      width: 0;
-      height: 2px;
-      background: var(--amber);
-      transition: width 0.25s var(--ease);
-    }
     .site-nav a:hover { color: var(--navy); }
-    .site-nav a:hover::after { width: 100%; }
     .site-nav__cta {
-      background: linear-gradient(135deg, var(--line) 0%, var(--line-dark) 100%);
+      background: var(--line);
       color: #FFFFFF !important;
-      padding: 9px 18px !important;
+      padding: 9px 18px;
       border-radius: 999px;
-      font-size: 0.83rem !important;
+      font-size: 0.84rem !important;
       font-weight: 700 !important;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      box-shadow: 0 4px 14px rgba(6, 199, 85, 0.28);
-      transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+      box-shadow: 0 4px 12px rgba(6, 199, 85, 0.24);
     }
-    .site-nav__cta:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(6, 199, 85, 0.36); }
-
     .nav-toggle {
       display: none;
-      width: 42px;
-      height: 42px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
       border: 1px solid var(--border);
       background: #FFFFFF;
       color: var(--navy);
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       align-items: center;
       justify-content: center;
       cursor: pointer;
     }
+
+    /* Mobile Drawer */
     .mobile-drawer {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 1500;
-      background: rgba(11, 31, 58, 0.55);
+      background: rgba(15, 23, 42, 0.52);
       backdrop-filter: blur(4px);
     }
     .mobile-drawer.open { display: block; }
@@ -289,147 +299,125 @@
       position: absolute;
       top: 0;
       right: 0;
-      width: min(320px, 85vw);
+      width: min(300px, 84vw);
       height: 100%;
       background: #FFFFFF;
-      padding: 24px;
+      padding: 22px;
       display: flex;
       flex-direction: column;
       gap: 16px;
-      box-shadow: -12px 0 36px rgba(0, 0, 0, 0.2);
     }
     .mobile-drawer__head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 14px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
     }
     .mobile-drawer__close {
-      width: 36px;
-      height: 36px;
+      width: 34px;
+      height: 34px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--bg-soft);
       color: var(--navy);
       cursor: pointer;
     }
-    .mobile-drawer__links {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
+    .mobile-drawer__links { display: flex; flex-direction: column; gap: 4px; }
     .mobile-drawer__links a {
       text-decoration: none;
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.95rem;
       color: var(--navy);
       padding: 12px 10px;
       border-radius: 10px;
     }
     .mobile-drawer__links a:hover { background: var(--sky-pale); }
 
+    /* ===== Strict Aspect-Ratio Media Frame (Zero Distortion) ===== */
+    .media-frame {
+      width: 100%;
+      overflow: hidden;
+      background: #E2E8F0;
+      position: relative;
+    }
+    .media-frame--4x3 { aspect-ratio: 4 / 3; }
+    .media-frame--16x9 { aspect-ratio: 16 / 9; }
+    .media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
     /* ===== Hero ===== */
     .hero {
-      position: relative;
-      background:
-        radial-gradient(circle at 8% 12%, rgba(56, 189, 248, 0.14), transparent 38%),
-        radial-gradient(circle at 92% 88%, rgba(249, 115, 22, 0.11), transparent 42%),
-        linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 52%, #EFF6FF 100%);
-      padding: 58px 0 74px;
-      overflow: hidden;
+      background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 50%, #F8FAFC 100%);
+      padding: 64px 0 72px;
     }
     .hero__grid {
       display: grid;
-      grid-template-columns: 1.08fr 1fr;
+      grid-template-columns: 1.05fr 1fr;
       gap: 48px;
       align-items: center;
     }
-    .hero__status {
+    .hero__pill {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       background: #FFFFFF;
-      border: 1px solid #BAE6FD;
+      border: 1px solid var(--border);
       color: var(--navy);
       font-size: 0.8rem;
       font-weight: 700;
-      padding: 6px 14px;
+      padding: 5px 14px;
       border-radius: 999px;
       margin-bottom: 18px;
-      box-shadow: 0 4px 14px rgba(2, 132, 199, 0.08);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
     }
     .pulse-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
       background: var(--line);
-      box-shadow: 0 0 0 0 rgba(6, 199, 85, 0.65);
       animation: pulseLive 2s infinite;
     }
     @keyframes pulseLive {
-      0% { box-shadow: 0 0 0 0 rgba(6, 199, 85, 0.65); }
+      0% { box-shadow: 0 0 0 0 rgba(6, 199, 85, 0.6); }
       70% { box-shadow: 0 0 0 8px rgba(6, 199, 85, 0); }
       100% { box-shadow: 0 0 0 0 rgba(6, 199, 85, 0); }
     }
     .hero__title {
-      font-family: var(--font-serif);
-      font-size: clamp(2.05rem, 4.1vw, 3.2rem);
+      font-size: clamp(2.1rem, 4.2vw, 3.1rem);
       font-weight: 800;
-      line-height: 1.35;
+      line-height: 1.3;
       color: var(--navy);
-      letter-spacing: 0.02em;
+      letter-spacing: -0.01em;
       margin-bottom: 18px;
     }
-    .hero__title .accent-underline {
-      color: var(--amber-deep);
-      position: relative;
-      display: inline-block;
-    }
-    .hero__title .accent-underline::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 4px;
-      height: 10px;
-      background: rgba(249, 115, 22, 0.18);
-      z-index: -1;
-      border-radius: 4px;
-    }
+    .hero__title span { color: var(--accent); }
     .hero__lead {
-      font-size: 0.98rem;
+      font-size: 1rem;
       color: var(--text-sub);
-      line-height: 1.9;
+      line-height: 1.85;
       margin-bottom: 24px;
     }
-    .hero__id-card {
+    .hero__profile-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      padding: 14px 20px;
-      background: rgba(255, 255, 255, 0.9);
+      gap: 12px;
+      padding: 12px 16px;
+      background: #FFFFFF;
       border: 1px solid var(--border);
-      border-left: 4px solid var(--navy);
-      border-radius: 0 14px 14px 0;
+      border-radius: 14px;
       margin-bottom: 26px;
-      box-shadow: 0 6px 20px rgba(11, 31, 58, 0.05);
       flex-wrap: wrap;
     }
-    .hero__id-name {
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--navy);
-      letter-spacing: 0.06em;
-    }
-    .hero__id-sub { font-size: 0.8rem; color: var(--text-sub); margin-top: 2px; }
-    .hero__id-sns {
-      display: flex;
-      gap: 8px;
-    }
-    .hero__id-sns a {
+    .hero__profile-name { font-size: 1.05rem; font-weight: 800; color: var(--navy); }
+    .hero__profile-meta { font-size: 0.8rem; color: var(--text-muted); }
+    .hero__sns { display: flex; gap: 8px; }
+    .hero__sns a {
       width: 34px;
       height: 34px;
       border-radius: 999px;
@@ -443,784 +431,439 @@
       font-size: 0.88rem;
       transition: all 0.2s ease;
     }
-    .hero__id-sns a:hover { background: var(--navy); color: #FFFFFF; transform: translateY(-2px); }
-
-    .hero__actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
+    .hero__sns a:hover { background: var(--navy); color: #FFFFFF; }
+    .hero__actions { display: flex; gap: 12px; flex-wrap: wrap; }
     .btn-primary {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      background: var(--navy);
       color: #FFFFFF;
-      padding: 14px 24px;
+      padding: 13px 24px;
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.92rem;
       text-decoration: none;
-      box-shadow: 0 10px 24px rgba(11, 31, 58, 0.2);
-      transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease);
+      transition: transform 0.2s ease;
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(11, 31, 58, 0.28); }
+    .btn-primary:hover { transform: translateY(-2px); }
     .btn-line {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       background: linear-gradient(135deg, var(--line) 0%, var(--line-dark) 100%);
       color: #FFFFFF;
-      padding: 14px 24px;
+      padding: 13px 24px;
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.92rem;
       text-decoration: none;
-      box-shadow: 0 10px 24px rgba(6, 199, 85, 0.28);
-      transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease);
+      box-shadow: 0 8px 20px rgba(6, 199, 85, 0.24);
+      transition: transform 0.2s ease;
     }
-    .btn-line:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(6, 199, 85, 0.36); }
+    .btn-line:hover { transform: translateY(-2px); }
+    .hero__photo-card {
+      border-radius: 22px;
+      overflow: hidden;
+      border: 6px solid #FFFFFF;
+      box-shadow: 0 22px 50px rgba(15, 23, 42, 0.14);
+    }
+    .hero__photo-card img { object-position: 62% center; }
 
-    .hero__visual {
-      position: relative;
-    }
-    .hero__photo-frame {
-      position: relative;
-      border-radius: 28px;
-      padding: 8px;
-      background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(186,230,253,0.55));
-      box-shadow: 0 28px 64px rgba(11, 31, 58, 0.16);
-    }
-    .hero__photo {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      object-position: 60% center;
-      border-radius: 21px;
-    }
-    .hero__float-top {
-      position: absolute;
-      top: -14px;
-      right: 16px;
-      background: rgba(11, 31, 58, 0.94);
-      color: #FFFFFF;
-      padding: 8px 14px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      box-shadow: 0 10px 24px rgba(11, 31, 58, 0.25);
-      border: 1px solid rgba(56, 189, 248, 0.4);
-    }
-    .hero__float-top i { color: var(--sky-bright); }
-    .hero__float-bottom {
-      position: absolute;
-      left: -20px;
-      bottom: 20px;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      padding: 13px 18px;
-      border-radius: 16px;
-      box-shadow: 0 16px 34px rgba(11, 31, 58, 0.15);
-      border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .hero__float-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: var(--amber-pale);
-      color: var(--amber-deep);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.05rem;
-      flex-shrink: 0;
-    }
-    .hero__float-bottom strong { display: block; font-size: 0.85rem; color: var(--navy); }
-    .hero__float-bottom span { font-size: 0.74rem; color: var(--text-sub); }
-
-    /* ===== Live Activity Counters Strip ===== */
-    .metrics-strip {
+    /* ===== Metrics Strip ===== */
+    .metrics {
       background: var(--navy);
       color: #FFFFFF;
-      padding: 32px 0;
+      padding: 28px 0;
     }
-    .metrics-strip__grid {
+    .metrics__grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
       text-align: center;
     }
-    .metric-card {
-      padding: 8px 12px;
-      border-right: 1px solid rgba(255,255,255,0.1);
+    .metric__num {
+      font-family: var(--font-num);
+      font-size: clamp(1.6rem, 2.8vw, 2.1rem);
+      font-weight: 800;
+      color: #38BDF8;
+      line-height: 1.2;
     }
-    .metric-card:last-child { border-right: none; }
-    .metric-card__num {
-      font-family: 'Inter', sans-serif;
-      font-size: clamp(1.65rem, 2.8vw, 2.2rem);
-      font-weight: 900;
-      color: var(--sky-bright);
-      line-height: 1.15;
-    }
-    .metric-card__unit {
-      font-size: 0.86rem;
-      font-weight: 700;
-      color: #E2E8F0;
-      margin-left: 3px;
-    }
-    .metric-card__label {
-      font-size: 0.78rem;
-      color: #CBD5E1;
-      margin-top: 6px;
-    }
+    .metric__unit { font-size: 0.85rem; color: #E2E8F0; font-weight: 700; margin-left: 2px; }
+    .metric__label { font-size: 0.8rem; color: #CBD5E1; margin-top: 4px; }
 
-    /* ===== Common Section & Reveal ===== */
-    .sec { padding: 88px 0; }
+    /* ===== Common Section ===== */
+    .sec { padding: 84px 0; }
     .sec--soft { background: var(--bg-soft); }
-    .sec--dark {
-      background: linear-gradient(135deg, #0B1F3A 0%, #132C4E 100%);
-      color: #FFFFFF;
-    }
     .sec-head {
       text-align: center;
-      max-width: 700px;
-      margin: 0 auto 48px;
+      max-width: 620px;
+      margin: 0 auto 44px;
     }
     .sec-head__en {
-      font-family: 'Inter', sans-serif;
+      font-family: var(--font-num);
       font-size: 0.76rem;
       font-weight: 800;
-      letter-spacing: 0.18em;
-      color: var(--sky);
-      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--sky-deep);
       margin-bottom: 8px;
     }
-    .sec--dark .sec-head__en { color: var(--sky-bright); }
     .sec-head__title {
-      font-family: var(--font-serif);
-      font-size: clamp(1.65rem, 3.1vw, 2.35rem);
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
       font-weight: 800;
       color: var(--navy);
       line-height: 1.35;
-      margin-bottom: 12px;
-    }
-    .sec--dark .sec-head__title { color: #FFFFFF; }
-    .sec-head__desc {
-      font-size: 0.95rem;
-      color: var(--text-sub);
-    }
-    .sec--dark .sec-head__desc { color: #CBD5E1; }
-
-    .reveal {
-      opacity: 1;
-      transform: translateY(0);
-      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
-    }
-    .js-ready .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-    }
-    .js-ready .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* ===== Interactive 3 Policies Tabs + Deep Dive ===== */
-    .policy-tabs {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 32px;
-    }
-    .policy-tab {
-      background: #FFFFFF;
-      border: 1.5px solid var(--border);
-      color: var(--text-sub);
-      padding: 12px 22px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.22s var(--ease);
-    }
-    .policy-tab:hover { border-color: var(--sky); color: var(--navy); }
-    .policy-tab.is-active {
-      background: var(--navy);
-      border-color: var(--navy);
-      color: #FFFFFF;
-      box-shadow: 0 10px 24px rgba(11, 31, 58, 0.2);
-    }
-    .policy-panel {
-      display: none;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 36px;
-      box-shadow: 0 16px 40px rgba(11, 31, 58, 0.06);
-      animation: fadeUpPanel 0.35s var(--ease);
-    }
-    .policy-panel.is-active { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start; }
-    @keyframes fadeUpPanel {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .policy-panel__tag {
-      display: inline-block;
-      font-family: 'Inter', sans-serif;
-      font-size: 0.74rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: var(--amber-pale);
-      color: var(--amber-deep);
-      margin-bottom: 12px;
-    }
-    .policy-panel__title {
-      font-family: var(--font-serif);
-      font-size: 1.55rem;
-      font-weight: 800;
-      color: var(--navy);
-      line-height: 1.4;
-      margin-bottom: 16px;
-    }
-    .policy-problem {
-      background: #FFF1F2;
-      border-left: 3px solid #F43F5E;
-      padding: 14px 16px;
-      border-radius: 0 12px 12px 0;
-      margin-bottom: 18px;
-      font-size: 0.88rem;
-      color: #881337;
-    }
-    .policy-problem strong { display: block; font-size: 0.78rem; margin-bottom: 3px; }
-    .policy-kpi {
-      background: var(--sky-pale);
-      border: 1px solid #BAE6FD;
-      border-radius: 14px;
-      padding: 16px 18px;
-    }
-    .policy-kpi__label { font-size: 0.76rem; font-weight: 800; color: var(--sky); margin-bottom: 4px; }
-    .policy-kpi__val { font-size: 0.96rem; font-weight: 700; color: var(--navy); }
-    .policy-actions-box {
-      background: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 24px;
-    }
-    .policy-actions-box__title {
-      font-size: 0.92rem;
-      font-weight: 800;
-      color: var(--navy);
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .policy-actions-box__title i { color: var(--amber); }
-    .policy-action-item {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
       margin-bottom: 10px;
     }
-    .policy-action-item:last-child { margin-bottom: 0; }
-    .policy-action-item strong {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.92rem;
-      color: var(--navy);
-      margin-bottom: 4px;
-    }
-    .policy-action-item strong i { color: var(--sky); }
-    .policy-action-item p { font-size: 0.83rem; color: var(--text-sub); line-height: 1.65; }
+    .sec-head__desc { font-size: 0.94rem; color: var(--text-sub); }
 
-    /* ===== Interactive LINE Rich Menu & Chat Simulator ===== */
-    .line-demo-grid {
+    /* ===== 3 Policies (Clean 3-Column + Expandable Detail) ===== */
+    .policy-grid {
       display: grid;
-      grid-template-columns: 1fr 1.05fr;
-      gap: 44px;
-      align-items: center;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
     }
-    .line-feature-list {
-      list-style: none;
+    .policy-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--sky);
+      border-radius: 18px;
+      padding: 26px 22px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      margin: 24px 0 28px;
+      transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
     }
-    .line-feature-list li {
+    .policy-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(15, 23, 42, 0.09); }
+    .policy-card--accent { border-top-color: var(--accent); }
+    .policy-card--navy { border-top-color: var(--navy); }
+    .policy-card__num {
+      font-family: var(--font-num);
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--sky-deep);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+    .policy-card--accent .policy-card__num { color: var(--accent-deep); }
+    .policy-card--navy .policy-card__num { color: var(--navy); }
+    .policy-card__title {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.45;
+      margin-bottom: 10px;
+    }
+    .policy-card__desc {
+      font-size: 0.88rem;
+      color: var(--text-sub);
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+    .policy-card__list {
+      list-style: none;
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .policy-card__list li {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
       display: flex;
       align-items: flex-start;
-      gap: 12px;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      padding: 14px 16px;
-      border-radius: 14px;
-      font-size: 0.9rem;
-    }
-    .line-feature-list li i {
-      width: 32px;
-      height: 32px;
-      border-radius: 10px;
-      background: #DCFCE7;
-      color: var(--line-dark);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .line-phone {
-      max-width: 390px;
-      width: 100%;
-      margin: 0 auto;
-      background: #0F172A;
-      border-radius: 34px;
-      padding: 11px;
-      box-shadow: 0 26px 60px rgba(11, 31, 58, 0.24);
-      border: 2px solid #334155;
-    }
-    .line-phone__screen {
-      background: #8CABD9;
-      border-radius: 24px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .line-phone__header {
-      background: #2C3E50;
-      color: #FFFFFF;
-      padding: 12px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 0.85rem;
-      font-weight: 700;
-    }
-    .line-phone__header-badge {
-      font-size: 0.66rem;
-      background: var(--line);
-      padding: 2px 8px;
-      border-radius: 999px;
-    }
-    .line-chat-log {
-      padding: 16px 14px;
-      height: 230px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .chat-msg {
-      max-width: 86%;
-      padding: 10px 13px;
-      border-radius: 14px;
-      font-size: 0.8rem;
-      line-height: 1.55;
-      animation: popMsg 0.25s var(--ease);
-    }
-    @keyframes popMsg {
-      from { opacity: 0; transform: translateY(6px) scale(0.96); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
-    }
-    .chat-msg--bot {
-      align-self: flex-start;
-      background: #FFFFFF;
-      color: #1E293B;
-      border-top-left-radius: 4px;
-    }
-    .chat-msg--user {
-      align-self: flex-end;
-      background: #8DE055;
-      color: #0F172A;
-      font-weight: 600;
-      border-top-right-radius: 4px;
-    }
-    .line-richmenu {
-      background: #FFFFFF;
-      border-top: 1px solid #CBD5E1;
-      padding: 10px;
-    }
-    .line-richmenu__hint {
-      text-align: center;
-      font-size: 0.7rem;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin-bottom: 8px;
-    }
-    .line-richmenu__grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
       gap: 8px;
+      line-height: 1.5;
     }
-    .rich-btn {
-      border: 1px solid var(--border);
-      background: var(--bg-soft);
-      border-radius: 12px;
-      padding: 12px 8px;
-      text-align: center;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-    .rich-btn:hover {
-      background: var(--sky-pale);
-      border-color: var(--sky);
-      transform: translateY(-1px);
-    }
-    .rich-btn i {
-      display: block;
-      font-size: 1.15rem;
-      color: var(--navy);
-      margin-bottom: 4px;
-    }
-    .rich-btn--amber i { color: var(--amber-deep); }
-    .rich-btn--line i { color: var(--line-dark); }
-    .rich-btn--sky i { color: var(--sky); }
-    .rich-btn span {
-      display: block;
-      font-size: 0.74rem;
-      font-weight: 800;
-      color: var(--navy);
-    }
+    .policy-card__list i { color: var(--sky); margin-top: 3px; flex-shrink: 0; }
+    .policy-card--accent .policy-card__list i { color: var(--accent); }
 
-    /* ===== SNS Live Hub Section ===== */
-    .sns-tabs {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 28px;
-      flex-wrap: wrap;
-    }
-    .sns-tab {
-      border: 1px solid var(--border);
-      background: #FFFFFF;
-      color: var(--text-sub);
-      padding: 10px 20px;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.2s ease;
-    }
-    .sns-tab.is-active {
-      background: var(--navy);
-      color: #FFFFFF;
-      border-color: var(--navy);
-    }
-    .sns-panel { display: none; }
-    .sns-panel.is-active { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; animation: fadeUpPanel 0.3s var(--ease); }
-    .x-card {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      box-shadow: 0 6px 18px rgba(11, 31, 58, 0.04);
-    }
-    .x-card__head { display: flex; align-items: center; gap: 10px; }
-    .x-card__avatar {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: 60% 25%;
-    }
-    .x-card__name { font-size: 0.88rem; font-weight: 800; color: var(--navy); line-height: 1.25; }
-    .x-card__handle { font-size: 0.74rem; color: var(--text-muted); font-family: 'Inter', sans-serif; }
-    .x-card__body { font-size: 0.86rem; color: var(--text); line-height: 1.7; flex: 1; }
-    .x-card__meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      padding-top: 10px;
-      border-top: 1px solid #F1F5F9;
-    }
-    .ig-card {
-      position: relative;
-      border-radius: 16px;
-      overflow: hidden;
-      aspect-ratio: 16 / 10;
-      cursor: pointer;
-      border: 1px solid var(--border);
-      background: #0F172A;
-    }
-    .ig-card img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.35s var(--ease);
-    }
-    .ig-card:hover img { transform: scale(1.05); }
-    .ig-card__overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(11, 31, 58, 0.82) 0%, transparent 55%);
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      color: #FFFFFF;
-    }
-    .ig-card__cap { font-size: 0.86rem; font-weight: 700; line-height: 1.45; }
-    .ig-card__tag { font-size: 0.7rem; color: #7DD3FC; margin-bottom: 4px; font-weight: 700; }
-
-    /* ===== AIEO + SEO Simulator Showcase ===== */
-    .aeo-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 40px;
-      align-items: center;
-    }
-    .aeo-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 20px 0 24px;
-    }
-    .aeo-pill {
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.32);
-      color: #BAE6FD;
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-    .aeo-sim {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 22px;
-      padding: 24px;
-      backdrop-filter: blur(12px);
-    }
-    .aeo-sim__bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 16px;
-      font-size: 0.78rem;
-      color: #94A3B8;
-    }
-    .aeo-sim__bar strong { color: #FFFFFF; display: inline-flex; align-items: center; gap: 7px; }
-    .aeo-sim__bar i { color: var(--sky-bright); }
-    .aeo-prompts {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 16px;
-    }
-    .aeo-prompt-btn {
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      color: #FFFFFF;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 7px 13px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-    .aeo-prompt-btn.is-active, .aeo-prompt-btn:hover {
-      background: var(--sky);
-      border-color: var(--sky-bright);
-    }
-    .aeo-answer-box {
-      background: #0F172A;
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      border-radius: 14px;
-      padding: 18px;
-      min-height: 150px;
-    }
-    .aeo-answer-box__label {
-      font-size: 0.72rem;
-      font-weight: 800;
-      color: var(--sky-bright);
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .aeo-answer-box__text {
-      font-size: 0.88rem;
-      color: #E2E8F0;
-      line-height: 1.75;
-    }
-    .aeo-cite {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px dashed rgba(255,255,255,0.14);
-      font-size: 0.74rem;
-      color: #94A3B8;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .aeo-cite span {
-      background: rgba(249, 115, 22, 0.18);
-      color: #FDBA74;
-      padding: 2px 8px;
-      border-radius: 4px;
-      font-family: 'Inter', sans-serif;
-      font-weight: 700;
-    }
-
-    /* ===== Profile & Timeline ===== */
+    /* ===== Profile ===== */
     .profile-grid {
       display: grid;
-      grid-template-columns: 1fr 1.12fr;
-      gap: 44px;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 40px;
       align-items: start;
     }
-    .profile-photo {
-      border-radius: 20px;
+    .profile-photo-wrap {
+      border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 18px 40px rgba(11, 31, 58, 0.12);
-      margin-bottom: 20px;
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.09);
+      margin-bottom: 18px;
     }
-    .profile-quote {
+    .profile-msg {
       background: #FFFFFF;
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 24px;
+      border-radius: 16px;
+      padding: 22px;
     }
-    .profile-quote h3 {
-      font-family: var(--font-serif);
-      font-size: 1.18rem;
-      color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .profile-quote p { font-size: 0.9rem; color: var(--text-sub); line-height: 1.85; }
+    .profile-msg h3 { font-size: 1.08rem; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+    .profile-msg p { font-size: 0.88rem; color: var(--text-sub); line-height: 1.8; }
     .timeline {
       background: #FFFFFF;
       border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 30px 28px;
-      box-shadow: 0 10px 28px rgba(11, 31, 58, 0.04);
+      border-radius: 18px;
+      padding: 26px;
     }
-    .timeline__title {
-      font-size: 1.05rem;
+    .timeline__head {
+      font-size: 0.96rem;
       font-weight: 800;
       color: var(--navy);
-      margin-bottom: 18px;
       padding-bottom: 12px;
+      margin-bottom: 10px;
       border-bottom: 1px solid var(--border);
     }
-    .timeline__item {
+    .timeline__row {
       display: grid;
-      grid-template-columns: 78px 1fr;
-      gap: 16px;
-      padding: 13px 0;
+      grid-template-columns: 72px 1fr;
+      gap: 14px;
+      padding: 12px 0;
       border-bottom: 1px solid #F1F5F9;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
-    .timeline__item:last-child { border-bottom: none; }
-    .timeline__year { font-family: 'Inter', sans-serif; font-weight: 800; color: var(--sky); }
-    .timeline__detail strong { display: block; color: var(--navy); margin-bottom: 2px; }
-    .timeline__detail span { font-size: 0.84rem; color: var(--text-sub); }
-    .profile-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-    .profile-tag {
-      background: var(--sky-pale);
-      color: var(--navy);
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
+    .timeline__row:last-child { border-bottom: none; }
+    .timeline__year { font-family: var(--font-num); font-weight: 800; color: var(--sky-deep); }
+    .timeline__row strong { display: block; color: var(--navy); margin-bottom: 2px; }
+    .timeline__row span { font-size: 0.82rem; color: var(--text-sub); }
 
-    /* ===== Activity Reports (Clickable Modal Cards) ===== */
+    /* ===== Activity Reports (Strictly Uniform 16:9 Cards) ===== */
     .report-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
+      gap: 22px;
     }
     .report-card {
       background: #FFFFFF;
       border: 1px solid var(--border);
-      border-radius: 18px;
+      border-radius: 16px;
       overflow: hidden;
-      box-shadow: 0 8px 24px rgba(11, 31, 58, 0.05);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
       display: flex;
       flex-direction: column;
       cursor: pointer;
       transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
     }
-    .report-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(11, 31, 58, 0.11); }
-    .report-card__img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-    .report-card__body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
-    .report-card__meta { display: flex; align-items: center; gap: 10px; font-size: 0.76rem; margin-bottom: 8px; }
-    .report-card__cat { background: var(--amber-pale); color: var(--amber-deep); font-weight: 800; padding: 2px 9px; border-radius: 4px; }
-    .report-card__date { color: var(--text-muted); font-family: 'Inter', sans-serif; }
-    .report-card__title { font-size: 0.98rem; font-weight: 800; color: var(--navy); line-height: 1.5; margin-bottom: 8px; }
-    .report-card__text { font-size: 0.85rem; color: var(--text-sub); line-height: 1.7; flex: 1; }
-    .report-card__more {
-      margin-top: 14px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--sky);
-      display: inline-flex;
+    .report-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1); }
+    .report-card__body {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .report-card__meta {
+      display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 8px;
+      font-size: 0.74rem;
+      margin-bottom: 8px;
+    }
+    .report-card__cat {
+      background: var(--accent-pale);
+      color: var(--accent-deep);
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .report-card__date { color: var(--text-muted); font-family: var(--font-num); }
+    .report-card__title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .report-card__text {
+      font-size: 0.84rem;
+      color: var(--text-sub);
+      line-height: 1.65;
+      flex: 1;
     }
 
-    /* ===== FAQ Accordion ===== */
-    .faq-list { max-width: 780px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
-    .faq-item {
+    /* ===== SNS Hub (2 Clean Tabs: X & Instagram) ===== */
+    .sns-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+    .sns-tab {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-sub);
+      padding: 9px 20px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+    }
+    .sns-tab.is-active { background: var(--navy); color: #FFFFFF; border-color: var(--navy); }
+    .sns-panel { display: none; }
+    .sns-panel.is-active {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .x-card {
       background: #FFFFFF;
       border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
-    .faq-q {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 18px 22px;
+    .x-card__head { display: flex; align-items: center; gap: 10px; }
+    .x-card__avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .x-card__avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 22%; }
+    .x-card__name { font-size: 0.86rem; font-weight: 800; color: var(--navy); }
+    .x-card__handle { font-size: 0.72rem; color: var(--text-muted); font-family: var(--font-num); }
+    .x-card__body { font-size: 0.84rem; color: var(--text); line-height: 1.65; flex: 1; }
+    .x-card__foot {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      padding-top: 8px;
+      border-top: 1px solid #F1F5F9;
+      display: flex;
+      justify-content: space-between;
+    }
+    .ig-card {
+      border-radius: 16px;
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      border: 1px solid var(--border);
+    }
+    .ig-card__cap {
+      position: absolute;
+      inset: auto 0 0 0;
+      background: linear-gradient(to top, rgba(15, 23, 42, 0.82), transparent);
+      color: #FFFFFF;
+      padding: 28px 14px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    /* ===== Official LINE Contact + Slim Realistic iPhone Demo ===== */
+    .line-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .line-points {
+      list-style: none;
+      margin: 20px 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .line-points li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .line-points i { color: var(--line); }
+
+    /* Slim iPhone Pro Frame (Not iPad!) */
+    .iphone-frame {
+      width: 284px;
+      margin: 0 auto;
+      background: #0F172A;
+      border-radius: 40px;
+      padding: 10px;
+      box-shadow: 0 24px 52px rgba(15, 23, 42, 0.22);
+      border: 2px solid #334155;
+      position: relative;
+    }
+    .iphone-island {
+      width: 78px;
+      height: 18px;
+      background: #0F172A;
+      border-radius: 999px;
+      position: absolute;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 5;
+    }
+    .iphone-screen {
+      background: #8CABD9;
+      border-radius: 30px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .iphone-top {
+      background: #1E293B;
+      color: #FFFFFF;
+      padding: 30px 14px 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      text-align: left;
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--navy);
+    }
+    .iphone-chat {
+      height: 220px;
+      padding: 12px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .bubble {
+      max-width: 88%;
+      padding: 8px 11px;
+      border-radius: 13px;
+      font-size: 0.75rem;
+      line-height: 1.5;
+    }
+    .bubble--bot { align-self: flex-start; background: #FFFFFF; color: var(--navy); border-top-left-radius: 3px; }
+    .bubble--user { align-self: flex-end; background: #8DE055; color: var(--navy); font-weight: 700; border-top-right-radius: 3px; }
+    .iphone-menu {
+      background: #FFFFFF;
+      border-top: 1px solid #CBD5E1;
+      padding: 8px;
+    }
+    .iphone-menu__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+    }
+    .rich-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      border-radius: 10px;
+      padding: 10px 6px;
       cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
     }
-    .faq-q i { color: var(--sky); transition: transform 0.25s ease; }
-    .faq-item.open .faq-q i { transform: rotate(180deg); }
-    .faq-a {
-      display: none;
-      padding: 0 22px 18px;
-      font-size: 0.9rem;
-      color: var(--text-sub);
-      line-height: 1.8;
-    }
-    .faq-item.open .faq-a { display: block; }
+    .rich-btn:hover { background: var(--sky-pale); border-color: var(--sky); }
+    .rich-btn i { display: block; font-size: 0.95rem; color: var(--navy); margin-bottom: 3px; }
+    .rich-btn span { display: block; font-size: 0.68rem; font-weight: 800; color: var(--navy); }
 
-    /* ===== PoliSide Promo Footer Banner ===== */
+    /* ===== PoliSide Promo Footer ===== */
     .poliside-promo {
-      background: linear-gradient(135deg, #FFF7ED 0%, #EFF6FF 100%);
-      border-top: 2px solid #FDBA74;
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      color: #FFFFFF;
       padding: 48px 0;
     }
     .poliside-promo__inner {
@@ -1232,70 +875,47 @@
     }
     .poliside-promo__badge {
       display: inline-block;
-      background: linear-gradient(135deg, var(--amber), var(--amber-deep));
+      background: var(--accent);
       color: #FFFFFF;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 800;
-      padding: 4px 12px;
+      padding: 3px 10px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
-    .poliside-promo__title { font-size: 1.3rem; font-weight: 800; color: var(--slate); margin-bottom: 6px; }
-    .poliside-promo__desc { font-size: 0.9rem; color: var(--text-sub); }
+    .poliside-promo__title { font-size: 1.25rem; font-weight: 800; margin-bottom: 6px; }
+    .poliside-promo__desc { font-size: 0.88rem; color: #CBD5E1; }
     .poliside-promo__actions { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn-outline-dark {
+    .btn-outline-light {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      border: 1.5px solid var(--slate);
-      color: var(--slate);
-      background: #FFFFFF;
-      padding: 13px 22px;
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+      color: #FFFFFF;
+      padding: 12px 20px;
       border-radius: 999px;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       text-decoration: none;
     }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.1); }
 
     .site-footer {
-      background: #071426;
+      background: #09111E;
       color: #94A3B8;
       text-align: center;
-      padding: 28px 24px 86px;
-      font-size: 0.8rem;
+      padding: 24px;
+      font-size: 0.78rem;
     }
 
-    /* ===== Floating Tech Spec Pill & Modal ===== */
-    .tech-fab {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      z-index: 1100;
-      background: rgba(11, 31, 58, 0.94);
-      color: #FFFFFF;
-      border: 1px solid rgba(56, 189, 248, 0.45);
-      padding: 11px 18px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 12px 28px rgba(11, 31, 58, 0.34);
-      backdrop-filter: blur(8px);
-      transition: transform 0.2s ease;
-    }
-    .tech-fab:hover { transform: translateY(-2px); }
-    .tech-fab i { color: var(--sky-bright); }
-
+    /* Report Detail Modal */
     .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 2100;
-      background: rgba(9, 19, 36, 0.68);
-      backdrop-filter: blur(5px);
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(4px);
       padding: 20px;
       align-items: center;
       justify-content: center;
@@ -1303,86 +923,43 @@
     .modal-backdrop.open { display: flex; }
     .modal-card {
       background: #FFFFFF;
-      border-radius: 22px;
-      max-width: 620px;
+      border-radius: 20px;
+      max-width: 580px;
       width: 100%;
-      max-height: 86vh;
+      max-height: 85vh;
       overflow-y: auto;
-      padding: 28px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      padding: 24px;
       position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
     }
     .modal-close {
       position: absolute;
-      top: 16px;
-      right: 16px;
+      top: 14px;
+      right: 14px;
       width: 34px;
       height: 34px;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: var(--bg-soft);
+      background: #FFFFFF;
       color: var(--navy);
       cursor: pointer;
-    }
-    .spec-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 18px;
-    }
-    .spec-item {
-      background: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-    }
-    .spec-item strong { display: block; font-size: 0.86rem; color: var(--navy); margin-bottom: 4px; }
-    .spec-item span { font-size: 0.78rem; color: var(--text-sub); line-height: 1.55; }
-
-    /* Mobile Bottom LINE Dock */
-    .mobile-dock {
-      display: none;
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 1050;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      border-top: 1px solid var(--border);
-      padding: 10px 16px;
-      gap: 10px;
-    }
-    .mobile-dock a {
-      flex: 1;
-      text-align: center;
-      justify-content: center;
-      padding: 11px 12px;
-      font-size: 0.84rem;
+      z-index: 2;
     }
 
-    @media (max-width: 960px) {
+    @media (max-width: 860px) {
       .site-nav { display: none; }
       .nav-toggle { display: inline-flex; }
-      .hero { padding: 28px 0 46px; }
-      .hero__grid { grid-template-columns: 1fr; gap: 26px; }
-      .hero__visual { order: -1; }
-      .hero__float-bottom { left: 10px; bottom: 10px; padding: 10px 12px; }
-      .hero__float-top { top: 10px; right: 10px; }
-      .metrics-strip__grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-      .metric-card { border-right: none; }
-      .policy-panel.is-active { grid-template-columns: 1fr; padding: 24px 20px; }
-      .line-demo-grid, .aeo-grid, .profile-grid { grid-template-columns: 1fr; }
-      .sns-panel.is-active, .report-grid { grid-template-columns: 1fr; }
-      .spec-grid { grid-template-columns: 1fr; }
-      .sec { padding: 64px 0; }
-      .tech-fab { bottom: 72px; right: 14px; font-size: 0.76rem; padding: 9px 14px; }
-      .mobile-dock { display: flex; }
+      .hero { padding: 28px 0 44px; }
+      .hero__grid { grid-template-columns: 1fr; gap: 24px; }
+      .hero__photo-card { order: -1; }
+      .metrics__grid { grid-template-columns: 1fr; gap: 12px; }
+      .policy-grid, .profile-grid, .report-grid, .sns-panel.is-active, .line-grid { grid-template-columns: 1fr; }
+      .sec { padding: 56px 0; }
+      .hero__actions a { flex: 1; justify-content: center; min-width: 220px; }
     }
   </style>
 </head>
 <body>
-  <!-- スクロール進捗バー -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
   <!-- サンプル明記リボン -->
@@ -1390,37 +967,36 @@
     <div class="sample-ribbon__inner">
       <div class="sample-ribbon__left">
         <span class="sample-ribbon__badge">PoliSide 制作サンプル</span>
-        <span>架空モデル「山田 太郎」の公式HP（LINE活用・SNS連動・AIEO/SEO対応）</span>
+        <span>架空モデル「山田 太郎」の公式HP</span>
       </div>
-      <div class="sample-ribbon__actions">
-        <button type="button" class="sample-ribbon__spec-btn" id="openSpecTop">
-          <i class="fas fa-microchip"></i> 実装技術を見る
+      <div class="sample-ribbon__right">
+        <button type="button" class="tip-toggle" id="tipToggle" aria-pressed="true">
+          <span class="tip-toggle__dot"></span>
+          <span id="tipToggleText">PoliSide解説: ON</span>
         </button>
         <a href="/#pricing" class="sample-ribbon__back">
-          <i class="fas fa-arrow-left"></i> 0円モニターを見る
+          <i class="fas fa-arrow-left"></i> 0円モニターへ戻る
         </a>
       </div>
     </div>
   </div>
 
   <!-- ヘッダー -->
-  <header class="site-header" id="siteHeader">
+  <header class="site-header">
     <div class="site-header__inner">
       <a href="#top" class="brand">
         <span class="brand__mark">山</span>
-        <span class="brand__text">
+        <span>
           <span class="brand__name">山田 太郎</span>
-          <span class="brand__kana">TARO YAMADA OFFICIAL</span>
+          <span class="brand__sub">TARO YAMADA</span>
         </span>
       </a>
-      <nav class="site-nav" aria-label="サイトナビゲーション">
-        <a href="#policy">重点政策</a>
-        <a href="#line-hub">LINE相談体験</a>
-        <a href="#sns-hub">SNS連動</a>
-        <a href="#aeo">AIEO/SEO</a>
+      <nav class="site-nav" aria-label="ナビゲーション">
+        <a href="#policy">3つの政策</a>
         <a href="#profile">プロフィール</a>
-        <a href="#report">活動報告</a>
-        <a href="#line-hub" class="site-nav__cta"><i class="fab fa-line"></i> LINEで声を届ける</a>
+        <a href="#report">活動レポート</a>
+        <a href="#sns">SNS連動</a>
+        <a href="#line" class="site-nav__cta"><i class="fab fa-line"></i> 公式LINEで相談</a>
       </nav>
       <button type="button" class="nav-toggle" id="navToggle" aria-label="メニューを開く">
         <i class="fas fa-bars"></i>
@@ -1428,23 +1004,21 @@
     </div>
   </header>
 
-  <!-- モバイルドロワーメニュー -->
+  <!-- モバイルメニュー -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer__panel">
       <div class="mobile-drawer__head">
-        <strong style="color:var(--navy);font-family:var(--font-serif);font-size:1.1rem;">山田 太郎 公式サイト</strong>
+        <strong style="color:var(--navy);">山田 太郎 公式サイト</strong>
         <button type="button" class="mobile-drawer__close" id="drawerClose" aria-label="閉じる"><i class="fas fa-times"></i></button>
       </div>
       <div class="mobile-drawer__links">
         <a href="#policy" class="drawer-link">3つの重点政策</a>
-        <a href="#line-hub" class="drawer-link">公式LINE相談体験</a>
-        <a href="#sns-hub" class="drawer-link">SNS連動フィード</a>
-        <a href="#aeo" class="drawer-link">AIEO・SEO設計</a>
-        <a href="#profile" class="drawer-link">想い・プロフィール</a>
-        <a href="#report" class="drawer-link">最新の活動レポート</a>
-        <a href="#faq" class="drawer-link">よくある質問</a>
+        <a href="#profile" class="drawer-link">プロフィール</a>
+        <a href="#report" class="drawer-link">活動レポート</a>
+        <a href="#sns" class="drawer-link">SNS連動</a>
+        <a href="#line" class="drawer-link">公式LINEで声を届ける</a>
       </div>
-      <a href="/#pricing" class="btn-primary" style="justify-content:center;margin-top:auto;">PoliSide 0円モニターへ戻る</a>
+      <a href="/#pricing" class="btn-primary" style="justify-content:center;margin-top:auto;">PoliSide 0円モニターを見る</a>
     </div>
   </div>
 
@@ -1454,582 +1028,353 @@
       <div class="container">
         <div class="hero__grid">
           <div>
-            <span class="hero__status">
-              <span class="pulse-dot"></span>
-              〇〇市で活動中 ／ 公式LINEで24時間ご意見受付中
-            </span>
-            <h1 class="hero__title">子育てと暮らしの<br>「<span class="accent-underline">あたりまえ</span>」を、<br>次の世代へ。</h1>
+            <span class="hero__pill"><span class="pulse-dot"></span>〇〇市で活動中・ご意見受付中</span>
+            <h1 class="hero__title">子育てと暮らしを、<br><span>もっと前へ。</span></h1>
             <p class="hero__lead">
-              「市役所の手続きが煩雑」「子育て支援の情報が届かない」「地域の声が議会に届いている実感がない」——。<br>
-              民間IT企業でのDX実務と2児の父としての目線で、暮らしの小さな違和感から市政をアップデートします。
+              民間IT企業での実務経験と2児の父の目線で、<br>
+              暮らしの小さな違和感から〇〇市をアップデートします。
             </p>
-            <div class="hero__id-card">
+            <div class="hero__profile-row">
               <div>
-                <div class="hero__id-name">山田 太郎 <span style="font-size:0.84rem;font-weight:600;color:var(--text-sub);">（34歳）</span></div>
-                <div class="hero__id-sub">〇〇市在住・2児の父 ／ 元IT企業プロジェクトマネージャー</div>
+                <div class="hero__profile-name">山田 太郎 <span style="font-size:0.84rem;font-weight:600;color:var(--text-muted);">（34歳）</span></div>
+                <div class="hero__profile-meta">〇〇市在住・2児の父 ／ 元IT企業プロジェクトマネージャー</div>
               </div>
-              <div class="hero__id-sns">
-                <a href="#sns-hub" aria-label="X連携を見る"><i class="fab fa-x-twitter"></i></a>
-                <a href="#sns-hub" aria-label="Instagram連携を見る"><i class="fab fa-instagram"></i></a>
-                <a href="#line-hub" aria-label="公式LINEを体験"><i class="fab fa-line"></i></a>
+              <div class="hero__sns">
+                <a href="#sns" aria-label="Xを見る"><i class="fab fa-x-twitter"></i></a>
+                <a href="#sns" aria-label="Instagramを見る"><i class="fab fa-instagram"></i></a>
+                <a href="#line" aria-label="公式LINE"><i class="fab fa-line"></i></a>
               </div>
             </div>
             <div class="hero__actions">
-              <a href="#policy" class="btn-primary">3つの重点政策を見る <i class="fas fa-arrow-down"></i></a>
-              <a href="#line-hub" class="btn-line"><i class="fab fa-line"></i> 公式LINEで声を届ける</a>
+              <a href="#policy" class="btn-primary">3つの重点政策を見る</a>
+              <a href="#line" class="btn-line"><i class="fab fa-line"></i> 公式LINEで声を届ける</a>
             </div>
           </div>
+          <div class="hero__photo-card">
+            <div class="media-frame media-frame--4x3">
+              <img src="images/hero.webp" alt="山田太郎 ポートレート（制作サンプル）">
+            </div>
+          </div>
+        </div>
 
-          <div class="hero__visual">
-            <div class="hero__photo-frame">
-              <img src="images/hero.webp" alt="公園で笑顔を見せる山田太郎（制作サンプル）" width="1152" height="864" class="hero__photo">
-              <span class="hero__float-top"><i class="fas fa-sparkles"></i> AIEO・SNS・LINE連動モデル</span>
-              <div class="hero__float-bottom">
-                <div class="hero__float-icon"><i class="fas fa-comments"></i></div>
-                <div>
-                  <strong>地域の声をデータと対話で政策へ</strong>
-                  <span>駅頭・座談会・公式LINEで随時受付中</span>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="tech-note">
+          <span class="tech-note__tag">PoliSide 設計ポイント</span>
+          <span>名刺やチラシのQRから開いた<strong>初見3秒</strong>で「人柄・理念・公式LINE導線」が伝わる構成と、<strong>AIEO（AI検索最適化）＋SEO構造化データ</strong>を裏側に標準実装しています。</span>
         </div>
       </div>
     </section>
 
-    <!-- カウントアップ実績ストリップ -->
-    <section class="metrics-strip" id="metrics">
+    <!-- 実績数値ストリップ -->
+    <section class="metrics" id="metrics">
       <div class="container">
-        <div class="metrics-strip__grid">
-          <div class="metric-card">
-            <div class="metric-card__num"><span class="counter" data-target="128">128</span><span class="metric-card__unit">回</span></div>
-            <div class="metric-card__label">朝の駅頭あいさつ・レポート配布</div>
+        <div class="metrics__grid">
+          <div>
+            <div class="metric__num"><span class="counter" data-target="128">128</span><span class="metric__unit">回</span></div>
+            <div class="metric__label">朝の駅頭あいさつ</div>
           </div>
-          <div class="metric-card">
-            <div class="metric-card__num"><span class="counter" data-target="1240">1,240</span><span class="metric-card__unit">件</span></div>
-            <div class="metric-card__label">座談会・公式LINEで届いた地域の声</div>
+          <div>
+            <div class="metric__num"><span class="counter" data-target="1240">1,240</span><span class="metric__unit">件</span></div>
+            <div class="metric__label">座談会・LINEで届いた地域の声</div>
           </div>
-          <div class="metric-card">
-            <div class="metric-card__num"><span class="counter" data-target="24">24</span><span class="metric-card__unit">時間</span></div>
-            <div class="metric-card__label">公式LINEリッチメニュー相談受付</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-card__num"><span class="counter" data-target="100">100</span><span class="metric-card__unit">%</span></div>
-            <div class="metric-card__label">スマホ最適化・AIEO構造化データ対応</div>
+          <div>
+            <div class="metric__num"><span class="counter" data-target="3">3</span><span class="metric__unit">本柱</span></div>
+            <div class="metric__label">現場の声から整理した重点政策</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- インタラクティブ 3つの重点政策 -->
+    <!-- 3つの重点政策 -->
     <section id="policy" class="sec">
       <div class="container">
-        <div class="sec-head reveal">
+        <div class="sec-head">
           <div class="sec-head__en">3 CORE POLICIES</div>
           <h2 class="sec-head__title">暮らしを変える、3つの重点政策</h2>
-          <p class="sec-head__desc">タブを切り替えると、各政策の「現場の課題・具体的アクション・目標KPI」を確認できます。</p>
+          <p class="sec-head__desc">抽象的なスローガンではなく、明日の暮らしが楽になる具体策に絞っています。</p>
         </div>
 
-        <div class="policy-tabs reveal" role="tablist">
-          <button type="button" class="policy-tab is-active" data-policy="p1"><i class="fas fa-baby-carriage"></i> 01 子育て・教育</button>
-          <button type="button" class="policy-tab" data-policy="p2"><i class="fas fa-mobile-screen-button"></i> 02 行政DX・見える化</button>
-          <button type="button" class="policy-tab" data-policy="p3"><i class="fas fa-shield-heart"></i> 03 防災・移動・地域経済</button>
-        </div>
-
-        <!-- Policy 1 -->
-        <div class="policy-panel is-active" id="p1">
-          <div>
-            <span class="policy-panel__tag">POLICY 01 / 子育て・教育</span>
-            <h3 class="policy-panel__title">子育ての経済的負担と「手続きの壁」をなくす</h3>
-            <div class="policy-problem">
-              <strong><i class="fas fa-triangle-exclamation"></i> 現場で多く寄せられた課題</strong>
-              「病児保育や学童の空き状況が電話しないとわからない」「申請主義で使える支援制度を見落としてしまう」という声が子育て世代から多数届いています。
-            </div>
-            <div class="policy-kpi">
-              <div class="policy-kpi__label">目指すゴール（指標）</div>
-              <div class="policy-kpi__val">子育て関連の主要手続きをスマホ完結へ ＋ 学校給食・学童の負担軽減</div>
-            </div>
-          </div>
-          <div class="policy-actions-box">
-            <div class="policy-actions-box__title"><i class="fas fa-list-check"></i> 具体的な3つの実行プラン</div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> 給食費・教材費の段階的無償化</strong>
-              <p>自治体の既存事業を見直し、子育て世帯の固定費を直接軽減する財源を確保します。</p>
-            </div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> 病児保育・学童のスマホ即時予約化</strong>
-              <p>空き枠をリアルタイム可視化し、朝の忙しい時間帯でもLINE・Webから数分で予約できる仕組みを導入します。</p>
-            </div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> 通学路の危険箇所デジタルマップ公開</strong>
-              <p>保護者・地域住民からの写真投稿をもとに優先順位をつけ、歩道・街灯整備をスピード実行します。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Policy 2 -->
-        <div class="policy-panel" id="p2">
-          <div>
-            <span class="policy-panel__tag" style="background:var(--sky-pale);color:var(--sky);">POLICY 02 / 行政DX・透明化</span>
-            <h3 class="policy-panel__title">市役所に行かずに済む「スマホ完結」の行政へ</h3>
-            <div class="policy-problem">
-              <strong><i class="fas fa-triangle-exclamation"></i> 現場で多く寄せられた課題</strong>
-              「平日に仕事を休まないと手続きができない」「自分の税金が何に使われているのか分かりにくい」という現役世代の不満を解消します。
-            </div>
-            <div class="policy-kpi">
-              <div class="policy-kpi__label">目指すゴール（指標）</div>
-              <div class="policy-kpi__val">主要窓口手続きのオンライン申請率80%以上 ＋ 予算使途のグラフ可視化</div>
-            </div>
-          </div>
-          <div class="policy-actions-box">
-            <div class="policy-actions-box__title"><i class="fas fa-list-check"></i> 具体的な3つの実行プラン</div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> 「書かない・待たない」窓口とオンライン完結</strong>
-              <p>転入・証明発行・給付申請をスマホで完結させ、職員の負担軽減と住民サービスの質向上を両立します。</p>
-            </div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> 市予算・議会活動のオープンデータ公開</strong>
-              <p>難解なPDF資料ではなく、スマホで見てすぐ分かるグラフ形式で予算と議案の賛否を公開します。</p>
-            </div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> 生成AI・チャットボットの自治体窓口活用</strong>
-              <p>24時間いつでも住民が正確な行政手続きにたどり着ける案内体制を整備します。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Policy 3 -->
-        <div class="policy-panel" id="p3">
-          <div>
-            <span class="policy-panel__tag" style="background:#EFF6FF;color:var(--navy);">POLICY 03 / 防災・移動・地域経済</span>
-            <h3 class="policy-panel__title">高齢者も現役世代も、歩いて安心して暮らせる街</h3>
-            <div class="policy-problem">
-              <strong><i class="fas fa-triangle-exclamation"></i> 現場で多く寄せられた課題</strong>
-              「免許返納後に病院やスーパーへ行けない」「災害時の避難所情報がスマホでパッと確認できない」という不安の声が増えています。
-            </div>
-            <div class="policy-kpi">
-              <div class="policy-kpi__label">目指すゴール（指標）</div>
-              <div class="policy-kpi__val">地域オンデマンド交通の実証導入 ＋ 地元商店のデジタル発信伴走</div>
-            </div>
-          </div>
-          <div class="policy-actions-box">
-            <div class="policy-actions-box__title"><i class="fas fa-list-check"></i> 具体的な3つの実行プラン</div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> AIオンデマンド乗合交通の試験導入</strong>
-              <p>赤字の定時バス路線を見直し、スマホや電話で呼べる柔軟な地域移動サービスを推進します。</p>
-            </div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> 地元商店街のキャッシュレス・SNS集客支援</strong>
-              <p>地域の個人店が無理なく若い世代へ発信できる伴走型の地域経済DXを進めます。</p>
-            </div>
-            <div class="policy-action-item">
-              <strong><i class="fas fa-check-circle"></i> LINE連動のリアルタイム防災・避難所マップ</strong>
-              <p>災害時に避難所の混雑状況や開設情報を公式LINEから即座に受け取れる防災基盤を整えます。</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 公式LINE活用インタラクティブ体験 -->
-    <section id="line-hub" class="sec sec--soft">
-      <div class="container">
-        <div class="line-demo-grid">
-          <div class="reveal">
-            <div class="sec-head__en" style="text-align:left;">OFFICIAL LINE INTEGRATION</div>
-            <h2 class="sec-head__title" style="text-align:left;">問い合わせは「公式LINE」で<br>スマホ1つ・双方向に完結</h2>
-            <p class="sec-head__desc" style="text-align:left;">
-              昔ながらの面倒なメールフォームではなく、有権者が毎日使うLINE公式アカウントを公式サイトの窓口に統合。右のスマホ画面のリッチメニューを実際に押して、自動応答の動作を体験してみてください。
-            </p>
-            <ul class="line-feature-list">
-              <li>
-                <i class="fab fa-line"></i>
-                <div><strong>名刺・チラシのQRから3秒で友だち追加</strong><br><span style="font-size:0.82rem;color:var(--text-sub);">駅頭で出会った有権者とのつながりを逃さず蓄積できます。</span></div>
-              </li>
-              <li>
-                <i class="fas fa-robot"></i>
-                <div><strong>リッチメニュー×自動応答で24時間対応</strong><br><span style="font-size:0.82rem;color:var(--text-sub);">「地域課題の報告」「活動予定」「政策まとめ」を自動で案内。</span></div>
-              </li>
-              <li>
-                <i class="fas fa-shield-halved"></i>
-                <div><strong>公職選挙法に配慮した安全な運用設計</strong><br><span style="font-size:0.82rem;color:var(--text-sub);">政治活動期間・選挙期間それぞれのルールに沿った配信設計を支援。</span></div>
-              </li>
+        <div class="policy-grid">
+          <article class="policy-card policy-card--accent">
+            <div class="policy-card__num">POLICY 01</div>
+            <h3 class="policy-card__title">子育ての負担と手続きの壁をなくす</h3>
+            <p class="policy-card__desc">共働き・子育て世帯が安心して暮らせるよう、固定費軽減とスマホ予約化を進めます。</p>
+            <ul class="policy-card__list">
+              <li><i class="fas fa-check-circle"></i><span>給食費・教材費の段階的な負担軽減</span></li>
+              <li><i class="fas fa-check-circle"></i><span>病児保育・学童のスマホ即時予約化</span></li>
             </ul>
-            <a href="/#pricing" class="btn-line"><i class="fab fa-line"></i> このLINE連携つきHPを0円モニターで相談する</a>
-          </div>
+          </article>
 
-          <!-- 実際に動くLINEリッチメニュー体験ウィジェット -->
-          <div class="reveal">
-            <div class="line-phone">
-              <div class="line-phone__screen">
-                <div class="line-phone__header">
-                  <span><i class="fas fa-chevron-left" style="margin-right:8px;opacity:0.7;"></i>山田 太郎 公式LINE</span>
-                  <span class="line-phone__header-badge">体験デモ</span>
-                </div>
-                <div class="line-chat-log" id="lineChatLog">
-                  <div class="chat-msg chat-msg--bot">
-                    ご登録ありがとうございます！山田太郎です。<br>下のメニューをタップすると、実際の公式LINE応答イメージを体験できます👇
-                  </div>
-                </div>
-                <div class="line-richmenu">
-                  <div class="line-richmenu__hint"><i class="fas fa-hand-pointer"></i> ボタンをタップして体験</div>
-                  <div class="line-richmenu__grid">
-                    <button type="button" class="rich-btn rich-btn--amber" data-line-key="report">
-                      <i class="fas fa-camera"></i>
-                      <span>地域の困りごと報告</span>
-                    </button>
-                    <button type="button" class="rich-btn rich-btn--sky" data-line-key="schedule">
-                      <i class="fas fa-calendar-check"></i>
-                      <span>今週の駅頭・座談会</span>
-                    </button>
-                    <button type="button" class="rich-btn rich-btn--line" data-line-key="policy">
-                      <i class="fas fa-file-lines"></i>
-                      <span>1分でわかる政策</span>
-                    </button>
-                    <button type="button" class="rich-btn" data-line-key="volunteer">
-                      <i class="fas fa-handshake-angle"></i>
-                      <span>応援・ボランティア</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <article class="policy-card">
+            <div class="policy-card__num">POLICY 02</div>
+            <h3 class="policy-card__title">市役所に行かずに済む「スマホ行政」</h3>
+            <p class="policy-card__desc">民間ITの知見を活かし、紙とハンコ前提の手続きと分かりにくい予算公開を刷新します。</p>
+            <ul class="policy-card__list">
+              <li><i class="fas fa-check-circle"></i><span>転入・子育て・介護手続きのオンライン完結</span></li>
+              <li><i class="fas fa-check-circle"></i><span>市予算と議会活動のグラフ可視化</span></li>
+            </ul>
+          </article>
+
+          <article class="policy-card policy-card--navy">
+            <div class="policy-card__num">POLICY 03</div>
+            <h3 class="policy-card__title">歩いて安心して暮らせる街づくり</h3>
+            <p class="policy-card__desc">高齢者の移動不安や災害時の情報不足を防ぎ、地域のつながりを守ります。</p>
+            <ul class="policy-card__list">
+              <li><i class="fas fa-check-circle"></i><span>オンデマンド乗合交通の実証導入</span></li>
+              <li><i class="fas fa-check-circle"></i><span>LINE連動の防災・通学路安全マップ</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="tech-note">
+          <span class="tech-note__tag">AIEO / SEO対策</span>
+          <span>有権者がGoogleやChatGPTで「〇〇市 候補者 子育て」と調べた際、<strong>AIに正しく引用されるよう政策を3本に構造化</strong>し、HTML裏側のJSON-LD（Person / FAQPage）と連動させています。</span>
         </div>
       </div>
     </section>
 
-    <!-- SNS連動ハブ -->
-    <section id="sns-hub" class="sec">
-      <div class="container">
-        <div class="sec-head reveal">
-          <div class="sec-head__en">MULTI-SNS SYNC</div>
-          <h2 class="sec-head__title">X・Instagram・YouTubeと連動する<br>「生きた公式サイト」</h2>
-          <p class="sec-head__desc">作ったまま放置されるHPではなく、日々のSNS発信とシームレスに連動する設計イメージです。タブを切り替えてご覧ください。</p>
-        </div>
-
-        <div class="sns-tabs reveal" role="tablist">
-          <button type="button" class="sns-tab is-active" data-sns="sns-x"><i class="fab fa-x-twitter"></i> X（日々の速報）</button>
-          <button type="button" class="sns-tab" data-sns="sns-ig"><i class="fab fa-instagram"></i> Instagram（写真・リール）</button>
-          <button type="button" class="sns-tab" data-sns="sns-yt"><i class="fab fa-youtube"></i> 1分政策ショート動画</button>
-        </div>
-
-        <!-- X Feed -->
-        <div class="sns-panel is-active" id="sns-x">
-          <article class="x-card">
-            <div class="x-card__head">
-              <img src="images/hero.webp" alt="山田太郎アイコン" class="x-card__avatar">
-              <div>
-                <div class="x-card__name">山田 太郎｜〇〇市の未来をつくる</div>
-                <div class="x-card__handle">@yamada_taro_demo · 2時間前</div>
-              </div>
-            </div>
-            <p class="x-card__body">今朝も7時から〇〇駅北口でご挨拶！「駐輪場の定期枠が足りない」と通勤中の方からリアルな声をいただきました。さっそく現地台数と空きスペースを調査して今週中にレポートにまとめます。</p>
-            <div class="x-card__meta">
-              <span><i class="far fa-heart" style="color:#F43F5E;"></i> 84 &nbsp;&nbsp; <i class="fas fa-retweet" style="color:var(--line);"></i> 19</span>
-              <span>X連携フィード（例）</span>
-            </div>
-          </article>
-          <article class="x-card">
-            <div class="x-card__head">
-              <img src="images/hero.webp" alt="山田太郎アイコン" class="x-card__avatar">
-              <div>
-                <div class="x-card__name">山田 太郎｜〇〇市の未来をつくる</div>
-                <div class="x-card__handle">@yamada_taro_demo · 昨日</div>
-              </div>
-            </div>
-            <p class="x-card__body">市議会の一般質問の録画をチェック。子育て予算の増額は素晴らしい一方、申請手続きが紙ベースのままなのが惜しい…！スマホで3分で完結する申請フローの提案資料を作成しました。</p>
-            <div class="x-card__meta">
-              <span><i class="far fa-heart" style="color:#F43F5E;"></i> 142 &nbsp;&nbsp; <i class="fas fa-retweet" style="color:var(--line);"></i> 38</span>
-              <span>X連携フィード（例）</span>
-            </div>
-          </article>
-          <article class="x-card">
-            <div class="x-card__head">
-              <img src="images/hero.webp" alt="山田太郎アイコン" class="x-card__avatar">
-              <div>
-                <div class="x-card__name">山田 太郎｜〇〇市の未来をつくる</div>
-                <div class="x-card__handle">@yamada_taro_demo · 3日前</div>
-              </div>
-            </div>
-            <p class="x-card__body">第8回カフェ座談会を開催しました☕️ 子育て世代12名と本音トーク。「学童の長期休みのお弁当が本当に大変…」という声、同じ親として痛いほどわかります。配食サービス導入の先行自治体事例を調べます！</p>
-            <div class="x-card__meta">
-              <span><i class="far fa-heart" style="color:#F43F5E;"></i> 116 &nbsp;&nbsp; <i class="fas fa-retweet" style="color:var(--line);"></i> 27</span>
-              <span>X連携フィード（例）</span>
-            </div>
-          </article>
-        </div>
-
-        <!-- Instagram Grid -->
-        <div class="sns-panel" id="sns-ig">
-          <div class="ig-card" data-report-id="r1">
-            <img src="images/activity-station.webp" alt="朝の駅頭あいさつ">
-            <div class="ig-card__overlay">
-              <span class="ig-card__tag">#朝の駅頭 #〇〇駅北口</span>
-              <div class="ig-card__cap">今朝も笑顔でスタート！通勤通学のみなさんいってらっしゃい</div>
-            </div>
-          </div>
-          <div class="ig-card" data-report-id="r2">
-            <img src="images/activity-dialogue.webp" alt="カフェ座談会">
-            <div class="ig-card__overlay">
-              <span class="ig-card__tag">#子育て座談会 #地域の声</span>
-              <div class="ig-card__cap">第8回カフェ座談会｜病児保育と学童のリアルな課題を整理</div>
-            </div>
-          </div>
-          <div class="ig-card" data-report-id="r3">
-            <img src="images/hero.webp" alt="公園と通学路の点検">
-            <div class="ig-card__overlay">
-              <span class="ig-card__tag">#通学路安全点検 #現場主義</span>
-              <div class="ig-card__cap">LINEでいただいた危険交差点を現地調査しました</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- YouTube / Short Video -->
-        <div class="sns-panel" id="sns-yt">
-          <div class="ig-card" data-report-id="r1">
-            <img src="images/hero.webp" alt="1分でわかる山田太郎の政策">
-            <div class="ig-card__overlay">
-              <span class="ig-card__tag"><i class="fas fa-play-circle"></i> 0:58 ｜ 自己紹介ショート</span>
-              <div class="ig-card__cap">なぜ34歳IT社員が市政に挑戦するのか？1分で語ります</div>
-            </div>
-          </div>
-          <div class="ig-card" data-report-id="r2">
-            <img src="images/activity-dialogue.webp" alt="子育てDX解説動画">
-            <div class="ig-card__overlay">
-              <span class="ig-card__tag"><i class="fas fa-play-circle"></i> 1:15 ｜ 政策解説</span>
-              <div class="ig-card__cap">市役所に行かずに済む「スマホ完結の行政DX」とは？</div>
-            </div>
-          </div>
-          <div class="ig-card" data-report-id="r3">
-            <img src="images/activity-station.webp" alt="駅頭ハイライト動画">
-            <div class="ig-card__overlay">
-              <span class="ig-card__tag"><i class="fas fa-play-circle"></i> 0:45 ｜ 活動ダイジェスト</span>
-              <div class="ig-card__cap">〇〇駅北口での朝活動＆駐輪場課題の現地レポート</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- AIEO + SEO 技術対応ショーケース -->
-    <section id="aeo" class="sec sec--dark">
-      <div class="container">
-        <div class="aeo-grid">
-          <div class="reveal">
-            <div class="sec-head__en" style="text-align:left;">AIEO + SEO READY</div>
-            <h2 class="sec-head__title" style="text-align:left;">Google検索だけでなく<br>ChatGPT・AI検索にも<br>正しく引用される設計</h2>
-            <p class="sec-head__desc" style="text-align:left;">
-              今どきの有権者は「〇〇市 選挙 候補者 子育て」をGoogleやChatGPT・Perplexityで調べます。PoliSideが制作する候補者HPは、AIが人物像・政策・実績を正確に読み取れる**構造化データ（JSON-LD）とセマンティックHTML**を標準実装しています。
-            </p>
-            <div class="aeo-pills">
-              <span class="aeo-pill">Person 構造化データ</span>
-              <span class="aeo-pill">FAQPage 構造化データ</span>
-              <span class="aeo-pill">高速WebP・LCP最適化</span>
-              <span class="aeo-pill">OGP・SNSカード完備</span>
-            </div>
-          </div>
-
-          <div class="aeo-sim reveal">
-            <div class="aeo-sim__bar">
-              <strong><i class="fas fa-wand-magic-sparkles"></i> AI検索（AIEO）引用プレビュー</strong>
-              <span>質問を選んで確認</span>
-            </div>
-            <div class="aeo-prompts">
-              <button type="button" class="aeo-prompt-btn is-active" data-aeo="q1">山田太郎の政策は？</button>
-              <button type="button" class="aeo-prompt-btn" data-aeo="q2">どんな経歴の候補者？</button>
-              <button type="button" class="aeo-prompt-btn" data-aeo="q3">相談や応援の方法は？</button>
-            </div>
-            <div class="aeo-answer-box">
-              <div class="aeo-answer-box__label"><i class="fas fa-sparkles"></i> AI回答イメージ（公式サイトの構造化データから引用）</div>
-              <p class="aeo-answer-box__text" id="aeoAnswerText">
-                山田太郎氏は、①子育て・教育の負担軽減と病児保育・学童のスマホ予約化、②市役所手続きのオンライン完結と予算のオープンデータ可視化、③オンデマンド交通やLINE連動防災による街づくりの3本柱を重点政策に掲げています。
-              </p>
-              <div class="aeo-cite">
-                <span>JSON-LD: Person / FAQPage</span>
-                <span>引用元: 公式サイト構造化データ</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- プロフィール・想い -->
+    <!-- プロフィール -->
     <section id="profile" class="sec sec--soft">
       <div class="container">
-        <div class="sec-head reveal">
-          <div class="sec-head__en">PROFILE &amp; STORY</div>
-          <h2 class="sec-head__title">なぜ今、挑戦するのか</h2>
-          <p class="sec-head__desc">特別な家柄も大きな組織もない普通の会社員だからこそ、生活者と同じ目線で市政と向き合えます。</p>
+        <div class="sec-head">
+          <div class="sec-head__en">PROFILE</div>
+          <h2 class="sec-head__title">プロフィール・想い</h2>
         </div>
 
-        <div class="profile-grid reveal">
+        <div class="profile-grid">
           <div>
-            <div class="profile-photo">
-              <img src="images/activity-dialogue.webp" alt="地域住民と座談会で語り合う山田太郎（制作サンプル）" width="960" height="540">
+            <div class="profile-photo-wrap">
+              <div class="media-frame media-frame--16x9">
+                <img src="images/activity-dialogue.webp" alt="地域座談会で語り合う山田太郎（制作サンプル）">
+              </div>
             </div>
-            <div class="profile-quote">
+            <div class="profile-msg">
               <h3>「変わらない」を、あきらめたくない。</h3>
               <p>
-                子どもが生まれて初めて市役所の窓口や地域活動に深く関わるようになり、現場の職員さんが一生懸命頑張っている一方で、古い仕組みや縦割りのせいで困っている人が取り残されている現実を知りました。<br><br>
-                批判するだけの政治ではなく、現場の声をデータと対話で整理し、一歩ずつ解決策を前に進める「実務家の政治」をこの街につくりたいと考えています。
+                子どもが生まれて初めて市政を身近に感じ、古い仕組みのせいで困っている人が取り残されている現実を知りました。批判だけでなく、現場の声を対話とデータで形にする実務家の政治を目指しています。
               </p>
             </div>
           </div>
 
           <div class="timeline">
-            <div class="timeline__title"><i class="fas fa-user-check" style="color:var(--sky);margin-right:8px;"></i>プロフィール・経歴</div>
-            <div class="timeline__item">
+            <div class="timeline__head">これまでの歩み</div>
+            <div class="timeline__row">
               <div class="timeline__year">1992年</div>
-              <div class="timeline__detail">
-                <strong>〇〇市生まれ</strong>
-                <span>地元の公立小・中学校を卒業。少年野球と地域のお祭りに育てられる。</span>
-              </div>
+              <div><strong>〇〇市生まれ</strong><span>地元の公立小・中学校を卒業。</span></div>
             </div>
-            <div class="timeline__item">
+            <div class="timeline__row">
               <div class="timeline__year">2015年</div>
-              <div class="timeline__detail">
-                <strong>民間IT企業へ入社</strong>
-                <span>業務システム改善・自治体向けWebサービスのプロジェクト管理を担当。</span>
-              </div>
+              <div><strong>民間IT企業へ入社</strong><span>自治体向けWebサービス・業務DXのプロジェクト管理を担当。</span></div>
             </div>
-            <div class="timeline__item">
+            <div class="timeline__row">
               <div class="timeline__year">2021年</div>
-              <div class="timeline__detail">
-                <strong>第1子・第2子の誕生を機に地域活動へ</strong>
-                <span>PTA役員・通学路見守り・地域防災ボランティアに参加。</span>
-              </div>
+              <div><strong>第1子・第2子誕生を機に地域活動へ</strong><span>PTA役員・通学路見守り・地域防災ボランティアに参加。</span></div>
             </div>
-            <div class="timeline__item">
+            <div class="timeline__row">
               <div class="timeline__year">現在</div>
-              <div class="timeline__detail">
-                <strong>〇〇市の未来をつくる会 代表</strong>
-                <span>毎朝の駅頭活動と週末の地域座談会で住民の声を政策へ反映中。</span>
-              </div>
-            </div>
-            <div class="profile-tags">
-              <span class="profile-tag">34歳・2児の父</span>
-              <span class="profile-tag">元ITプロジェクトマネージャー</span>
-              <span class="profile-tag">趣味：ランニング・公園巡り</span>
-              <span class="profile-tag">好物：地元商店街のコロッケ</span>
+              <div><strong>〇〇市の未来をつくる会 代表</strong><span>朝の駅頭と週末のカフェ座談会で地域の声を政策へ反映中。</span></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 活動レポート（モーダル詳細付き） -->
+    <!-- 活動レポート（全3枚 厳密に16:9統一） -->
     <section id="report" class="sec">
       <div class="container">
-        <div class="sec-head reveal">
+        <div class="sec-head">
           <div class="sec-head__en">ACTIVITY REPORT</div>
           <h2 class="sec-head__title">最新の活動レポート</h2>
-          <p class="sec-head__desc">カードをクリックすると、記事詳細プレビューを確認できます。</p>
+          <p class="sec-head__desc">タップするとレポート詳細を確認できます。</p>
         </div>
 
-        <div class="report-grid reveal">
+        <div class="report-grid">
           <article class="report-card" data-report-id="r1">
-            <img src="images/activity-station.webp" alt="朝の駅前あいさつ" width="960" height="540" class="report-card__img">
+            <div class="media-frame media-frame--16x9">
+              <img src="images/activity-station.webp" alt="朝の駅前あいさつ">
+            </div>
             <div class="report-card__body">
               <div class="report-card__meta">
                 <span class="report-card__cat">駅頭活動</span>
                 <span class="report-card__date">2026.12.10</span>
               </div>
-              <h3 class="report-card__title">〇〇駅北口での朝のご挨拶｜自転車駐輪場の混雑についてご意見をいただきました</h3>
-              <p class="report-card__text">今朝は7時から2時間、北口広場にて市政レポートをお配りしました。通勤・通学中の方から駐輪場不足のリアルな課題をお聞きしました。</p>
-              <span class="report-card__more">詳細を読む <i class="fas fa-arrow-right"></i></span>
+              <h3 class="report-card__title">〇〇駅北口での朝のご挨拶｜駐輪場不足のご意見をいただきました</h3>
+              <p class="report-card__text">通勤・通学中の方から伺った一時駐輪場の混雑課題を現地確認しました。</p>
             </div>
           </article>
 
           <article class="report-card" data-report-id="r2">
-            <img src="images/activity-dialogue.webp" alt="子育て世代とのカフェ座談会" width="960" height="540" class="report-card__img">
+            <div class="media-frame media-frame--16x9">
+              <img src="images/activity-dialogue.webp" alt="カフェ座談会">
+            </div>
             <div class="report-card__body">
               <div class="report-card__meta">
                 <span class="report-card__cat">地域座談会</span>
                 <span class="report-card__date">2026.12.06</span>
               </div>
-              <h3 class="report-card__title">第8回「子育てと働き方を語るカフェ座談会」を開催しました</h3>
-              <p class="report-card__text">未就学児〜小学生を育てる保護者12名と意見交換。学童の長期休みのお弁当負担や病児保育の予約のしづらさを政策案へ整理しました。</p>
-              <span class="report-card__more">詳細を読む <i class="fas fa-arrow-right"></i></span>
+              <h3 class="report-card__title">第8回「子育てと働き方を語るカフェ座談会」を開催</h3>
+              <p class="report-card__text">保護者12名と意見交換。病児保育や学童の課題を政策案へ整理しました。</p>
             </div>
           </article>
 
           <article class="report-card" data-report-id="r3">
-            <img src="images/hero.webp" alt="通学路と公園の安全点検" width="1152" height="864" class="report-card__img">
+            <div class="media-frame media-frame--16x9">
+              <img src="images/hero.webp" alt="通学路と公園の安全点検" style="object-position: 60% 25%;">
+            </div>
             <div class="report-card__body">
               <div class="report-card__meta">
                 <span class="report-card__cat">現場調査</span>
                 <span class="report-card__date">2026.12.01</span>
               </div>
-              <h3 class="report-card__title">〇〇公園周辺と小学校通学路のカーブミラー・街灯を現地確認しました</h3>
-              <p class="report-card__text">地域の方からLINEでいただいた「夕方の見通しが悪い交差点」を実際に歩き、危険箇所マップへ反映しました。</p>
-              <span class="report-card__more">詳細を読む <i class="fas fa-arrow-right"></i></span>
+              <h3 class="report-card__title">〇〇公園周辺と通学路のカーブミラー・街灯を現地確認</h3>
+              <p class="report-card__text">公式LINEでいただいた見通しの悪い交差点を歩き、安全マップに反映しました。</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- FAQ（AIEO構造化データ連動） -->
-    <section id="faq" class="sec sec--soft">
+    <!-- SNS連動 -->
+    <section id="sns" class="sec sec--soft">
       <div class="container">
-        <div class="sec-head reveal">
-          <div class="sec-head__en">FAQ</div>
-          <h2 class="sec-head__title">よくあるご質問</h2>
-          <p class="sec-head__desc">有権者の疑問に先回りして答えるFAQは、AIEO（AI検索引用）にも非常に効果的です。</p>
+        <div class="sec-head">
+          <div class="sec-head__en">SNS</div>
+          <h2 class="sec-head__title">日々の発信（SNS連動）</h2>
         </div>
-        <div class="faq-list reveal">
-          <div class="faq-item open">
-            <button type="button" class="faq-q"><span>山田太郎の重点政策は何ですか？</span><i class="fas fa-chevron-down"></i></button>
-            <div class="faq-a">①子育て・教育の経済的負担軽減とスマホ予約化、②市役所に行かずに済む行政DXと予算の見える化、③オンデマンド交通や防災拠点整備による安心して歩ける街づくりの3本柱です。</div>
+
+        <div class="sns-tabs" role="tablist">
+          <button type="button" class="sns-tab is-active" data-sns="sns-x"><i class="fab fa-x-twitter"></i> X</button>
+          <button type="button" class="sns-tab" data-sns="sns-ig"><i class="fab fa-instagram"></i> Instagram</button>
+        </div>
+
+        <div class="sns-panel is-active" id="sns-x">
+          <article class="x-card">
+            <div class="x-card__head">
+              <div class="x-card__avatar"><img src="images/hero.webp" alt="山田太郎"></div>
+              <div>
+                <div class="x-card__name">山田 太郎</div>
+                <div class="x-card__handle">@yamada_taro_demo · 2時間前</div>
+              </div>
+            </div>
+            <p class="x-card__body">今朝も7時から〇〇駅北口でご挨拶！「駐輪場の定期枠が足りない」とリアルな声をいただきました。さっそく現地台数を調査します。</p>
+            <div class="x-card__foot"><span>♥ 84 &nbsp; ↻ 19</span><span>X連動</span></div>
+          </article>
+          <article class="x-card">
+            <div class="x-card__head">
+              <div class="x-card__avatar"><img src="images/hero.webp" alt="山田太郎"></div>
+              <div>
+                <div class="x-card__name">山田 太郎</div>
+                <div class="x-card__handle">@yamada_taro_demo · 昨日</div>
+              </div>
+            </div>
+            <p class="x-card__body">市議会の録画を確認。子育て予算は拡充されているのに、申請が紙のままなのがもったいない。スマホ完結の提案資料をまとめました。</p>
+            <div class="x-card__foot"><span>♥ 142 &nbsp; ↻ 38</span><span>X連動</span></div>
+          </article>
+          <article class="x-card">
+            <div class="x-card__head">
+              <div class="x-card__avatar"><img src="images/hero.webp" alt="山田太郎"></div>
+              <div>
+                <div class="x-card__name">山田 太郎</div>
+                <div class="x-card__handle">@yamada_taro_demo · 3日前</div>
+              </div>
+            </div>
+            <p class="x-card__body">第8回カフェ座談会を開催しました☕️ 学童の長期休みのお弁当負担について、先行自治体の配食事例を調査します！</p>
+            <div class="x-card__foot"><span>♥ 116 &nbsp; ↻ 27</span><span>X連動</span></div>
+          </article>
+        </div>
+
+        <div class="sns-panel" id="sns-ig">
+          <div class="ig-card" data-report-id="r1">
+            <div class="media-frame media-frame--16x9"><img src="images/activity-station.webp" alt="朝の駅頭あいさつ"></div>
+            <div class="ig-card__cap">#朝の駅頭 今朝も〇〇駅北口からスタート！</div>
           </div>
-          <div class="faq-item">
-            <button type="button" class="faq-q"><span>日々の意見や地域の困りごとはどこから相談できますか？</span><i class="fas fa-chevron-down"></i></button>
-            <div class="faq-a">公式LINEアカウントのリッチメニューから24時間いつでも気軽にメッセージや現場写真をお送りいただけます。いただいた声は現地確認の上、政策提案や活動レポートへ反映します。</div>
+          <div class="ig-card" data-report-id="r2">
+            <div class="media-frame media-frame--16x9"><img src="images/activity-dialogue.webp" alt="カフェ座談会"></div>
+            <div class="ig-card__cap">#子育て座談会 保護者12名と本音トーク</div>
           </div>
-          <div class="faq-item">
-            <button type="button" class="faq-q"><span>地域座談会には子ども連れでも参加できますか？</span><i class="fas fa-chevron-down"></i></button>
-            <div class="faq-a">はい、大歓迎です。私自身も2児の父ですので、お子様連れでも気兼ねなくご参加いただけるカフェやキッズスペース付きの会場で開催しています。</div>
+          <div class="ig-card" data-report-id="r3">
+            <div class="media-frame media-frame--16x9"><img src="images/hero.webp" alt="通学路安全点検" style="object-position: 60% 25%;"></div>
+            <div class="ig-card__cap">#通学路点検 LINEでいただいた箇所を調査</div>
+          </div>
+        </div>
+
+        <div class="tech-note">
+          <span class="tech-note__tag">SNS連動</span>
+          <span>日々のX・Instagram投稿と公式サイトを連動させることで、<strong>更新の手間を減らしながら「いま動いている候補者」</strong>を有権者に伝えられます。</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- お問い合わせ（公式LINE活用） -->
+    <section id="line" class="sec">
+      <div class="container">
+        <div class="line-grid">
+          <div>
+            <div class="sec-head__en" style="text-align:left;">OFFICIAL LINE</div>
+            <h2 class="sec-head__title" style="text-align:left;">ご意見・ご相談は<br>公式LINEから24時間受付</h2>
+            <p class="sec-head__desc" style="text-align:left;">
+              「この道路が危ない」「子育て支援について聞きたい」など、スマホからいつでも気軽に送れます。右のスマホ画面のボタンを押して応答イメージをお試しください。
+            </p>
+            <ul class="line-points">
+              <li><i class="fas fa-check-circle"></i><span>面倒な入力フォーム不要・LINEでそのまま相談</span></li>
+              <li><i class="fas fa-check-circle"></i><span>今週の駅頭予定や活動レポートも自動で届く</span></li>
+              <li><i class="fas fa-check-circle"></i><span>現場の写真つきで地域の困りごとを報告可能</span></li>
+            </ul>
+            <div class="tech-note tech-note--left">
+              <span class="tech-note__tag">LINE公式活用</span>
+              <span>問い合わせを公式LINEに集約することで、<strong>一度きりではなく継続的に応援・発信が届く関係</strong>を築けます。</span>
+            </div>
+          </div>
+
+          <!-- スリムなリアルiPhoneフレーム -->
+          <div>
+            <div class="iphone-frame">
+              <div class="iphone-island"></div>
+              <div class="iphone-screen">
+                <div class="iphone-top">
+                  <span>山田 太郎 公式LINE</span>
+                  <span style="font-size:0.64rem;background:var(--line);padding:2px 7px;border-radius:999px;">体験</span>
+                </div>
+                <div class="iphone-chat" id="lineChatLog">
+                  <div class="bubble bubble--bot">こんにちは！山田太郎です。<br>下のメニューをタップすると自動応答を体験できます👇</div>
+                </div>
+                <div class="iphone-menu">
+                  <div class="iphone-menu__grid">
+                    <button type="button" class="rich-btn" data-line-key="report"><i class="fas fa-camera" style="color:var(--accent);"></i><span>困りごと報告</span></button>
+                    <button type="button" class="rich-btn" data-line-key="schedule"><i class="fas fa-calendar" style="color:var(--sky-deep);"></i><span>今週の予定</span></button>
+                    <button type="button" class="rich-btn" data-line-key="policy"><i class="fas fa-file-lines" style="color:var(--line-dark);"></i><span>3つの政策</span></button>
+                    <button type="button" class="rich-btn" data-line-key="volunteer"><i class="fas fa-handshake"></i><span>応援・参加</span></button>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- PoliSide への戻り導線（制作依頼・0円モニター案内） -->
+  <!-- PoliSide 戻り導線 -->
   <section class="poliside-promo">
     <div class="container">
       <div class="poliside-promo__inner">
         <div>
-          <span class="poliside-promo__badge">先着10名様限定・初期HP制作費 0円モニター受付中</span>
-          <h2 class="poliside-promo__title">この技術・デザインの候補者公式HPを、初期0円・月額5,000円のみで制作します</h2>
-          <p class="poliside-promo__desc">LINE公式アカウント連携・SNS連動・AIEO/SEO構造化データ・スマホ最適化まで、PoliSideが一貫して伴走構築します。</p>
+          <span class="poliside-promo__badge">先着10名限定・初期HP制作費 0円モニター</span>
+          <h2 class="poliside-promo__title">このクオリティの候補者公式HPを、月額5,000円のみで制作します</h2>
+          <p class="poliside-promo__desc">LINE公式連携・SNS連動・AIEO/SEO対応まで、PoliSideが伴走して構築します。</p>
         </div>
         <div class="poliside-promo__actions">
-          <a href="/#pricing" class="btn-outline-dark"><i class="fas fa-arrow-left"></i> PoliSideの料金・条件を見る</a>
-          <a href="https://lin.ee/en5smI7" target="_blank" rel="noopener" class="btn-line"><i class="fab fa-line"></i> 無料相談を予約する（LINE）</a>
+          <a href="/#pricing" class="btn-outline-light"><i class="fas fa-arrow-left"></i> 料金・条件を見る</a>
+          <a href="https://lin.ee/en5smI7" target="_blank" rel="noopener" class="btn-line"><i class="fab fa-line"></i> 無料相談を予約する</a>
         </div>
       </div>
     </div>
   </section>
 
   <footer class="site-footer">
-    <p>&copy; 2026 山田 太郎（PoliSide 制作サンプルページ） ／ 本ページは制作イメージ・実装技術確認用の架空モデルです。</p>
+    <p>&copy; 2026 山田 太郎（PoliSide 制作サンプルページ） ／ 架空モデルです。</p>
   </footer>
 
-  <!-- 実装技術インスペクターボタン -->
-  <button type="button" class="tech-fab" id="openSpecFab">
-    <i class="fas fa-microchip"></i> このHPの実装技術を見る
-  </button>
-
-  <!-- モバイル下部固定ドック -->
-  <div class="mobile-dock">
-    <a href="#line-hub" class="btn-line"><i class="fab fa-line"></i> 公式LINE体験</a>
-    <a href="/#pricing" class="btn-primary">0円モニター詳細</a>
-  </div>
-
-  <!-- モーダル（技術仕様 / 活動レポート詳細 共用） -->
+  <!-- 活動レポート詳細モーダル -->
   <div class="modal-backdrop" id="demoModal" aria-hidden="true">
     <div class="modal-card">
       <button type="button" class="modal-close" id="modalClose" aria-label="閉じる"><i class="fas fa-times"></i></button>
@@ -2038,100 +1383,43 @@
   </div>
 
   <script>
-    document.documentElement.classList.add('js-ready');
-
-    // 1. Scroll progress bar & sticky header shadow
+    // Scroll progress
     const progressEl = document.getElementById('scrollProgress');
-    const headerEl = document.getElementById('siteHeader');
     window.addEventListener('scroll', () => {
       const h = document.documentElement;
-      const scrolled = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
-      progressEl.style.width = Math.min(100, Math.max(0, scrolled)) + '%';
-      headerEl.classList.toggle('is-scrolled', window.scrollY > 24);
+      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+      progressEl.style.width = Math.min(100, Math.max(0, pct)) + '%';
     }, { passive: true });
 
-    // 2. Scroll reveal + Counter animation
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    // PoliSide Tech Tips ON/OFF toggle
+    const tipBtn = document.getElementById('tipToggle');
+    const tipTxt = document.getElementById('tipToggleText');
+    tipBtn.addEventListener('click', () => {
+      const hidden = document.body.classList.toggle('hide-tips');
+      tipBtn.setAttribute('aria-pressed', String(!hidden));
+      tipTxt.textContent = hidden ? 'PoliSide解説: OFF' : 'PoliSide解説: ON';
+    });
 
+    // Counter animation
     const metricsEl = document.getElementById('metrics');
     let counted = false;
-    const countIO = new IntersectionObserver((entries) => {
+    new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting && !counted) {
         counted = true;
         document.querySelectorAll('.counter').forEach(el => {
           const target = Number(el.dataset.target);
           const start = performance.now();
-          const duration = 900;
           function step(now) {
-            const p = Math.min(1, (now - start) / duration);
-            const val = Math.round(target * (1 - Math.pow(1 - p, 3)));
-            el.textContent = val.toLocaleString('ja-JP');
+            const p = Math.min(1, (now - start) / 800);
+            el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('ja-JP');
             if (p < 1) requestAnimationFrame(step);
           }
           requestAnimationFrame(step);
         });
       }
-    }, { threshold: 0.3 });
-    if (metricsEl) countIO.observe(metricsEl);
+    }, { threshold: 0.3 }).observe(metricsEl);
 
-    // 3. Policy interactive tabs
-    document.querySelectorAll('.policy-tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.policy-tab').forEach(b => b.classList.remove('is-active'));
-        document.querySelectorAll('.policy-panel').forEach(p => p.classList.remove('is-active'));
-        btn.classList.add('is-active');
-        document.getElementById(btn.dataset.policy).classList.add('is-active');
-      });
-    });
-
-    // 4. LINE Rich Menu interactive chat simulator
-    const lineResponses = {
-      report: {
-        user: '地域の困りごとを報告したい',
-        bot: 'ご連絡ありがとうございます！写真と場所（〇〇小学校の交差点など）をこのままチャットでお送りください。私が現地を確認し、対応状況をLINEでご報告します。'
-      },
-      schedule: {
-        user: '今週の駅頭・座談会の予定は？',
-        bot: '📅 今週の活動予定\n・火/木 7:00〜9:00 〇〇駅北口\n・土 14:00〜 カフェ座談会（お子様連れ歓迎）\nお近くにお越しの際はぜひお声がけください！'
-      },
-      policy: {
-        user: '1分でわかる重点政策を見たい',
-        bot: '山田太郎の3本柱です👇\n① 給食費軽減＆病児保育スマホ予約\n② 市役所に行かない行政DX＆予算見える化\n③ オンデマンド交通＆LINE連動防災'
-      },
-      volunteer: {
-        user: 'ボランティア・応援に参加したい',
-        bot: '心強いお言葉ありがとうございます！チラシ折り・ポスター貼付（PoliDash連携でスマホから30分〜参加OK）など、ご無理のない範囲でお手伝いいただけます。'
-      }
-    };
-    const chatLog = document.getElementById('lineChatLog');
-    document.querySelectorAll('.rich-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const data = lineResponses[btn.dataset.lineKey];
-        if (!data) return;
-        const u = document.createElement('div');
-        u.className = 'chat-msg chat-msg--user';
-        u.textContent = data.user;
-        chatLog.appendChild(u);
-        chatLog.scrollTop = chatLog.scrollHeight;
-        setTimeout(() => {
-          const b = document.createElement('div');
-          b.className = 'chat-msg chat-msg--bot';
-          b.innerHTML = data.bot.replace(/\n/g, '<br>');
-          chatLog.appendChild(b);
-          chatLog.scrollTop = chatLog.scrollHeight;
-        }, 260);
-      });
-    });
-
-    // 5. SNS Hub tabs
+    // SNS tabs
     document.querySelectorAll('.sns-tab').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.sns-tab').forEach(b => b.classList.remove('is-active'));
@@ -2141,92 +1429,64 @@
       });
     });
 
-    // 6. AIEO Simulator
-    const aeoAnswers = {
-      q1: '山田太郎氏は、①子育て・教育の負担軽減と病児保育・学童のスマホ予約化、②市役所手続きのオンライン完結と予算のオープンデータ可視化、③オンデマンド交通やLINE連動防災による街づくりの3本柱を重点政策に掲げています。',
-      q2: '1992年〇〇市生まれの34歳（2児の父）。2015年に民間IT企業へ入社し自治体向けWebサービス等のプロジェクト管理を担当。地域PTAや防災活動を経て「〇〇市の未来をつくる会」代表として活動しています。',
-      q3: '公式サイトに統合された「山田太郎 公式LINE」のリッチメニューから24時間いつでも地域の困りごと相談・写真報告・ボランティア参加の連絡が可能です。'
+    // LINE simulator
+    const lineResponses = {
+      report: { user: '地域の困りごとを報告したい', bot: 'ありがとうございます！場所と写真をこのままお送りください。現地を確認してご報告します。' },
+      schedule: { user: '今週の予定は？', bot: '・火/木 7:00〜 〇〇駅北口\n・土 14:00〜 カフェ座談会\nぜひお気軽にお声がけください！' },
+      policy: { user: '3つの政策を見たい', bot: '①子育て負担軽減＆スマホ予約\n②市役所に行かない行政DX\n③オンデマンド交通＆防災マップ' },
+      volunteer: { user: '応援・参加したい', bot: 'ありがとうございます！チラシ折りやポスター貼付など、30分から無理なくご参加いただけます。' }
     };
-    const aeoText = document.getElementById('aeoAnswerText');
-    document.querySelectorAll('.aeo-prompt-btn').forEach(btn => {
+    const chatLog = document.getElementById('lineChatLog');
+    document.querySelectorAll('.rich-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.aeo-prompt-btn').forEach(b => b.classList.remove('is-active'));
-        btn.classList.add('is-active');
-        aeoText.textContent = aeoAnswers[btn.dataset.aeo];
+        const d = lineResponses[btn.dataset.lineKey];
+        if (!d) return;
+        const u = document.createElement('div');
+        u.className = 'bubble bubble--user';
+        u.textContent = d.user;
+        chatLog.appendChild(u);
+        chatLog.scrollTop = chatLog.scrollHeight;
+        setTimeout(() => {
+          const b = document.createElement('div');
+          b.className = 'bubble bubble--bot';
+          b.innerHTML = d.bot.replace(/\n/g, '<br>');
+          chatLog.appendChild(b);
+          chatLog.scrollTop = chatLog.scrollHeight;
+        }, 220);
       });
     });
 
-    // 7. FAQ Accordion
-    document.querySelectorAll('.faq-q').forEach(btn => {
-      btn.addEventListener('click', () => {
-        btn.parentElement.classList.toggle('open');
-      });
-    });
-
-    // 8. Mobile Drawer
+    // Mobile drawer
     const drawer = document.getElementById('mobileDrawer');
     document.getElementById('navToggle').addEventListener('click', () => drawer.classList.add('open'));
     document.getElementById('drawerClose').addEventListener('click', () => drawer.classList.remove('open'));
     drawer.addEventListener('click', e => { if (e.target === drawer) drawer.classList.remove('open'); });
     document.querySelectorAll('.drawer-link').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
 
-    // 9. Modal (Tech Inspector & Activity Reports)
+    // Report detail modal
     const modal = document.getElementById('demoModal');
     const modalBody = document.getElementById('modalBody');
-    function openModal(html) {
-      modalBody.innerHTML = html;
-      modal.classList.add('open');
-    }
     document.getElementById('modalClose').addEventListener('click', () => modal.classList.remove('open'));
     modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('open'); });
-
-    const specHtml = `
-      <span style="display:inline-block;background:var(--sky-pale);color:var(--sky);font-size:0.74rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:8px;">POLISIDE TECHNICAL SPEC</span>
-      <h3 style="font-family:var(--font-serif);font-size:1.35rem;color:var(--navy);margin-bottom:8px;">このサンプルHPに組み込まれている今どきの技術</h3>
-      <p style="font-size:0.86rem;color:var(--text-sub);">PoliSideではテンプレートの当てはめだけでなく、選挙現場で「検索され・つながり・票に結びつく」ためのモダン技術を一式構築します。</p>
-      <div class="spec-grid">
-        <div class="spec-item"><strong>1. AIEO＋SEO構造化データ</strong><span>Person・FAQPage等のJSON-LDを実装し、Google検索とChatGPT等のAI回答の両方で正確に引用される設計。</span></div>
-        <div class="spec-item"><strong>2. 公式LINE双方向導線</strong><span>メールフォームではなくLINE公式アカウント＆リッチメニューを窓口にし、友だち登録と地域相談を最大化。</span></div>
-        <div class="spec-item"><strong>3. SNSマルチ連動設計</strong><span>X・Instagram・YouTubeショートの発信を公式サイトと連動させ、更新の手間を減らしつつ最新感を維持。</span></div>
-        <div class="spec-item"><strong>4. 超高速・スマホ最適設計</strong><span>WebP軽量画像とクリーンHTMLで駅頭QRスキャンから3秒以内に表示。モバイル専用固定バー＆メニュー完備。</span></div>
-      </div>
-      <div style="margin-top:20px;text-align:center;">
-        <a href="/#pricing" class="btn-line" style="justify-content:center;">先着10名限定・初期0円モニターの詳細を見る</a>
-      </div>
-    `;
-    document.getElementById('openSpecTop').addEventListener('click', () => openModal(specHtml));
-    document.getElementById('openSpecFab').addEventListener('click', () => openModal(specHtml));
-
     const reports = {
-      r1: {
-        cat: '駅頭活動', date: '2026.12.10', img: 'images/activity-station.webp',
-        title: '〇〇駅北口での朝のご挨拶｜自転車駐輪場の混雑についてご意見をいただきました',
-        body: '今朝は7時から9時まで、〇〇駅北口広場にて市政レポートをお配りしました。通勤・通学で毎日駅を利用されている方から「一時利用の駐輪場が朝8時には満車になってしまい困っている」という切実な声をいただきました。<br><br>さっそく午前中に駅周辺の市営駐輪場の空き区画と民間遊休地を確認。次回レポートおよび公式LINEにて具体的な改善提案を共有します。'
-      },
-      r2: {
-        cat: '地域座談会', date: '2026.12.06', img: 'images/activity-dialogue.webp',
-        title: '第8回「子育てと働き方を語るカフェ座談会」を開催しました',
-        body: '週末の午後、地域のカフェをお借りして未就学児〜小学生を育てる保護者12名の皆さまと意見交換を行いました。<br><br>特に要望が集中したのは「病児保育の予約が電話のみで繋がらない」「夏休みの学童のお弁当負担が大きい」の2点。先行自治体で導入されているLINE予約・配食サービスの予算規模を調査し、重点政策01へ具体化しました。'
-      },
-      r3: {
-        cat: '現場調査', date: '2026.12.01', img: 'images/hero.webp',
-        title: '〇〇公園周辺と小学校通学路のカーブミラー・街灯を現地確認しました',
-        body: '公式LINEのリッチメニューから地域の方にお送りいただいた「夕方の見通しが悪くヒヤッとする交差点」を現地調査しました。<br><br>現場の写真と時間帯別の交通量を記録し、通学路の危険箇所マップに追加。地域の町内会役員の方とも情報を共有し、改善要望をまとめていきます。'
-      }
+      r1: { cat: '駅頭活動', date: '2026.12.10', img: 'images/activity-station.webp', title: '〇〇駅北口での朝のご挨拶｜駐輪場不足のご意見をいただきました', body: '今朝は7時から2時間、北口広場にてご挨拶を行いました。通勤中の方から「朝8時には一時駐輪場が満車になる」との声をいただき、周辺の空き区画を現地確認しました。' },
+      r2: { cat: '地域座談会', date: '2026.12.06', img: 'images/activity-dialogue.webp', title: '第8回「子育てと働き方を語るカフェ座談会」を開催', body: '保護者12名の皆さまと意見交換を行いました。特に要望の多かった「病児保育のスマホ予約」と「学童の長期休み弁当負担」について先行自治体事例を調査しています。' },
+      r3: { cat: '現場調査', date: '2026.12.01', img: 'images/hero.webp', title: '〇〇公園周辺と通学路のカーブミラー・街灯を現地確認', body: '公式LINEからいただいた見通しの悪い交差点を実際に歩き、時間帯別の交通量を確認して安全マップへ反映しました。' }
     };
     document.querySelectorAll('[data-report-id]').forEach(el => {
       el.addEventListener('click', () => {
         const r = reports[el.dataset.reportId];
         if (!r) return;
-        openModal(`
-          <img src="${r.img}" alt="${r.title}" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin-bottom:16px;">
-          <div style="display:flex;gap:10px;align-items:center;font-size:0.78rem;margin-bottom:8px;">
-            <span style="background:var(--amber-pale);color:var(--amber-deep);font-weight:800;padding:2px 9px;border-radius:4px;">${r.cat}</span>
+        modalBody.innerHTML = `
+          <div class="media-frame media-frame--16x9" style="border-radius:12px;margin-bottom:16px;"><img src="${r.img}" alt="${r.title}"></div>
+          <div style="display:flex;gap:8px;align-items:center;font-size:0.76rem;margin-bottom:8px;">
+            <span style="background:var(--accent-pale);color:var(--accent-deep);font-weight:800;padding:2px 8px;border-radius:4px;">${r.cat}</span>
             <span style="color:var(--text-muted);">${r.date}</span>
           </div>
-          <h3 style="font-family:var(--font-serif);font-size:1.25rem;color:var(--navy);margin-bottom:12px;line-height:1.45;">${r.title}</h3>
-          <p style="font-size:0.9rem;color:var(--text-sub);line-height:1.85;">${r.body}</p>
-        `);
+          <h3 style="font-size:1.15rem;font-weight:800;color:var(--navy);margin-bottom:10px;line-height:1.45;">${r.title}</h3>
+          <p style="font-size:0.9rem;color:var(--text-sub);line-height:1.8;">${r.body}</p>
+        `;
+        modal.classList.add('open');
       });
     });
   </script>
