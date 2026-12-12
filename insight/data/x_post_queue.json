@@ -48,6 +48,13 @@
       "product": "PoliStep",
       "parent": "地盤・看板・カバンなしの無所属新人がやりがちな失敗。\n\n「ロゴ・名刺・政策文言の推敲だけで2ヶ月溶かし、現場に立つ時間が足りなくなること」\n\n最小構成（政治団体届出・政策3本柱・HP＆LINE）が整ったら即現場へ。無料DXで固定費を削り行動量を積む6ヶ月計画はリプ欄👇",
       "reply": "▼ 地盤なし無所属新人の6ヶ月スケジュール＆費用配分\nhttps://polistep.jp/guides/independent-newcomer-6month-activity-budget?utm_source=x&utm_medium=organic_social&utm_campaign=day7_6month_budget&utm_content=reply_link"
+    },
+    {
+      "id": "campaign_zero_yen_hp_polistep",
+      "label": "【新着】先着10名・初期HP制作0円モニター＋無料PoliStep",
+      "product": "PoliSide",
+      "parent": "無所属・新人の選挙準備で一番もったいないのが「制作費だけで数十万円消える」こと。\n\nPoliSideでは先着10名限定で、通常5万円の候補者HP初期制作費を【0円モニター】で受付中（月額5,000円〜・継続＋印刷条件あり）。\n日々の活動管理PoliStepも完全0円です。詳細はリプ欄👇",
+      "reply": "▼ 初期HP制作0円モニター（PoliSide・先着10名）\nhttps://poliside.net/?utm_source=x&utm_medium=organic_social&utm_campaign=zero_yen_hp_monitor&utm_content=reply_link#pricing\n\n▼ 10秒で活動ノルマ＆費用試算（PoliStep・無料）\nhttps://polistep.jp/simulator?utm_source=x&utm_medium=organic_social&utm_campaign=zero_yen_hp_monitor&utm_content=reply_sim"
     }
   ],
   "sister_guides": [
@@ -129,16 +136,23 @@
       "url": "https://polidash.jp/guides/election-day-poster-operation-checklist"
     },
     {
+      "id": "polidash:free-election-poster-apps-comparison",
+      "product": "PoliDash",
+      "title": "政治・選挙ポスター作成にCanvaは使える？他の無料アプリ・業者・PoliDashとの徹底比較",
+      "lead": "政治・選挙ポスター作成でCanvaはAdobe Express・PowerPoint・専門業者と比べてどう違う？印刷入稿の注意点と、完成後の公営掲示板貼付を効率化する無料アプリPoliDashとの組み合わせを徹底比較します。",
+      "url": "https://polidash.jp/guides/free-election-poster-apps-comparison"
+    },
+    {
       "id": "polidash:poster-count-and-volunteer-simulation",
       "product": "PoliDash",
-      "title": "自治体規模別（50〜300箇所）選挙ポスター貼りに必要な人数・所要時間シミュレーション",
+      "title": "選挙ポスター貼りは何人必要？50〜300箇所の所要時間・必要人数シミュレーション早見表",
       "lead": "公営ポスター掲示板が50箇所・100箇所・200箇所・300箇所ある自治体で、告示日当日にポスターを貼り切るために必要なボランティア人数と完了時刻の目安を一覧で解説します。",
       "url": "https://polidash.jp/guides/poster-count-and-volunteer-simulation"
     },
     {
       "id": "polidash:election-poster-cost-and-public-subsidy",
       "product": "PoliDash",
-      "title": "選挙ポスター印刷・掲示にかかる費用相場と公費負担（税金補助）の上限計算ガイド",
+      "title": "【2027年対応】選挙ポスターの費用相場と公費負担（税金補助）の上限計算｜実質0円に近づけるコツ",
       "lead": "市議選・区議選・町村議選でかかる選挙ポスターのデザイン費・印刷費・外注貼付費の相場と、選挙公営（公費負担）でカバーされる上限額の計算方法、自己負担を最小化するコツを解説します。",
       "url": "https://polidash.jp/guides/election-poster-cost-and-public-subsidy"
     },
