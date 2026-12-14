@@ -694,7 +694,8 @@
     "primary_product": "PoliDash",
     "aeo_question": "告示日の選挙ポスター貼りボランティアを集め、当日に混乱なく動いてもらうための事前案内と地図共有の方法を教えてください。",
     "thumbnail": "/images/insight/campaign-week-7days-schedule-and-team-coordination.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-14T09:00:00+09:00"
   },
   {
     "id": "topic-042",

@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [告示日ポスター貼りボランティアの募集文面＆LINE事前案内テンプレート｜当日迷わせない役割分担とURL共有](https://poliside.net/insight/posts/poster-volunteer-recruitment-and-line-briefing-template): 告示日ポスター貼りボランティアの募集文面＆LINE事前案内テンプレート｜当日迷わせない役割分担とURL共有について、公職選挙法・政治資金規正法を厳格に遵守しながら若手候補者・地方議員が実践できる具体的なステップと、PoliSide・PoliDash・PoliStepの活用法をわかりやすく解説します。適法な政治活動のため選管への政治団体届出を最小限（代表・会計の2名）で済ませ、理念が整ったら即座に駅頭や個別訪問（地域対話）へ動き出す実践論を整理しました。
 - [政治活動用ポスター（2連ポスター）の掲示交渉のコツと貼付箇所管理｜剥がれ・期限切れを防ぐマップ運用術](https://poliside.net/insight/posts/political-activity-poster-negotiation-and-tracking): 政治活動用ポスター（2連ポスター等）の掲示交渉の進め方と、貼付箇所の地図管理・メンテナンス方法を解説。公職選挙法上の政治活動と選挙運動の区別や寄附行為の禁止事項を押さえつつ、PoliStepを活用した写真付き貼付管理とチーム共有の実務手順を紹介します。
 - [紙の住宅地図と蛍光ペンでの地域回りは限界？スマホ地図アプリで重複訪問ゼロ＆対話ログを残す政治活動DX](https://poliside.net/insight/posts/door-to-door-residential-map-vs-polistep-dx): 地域回りやポスティングで紙の住宅地図と蛍光ペンを使い続けると、共有の手間や重複・情報散逸が課題になります。公職選挙法上の戸別訪問禁止と政治活動の違いを整理しつつ、PoliStep等を活用した記録・共有の政治活動DXを解説します。
 - [選挙ポスターのサイズ規定・裏面両面テープ（タック紙）・雨天対策まで｜告示日当日の失敗を防ぐ準備完全ガイド](https://poliside.net/insight/posts/election-poster-size-tack-seal-and-weatherproof-tips): 公営掲示板用の選挙ポスター準備で迷いやすいサイズ規定、用紙選び（ユポ紙・タック紙）、雨天・強風対策、掲示責任者等の必須記載事項まで実務ポイントを整理。告示日当日に少人数で確実に貼り切る段取りとPoliDashの活用法も解説します。
