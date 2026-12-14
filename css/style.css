@@ -2741,3 +2741,12 @@ button:active, .cta-btn:active, .btn-sub:active, .nav__link--cta:active, .floati
     justify-content: center;
   }
 }
+
+/* Accessibility: Reduced motion fallback for scroll-reveal elements */
+@media (prefers-reduced-motion: reduce) {
+  .animate-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

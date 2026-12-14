@@ -732,25 +732,34 @@ def update_sitemap(slug, published_at, all_articles=None):
         f.write("\n".join(lines) + "\n")
 
 
-def update_llms_txt(article_data):
-    slug = article_data["slug"]
-    title = article_data["title"]
-    lead = article_data["lead"]
-    url = f"https://poliside.net/insight/posts/{slug}"
-    line = f"- [{title}]({url}): {lead}"
-    marker = "<!-- ARTICLES_START -->"
+def update_llms_txt(article_data=None, all_articles=None):
+    if all_articles is None:
+        all_articles = load_all_articles()
+    if not all_articles:
+        return
+    start_marker = "<!-- ARTICLES_START -->"
+    end_marker = "<!-- ARTICLES_END -->"
+    lines = [
+        f"- [{art['title']}](https://poliside.net/insight/posts/{art['slug']}): {art['lead']}"
+        for art in all_articles
+    ]
+    block = f"{start_marker}\n" + "\n".join(lines) + f"\n{end_marker}"
 
     for llms_path in LLMS_TXT_PATHS:
         if not os.path.exists(llms_path):
             continue
         with open(llms_path, "r", encoding="utf-8") as f:
             content = f.read()
-        if url in content:
-            continue
-        if marker in content:
-            content = content.replace(marker, f"{marker}\n{line}")
-            with open(llms_path, "w", encoding="utf-8") as f:
-                f.write(content)
+        if start_marker in content and end_marker in content:
+            updated = re.sub(
+                r"<!-- ARTICLES_START -->.*?<!-- ARTICLES_END -->",
+                block,
+                content,
+                flags=re.DOTALL,
+            )
+            if updated != content:
+                with open(llms_path, "w", encoding="utf-8") as f:
+                    f.write(updated)
 
 
 def build_static_article_card(art, relative_prefix="", delay_class=""):
@@ -990,6 +999,23 @@ def refresh_existing_posts_seo(all_articles):
         page = re.sub(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{t_esc}">', page, count=1)
         page = re.sub(r'<meta name="twitter:description" content="[^"]*">', f'<meta name="twitter:description" content="{d_esc}">', page, count=1)
 
+        # 6b. Upgrade legacy Article JSON-LD author to enriched E-E-A-T author
+        old_author_pat = r'"author":\s*\{\s*"@type":\s*"Organization",\s*"name":\s*"PoliSide（ポリサイド）編集部",\s*"url":\s*"https://poliside\.net"\s*\}'
+        new_author_json = '''"author": {
+    "@type": "Organization",
+    "name": "PoliSide（ポリサイド）選挙DX編集部",
+    "url": "https://poliside.net/about",
+    "description": "地方選挙の立候補経験者と政治活動DXアプリ（PoliStep・PoliDash）開発陣が、公職選挙法・選管公開資料および現場実務に基づき執筆・監修",
+    "knowsAbout": ["地方選挙", "公職選挙法", "選挙公営", "政治活動DX", "候補者広報"]
+  }'''
+        page = re.sub(old_author_pat, new_author_json, page, flags=re.DOTALL)
+
+        # 6c. Make FontAwesome CDN stylesheet non-render-blocking
+        fa_blocking = '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">'
+        fa_async = '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" crossorigin="anonymous"></noscript>'
+        if fa_blocking in page and 'onload="this.media=\'all\'"' not in page:
+            page = page.replace(fa_blocking, fa_async, 1)
+
         # 7. Add hover CSS for related-card if absent & bump main.js cache query
         if ".related-card:hover" not in page and "</style>" in page:
             page = page.replace(
@@ -1103,7 +1129,8 @@ def main():
         update_home_and_insight_index(all_articles)
         if all_articles:
             update_sitemap(None, all_articles[0].get("published_at", datetime.now().strftime("%Y-%m-%d")))
-        print(f"Synced SEO/UTM/internal links across {updated} posts, homepage, insight index, and sitemap.")
+            update_llms_txt(all_articles=all_articles)
+        print(f"Synced SEO/UTM/internal links across {updated} posts, homepage, insight index, sitemap, and 3 llms.txt files.")
         return
 
     input_path = sys.argv[1]

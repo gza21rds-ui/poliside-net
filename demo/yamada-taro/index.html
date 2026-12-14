@@ -2,6 +2,14 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QVR4P6J8D5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QVR4P6J8D5');
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>山田 太郎 公式ホームページ｜PoliSide 制作サンプル</title>
@@ -1488,6 +1496,20 @@
         `;
         modal.classList.add('open');
       });
+    });
+    // GA4 LINE consultation tracking from Demo Sample page
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a');
+      if (!a || typeof gtag !== 'function') return;
+      const href = a.getAttribute('href') || '';
+      if (href.includes('lin.ee/')) {
+        gtag('event', 'add_line', {
+          event_category: 'conversion',
+          cta_location: 'demo_yamada_taro',
+          page_path: window.location.pathname,
+          link_url: href
+        });
+      }
     });
   </script>
 </body>
