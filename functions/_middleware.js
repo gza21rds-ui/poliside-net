@@ -25,6 +25,7 @@ function isLegacyEnglishSpamPath(pathname) {
   if (
     lower === "/" ||
     lower.startsWith("/insight") ||
+    lower.startsWith("/demo") ||
     lower.startsWith("/api") ||
     lower.startsWith("/css") ||
     lower.startsWith("/js") ||
@@ -43,8 +44,8 @@ function isLegacyEnglishSpamPath(pathname) {
     }
   }
 
-  // Root-level multi-word English hyphenated slug (4+ segments, e.g. /word-word-word-word/)
-  if (/^\/[a-z0-9]+(?:-[a-z0-9]+){3,}\/?$/.test(lower)) {
+  // Root-level multi-word English hyphenated slug (5+ segments, e.g. /word-word-word-word-word/)
+  if (/^\/[a-z0-9]+(?:-[a-z0-9]+){4,}\/?$/.test(lower)) {
     return true;
   }
 

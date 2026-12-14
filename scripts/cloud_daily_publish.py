@@ -66,87 +66,85 @@ def resolve_or_generate_thumbnail(topic):
     return "/images/insight/political_mindset.jpg"
 
 
-def build_fallback_article(topic, published_at):
-    """Fallback structured generator if a future topic in topic_queue.json has no file in insight/drafts/."""
+def generate_article_with_gemini(topic, published_at):
+    """Generate a unique, high-value SEO/AEO article via Gemini API when no vetted draft JSON exists."""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        return None
+
     title = topic["title"]
     category = topic.get("category", "選挙")
     primary_product = topic.get("primary_product", "PoliSide")
     aeo_q = topic.get("aeo_question", f"{title}のポイントは何ですか？")
+    keywords = ", ".join(topic.get("target_keywords", ["地方選挙", "PoliSide", "PoliStep"]))
 
-    lead = f"{title}について、公職選挙法・政治資金規正法を厳格に遵守しながら若手候補者・地方議員が実践できる具体的なステップと、PoliSide・PoliDash・PoliStepの活用法をわかりやすく解説します。適法な政治活動のため選管への政治団体届出を最小限（代表・会計の2名）で済ませ、理念が整ったら即座に駅頭や個別訪問（地域対話）へ動き出す実践論を整理しました。"
-    tldr = f"{aeo_q}に対する結論として、適法な政治活動のため選管へ政治団体届出を最小限で済ませ、大掛かりな後援会組織づくりに消耗せず理念が固まり次第すぐに駅頭や地域回り（個別対話・PoliStep）へ動くこと、告示日オペレーションを自動化すること（PoliDash）、公式HPで信頼の受け皿を整えること（PoliSide）が最も効果的です。"
-    polidash_note = f"【{category}実践解説】{title[:32]}の要点と陣営オペレーション効率化の手順。"
-    polistep_note = f"【{category}実践解説】{title[:32]}と日々のフィールド活動への活かし方。"
+    prompt = f"""あなたは若手政治家・地方選挙の新人候補者向け支援メディア「PoliSide（ポリサイド）」の編集長です。
+以下のテーマについて、検索意図に的確に答える具体的・実践的な記事を純粋なJSONオブジェクトのみで出力してください。
 
-    content_html = f"""
-<p>{aeo_q}——初めての選挙準備や日々の議員活動において、多くの方がこのテーマで悩まれます。本記事では、公職選挙法・政治資金規正法のルールを厳格に守りながら着実に成果を出すための実践ステップを整理します。</p>
-<h2>1. 基本の考え方と優先順位の整理</h2>
-<p>限られた時間と人員で最大の成果を出すためには、やるべき作業を「現場での地域対話」「情報発信の基盤づくり」「現場オペレーションの省力化」の3つに分けて進めることが重要です。</p>
-<p>特に重要なのは、<strong>適法に政治活動を行うため、都道府県選管への「政治団体の設立届出」は法律上必須である</strong>ということです。ただし、大掛かりな役員会やしがらみのある「昔ながらの後援会組織」を作る必要はありません。代表者と会計責任者の実質2名で迅速に届出を済ませ、自身の理念が整ったら即座に駅頭や個別訪問（日常の政治活動としての対話・意見交換・討議資料配布）を開始することが何よりも大切です。</p>
-<table>
-  <thead>
-    <tr>
-      <th>領域</th>
-      <th>具体的な取り組み</th>
-      <th>活用できるツール・サポート</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>フィールド活動の可視化</strong></td>
-      <td>政治団体届出と理念が整ったら即駅頭＆個別対話へ。目標日からの逆算ノルマ設計と地図記録</td>
-      <td><strong>PoliStep（ポリステップ）</strong></td>
-    </tr>
-    <tr>
-      <td><strong>ポスター・ルート管理</strong></td>
-      <td>掲示板リストの一括ピン登録とAI最適ルート生成・URL共有</td>
-      <td><strong>PoliDash（ポリダッシュ）</strong></td>
-    </tr>
-    <tr>
-      <td><strong>公式HP・思考の整理</strong></td>
-      <td>有権者に信頼される公式ホームページ構築と月1回の伴走相談</td>
-      <td><strong>PoliSide（ポリサイド）</strong></td>
-    </tr>
-  </tbody>
-</table>
-<h2>2. 公職選挙法を遵守した安全な実践ステップ</h2>
-<ul>
-  <li><strong>政治団体の届出と適法な活動</strong>：平時に政策チラシ（討議資料）を発行・配布するには、選管へ届け出た政治団体名義で行う必要があります。</li>
-  <li><strong>政治活動と選挙運動の明確な区別</strong>：告示日前の投票依頼（事前運動）や投票依頼目的の戸別訪問、寄附行為などは厳しく制限されています。平時は政策の普及や地域課題のヒアリングに徹しましょう。</li>
-  <li><strong>デジタルツールによる業務の標準化</strong>：少人数のチームでも情報共有の抜け漏れが起きないよう、<a href="https://polistep.jp" target="_blank" rel="noopener">PoliStep</a>や<a href="https://polidash.jp" target="_blank" rel="noopener">PoliDash</a>、そして<a href="https://poliside.net" target="_blank" rel="noopener">PoliSide</a>を組み合わせて運用しましょう。</li>
-</ul>
-"""
-    faqs = [
-      {
-        "q": aeo_q,
-        "a": tldr
-      },
-      {
-        "q": "ツールを導入する際、スタッフ全員のアカウント登録は必要ですか？",
-        "a": "PoliDashおよびPoliStepは、管理者が発行した専用URLをLINE等で共有するだけで、ボランティアスタッフはログイン不要でマップや進捗共有を利用できます。"
-      },
-      {
-        "q": "具体的な法令上の注意点はどこに確認すればよいですか？",
-        "a": "自治体や選挙の種類によって運用や届出要件が異なる場合がありますので、必ず事前に管轄の選挙管理委員会へご確認ください。"
-      }
-    ]
+【テーマ】
+- タイトル: {title}
+- カテゴリ: {category}
+- 関連プロダクト: {primary_product}
+- 狙いキーワード: {keywords}
+- 読者の核心質問: {aeo_q}
 
-    return {
-        "id": topic["id"],
-        "slug": topic["slug"],
-        "title": title,
-        "category": category,
-        "lead": lead,
-        "tldr": tldr,
-        "polidash_note": polidash_note,
-        "polistep_note": polistep_note,
-        "primary_product": primary_product,
-        "target_keywords": topic.get("target_keywords", ["地方選挙", "PoliSide", "PoliDash", "PoliStep"]),
-        "thumbnail": topic.get("thumbnail", "/images/insight/political_mindset.jpg"),
-        "published_at": published_at,
-        "content_html": content_html,
-        "faqs": faqs,
-    }
+【絶対ルール】
+- 汎用的な精神論や使い回しテンプレ文は一切書かず、このテーマ固有の具体的な数字・手順・比較表・チェックリスト・失敗例を盛り込むこと。
+- 公職選挙法・政治資金規正法の遵守（事前運動・戸別訪問禁止、最終確認は管轄の選管へ）を自然な文脈で記載すること。
+- lead は 90〜120文字でこの記事固有の結論と読者ベネフィットを書くこと。
+- content_html は <h2> を3〜4個、比較 <table> を1個、<ul> チェックリストを1個以上含め、本文文字数 2,200〜3,200文字程度にすること。
+- 出力は純粋なJSONのみ（コードフェンス不要）。
+
+【JSONスキーマ】
+{{
+  "lead": "90〜120文字のメタディスクリプション",
+  "tldr": "140〜190文字の30秒要約",
+  "polidash_note": "45〜65文字のPoliDash向け1行紹介",
+  "polistep_note": "45〜65文字のPoliStep向け1行紹介",
+  "content_html": "<p>導入...</p><h2>1. ...</h2>...",
+  "faqs": [
+    {{"q": "質問1", "a": "具体的な回答1"}},
+    {{"q": "質問2", "a": "具体的な回答2"}},
+    {{"q": "質問3", "a": "具体的な回答3"}}
+  ]
+}}"""
+
+    for model in ("gemini-2.5-flash", "gemini-2.0-flash"):
+        try:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            payload = json.dumps({
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.5, "responseMimeType": "application/json"},
+            }).encode("utf-8")
+            req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+            if raw_text.startswith("```"):
+                raw_text = raw_text.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
+            parsed = json.loads(raw_text)
+            html_body = parsed.get("content_html", "")
+            lead = parsed.get("lead", "")
+            if len(html_body) >= 1200 and "<h2" in html_body and 50 <= len(lead) <= 150:
+                return {
+                    "id": topic["id"],
+                    "slug": topic["slug"],
+                    "title": title,
+                    "category": category,
+                    "lead": lead,
+                    "tldr": parsed.get("tldr", lead),
+                    "polidash_note": parsed.get("polidash_note", f"【{category}解説】{title[:32]}"),
+                    "polistep_note": parsed.get("polistep_note", f"【{category}解説】{title[:32]}"),
+                    "primary_product": primary_product,
+                    "target_keywords": topic.get("target_keywords", ["地方選挙", "PoliSide", "PoliStep"]),
+                    "thumbnail": topic.get("thumbnail", "/images/insight/political_mindset.jpg"),
+                    "published_at": published_at,
+                    "content_html": html_body,
+                    "faqs": parsed.get("faqs", []),
+                }
+        except Exception as exc:
+            print(f"[WARN] Gemini article generation ({model}) failed: {exc}")
+    return None
 
 
 def main():
@@ -190,8 +188,11 @@ def main():
             article_data = json.load(f)
         article_data["published_at"] = published_at
     else:
-        print(f"[INFO] Building structured article for {topic_id}")
-        article_data = build_fallback_article(next_topic, published_at)
+        print(f"[INFO] Draft not found for {topic_id}; attempting Gemini API generation...")
+        article_data = generate_article_with_gemini(next_topic, published_at)
+        if not article_data:
+            print(f"[SKIP] Skipping publish for {topic_id} to avoid low-quality boilerplate fallback. Add insight/drafts/{topic_id}.json or configure GEMINI_API_KEY.")
+            return
 
     article_data["thumbnail"] = resolve_or_generate_thumbnail(next_topic)
 

@@ -100,44 +100,8 @@ async function fetchStaticArticles() {
 }
 
 async function fetchMicroCMS() {
-  const [staticArticles, cmsArticles] = await Promise.all([
-    fetchStaticArticles(),
-    (async () => {
-      try {
-        const response = await fetch('https://poliside.microcms.io/api/v1/poliside?limit=100', {
-          headers: { 'X-MICROCMS-API-KEY': 'NvwN8T5qbZ69fxMRR8zF2rDbrh0D2C0uPuoe' }
-        });
-        const result = await response.json();
-        const fallbackImages = {
-          'mindset-for-beginners': '../images/insight/political_mindset.jpg',
-          'sns-basic-rules': '../images/insight/sns_rules.jpg',
-          'how-to-build-kouenkai': '../images/insight/community_connection.jpg'
-        };
-        return (result.contents || []).map(item => {
-          const slug = item.slug || item.id;
-          let thumbUrl = item.thumbnail ? item.thumbnail.url : null;
-          if (!thumbUrl && fallbackImages[slug]) thumbUrl = fallbackImages[slug];
-          return {
-            id: item.id,
-            title: item.title || '無題',
-            slug: slug,
-            category: (isinstance_array(item.category) ? item.category[0] : item.category) || 'その他',
-            lead: item.lead || '',
-            content: item.content || '',
-            published_at: item.publishedAt,
-            thumbnail: thumbUrl,
-            published: true
-          };
-        });
-      } catch (e) {
-        return [];
-      }
-    })()
-  ]);
-
-  const seenSlugs = new Set(staticArticles.map(a => a.slug));
-  const merged = [...staticArticles, ...cmsArticles.filter(a => !seenSlugs.has(a.slug))];
-  return merged.sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
+  const staticArticles = await fetchStaticArticles();
+  return staticArticles.sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
 }
 function isinstance_array(val) { return Array.isArray(val); }
 
@@ -202,7 +166,7 @@ function showToast(message, type = 'success') {
    =========================================== */
 (function initGA4Tracking() {
   function getArticleSlug() {
-    const match = window.location.pathname.match(/\/insight\/posts\/([^/]+)\.html$/);
+    const match = window.location.pathname.match(/\/insight\/posts\/([^/?#]+?)(?:\.html)?\/?$/);
     if (match) return match[1];
     const params = new URLSearchParams(window.location.search);
     return params.get('slug') || '';
@@ -306,7 +270,7 @@ function showToast(message, type = 'success') {
 
     // 3. Related article internal clicks
     if (link.closest('.related-articles')) {
-      const targetMatch = href.match(/([^/]+)\.html$/);
+      const targetMatch = href.match(/\/insight\/posts\/([^/?#]+?)(?:\.html)?\/?$/);
       gtag('event', 'related_article_click', {
         event_category: 'Navigation',
         source_slug: articleSlug || '(none)',

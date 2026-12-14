@@ -28,7 +28,7 @@ TOPIC_QUEUE_PATH = os.path.join(BASE_DIR, "insight", "data", "topic_queue.json")
 SITEMAP_PATH = os.path.join(BASE_DIR, "sitemap.xml")
 HOME_HTML_PATH = os.path.join(BASE_DIR, "index.html")
 INSIGHT_INDEX_PATH = os.path.join(BASE_DIR, "insight", "index.html")
-MAIN_JS_VERSION = "20261128"
+MAIN_JS_VERSION = "20261214"
 
 LLMS_TXT_PATHS = [
     os.path.join(BASE_DIR, "llms.txt"),
@@ -389,8 +389,10 @@ def generate_static_html(article_data, all_articles=None):
         "dateModified": published_at,
         "author": {
             "@type": "Organization",
-            "name": "PoliSide（ポリサイド）編集部",
-            "url": "https://poliside.net"
+            "name": "PoliSide（ポリサイド）選挙DX編集部",
+            "url": "https://poliside.net/about",
+            "description": "地方選挙の立候補経験者と政治活動DXアプリ（PoliStep・PoliDash）開発陣が、公職選挙法・選管公開資料および現場実務に基づき執筆・監修",
+            "knowsAbout": ["地方選挙", "公職選挙法", "選挙公営", "政治活動DX", "候補者広報"]
         },
         "publisher": {
             "@type": "Organization",
@@ -564,6 +566,22 @@ def generate_static_html(article_data, all_articles=None):
       {spotlight_html}
 
       {faq_section_html}
+
+      <!-- AUTHOR_BOX_START -->
+      <aside class="author-eeat-box" style="margin-top: 40px; padding: 20px 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.03);">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: linear-gradient(135deg, #F97316, #EA580C); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+          <i class="fas fa-user-check" aria-hidden="true"></i>
+        </div>
+        <div style="flex: 1 1 280px;">
+          <div style="font-size: 0.74rem; font-weight: 800; color: #EA580C; letter-spacing: 0.04em; margin-bottom: 4px;">執筆・監修プロフィール</div>
+          <div style="font-size: 1rem; font-weight: 800; color: #0F172A; margin-bottom: 6px;">PoliSide（ポリサイド）選挙DX編集部</div>
+          <p style="margin: 0 0 8px; font-size: 0.86rem; color: #475569; line-height: 1.7;">
+            地方選挙への立候補経験者と、無料政治活動DXアプリ「PoliStep」「PoliDash」の開発運営チームが、総務省・自治体選挙管理委員会の公開資料および現場オペレーション実績に基づいて執筆・更新しています。
+          </p>
+          <a href="/about" style="font-size: 0.84rem; font-weight: 700; color: #0284C7; text-decoration: none;">運営者・編集方針を見る →</a>
+        </div>
+      </aside>
+      <!-- AUTHOR_BOX_END -->
 
       <!-- 公職選挙法・法令遵守に関する注意事項 -->
       <div style="margin-top: 40px; padding: 18px 22px; background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 12px; font-size: 0.86rem; color: #475569; line-height: 1.7;">
@@ -903,6 +921,36 @@ def refresh_existing_posts_seo(all_articles):
                 page,
                 count=1,
                 flags=re.DOTALL,
+            )
+
+        # 3d. Inject or refresh E-E-A-T Author Box right before legal disclaimer
+        author_box_html = """<!-- AUTHOR_BOX_START -->
+      <aside class="author-eeat-box" style="margin-top: 40px; padding: 20px 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.03);">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: linear-gradient(135deg, #F97316, #EA580C); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+          <i class="fas fa-user-check" aria-hidden="true"></i>
+        </div>
+        <div style="flex: 1 1 280px;">
+          <div style="font-size: 0.74rem; font-weight: 800; color: #EA580C; letter-spacing: 0.04em; margin-bottom: 4px;">執筆・監修プロフィール</div>
+          <div style="font-size: 1rem; font-weight: 800; color: #0F172A; margin-bottom: 6px;">PoliSide（ポリサイド）選挙DX編集部</div>
+          <p style="margin: 0 0 8px; font-size: 0.86rem; color: #475569; line-height: 1.7;">
+            地方選挙への立候補経験者と、無料政治活動DXアプリ「PoliStep」「PoliDash」の開発運営チームが、総務省・自治体選挙管理委員会の公開資料および現場オペレーション実績に基づいて執筆・更新しています。
+          </p>
+          <a href="/about" style="font-size: 0.84rem; font-weight: 700; color: #0284C7; text-decoration: none;">運営者・編集方針を見る →</a>
+        </div>
+      </aside>
+      <!-- AUTHOR_BOX_END -->"""
+        if "<!-- AUTHOR_BOX_START -->" in page:
+            page = re.sub(
+                r"<!-- AUTHOR_BOX_START -->.*?<!-- AUTHOR_BOX_END -->",
+                author_box_html,
+                page,
+                flags=re.DOTALL,
+            )
+        elif "<!-- 公職選挙法・法令遵守に関する注意事項 -->" in page:
+            page = page.replace(
+                "<!-- 公職選挙法・法令遵守に関する注意事項 -->",
+                author_box_html + "\n\n      <!-- 公職選挙法・法令遵守に関する注意事項 -->",
+                1,
             )
 
         # 4. Inject or refresh Related Articles section right before <!-- 記事読了後のCTA導線 -->
