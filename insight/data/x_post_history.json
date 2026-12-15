@@ -94,5 +94,11 @@
     "label": "PoliStep｜会社員のまま地方選挙へ出馬準備する現実的スケジュール",
     "sent_at": "2026-12-14T19:14:26.278075+09:00",
     "parent_weight": 276
+  },
+  {
+    "id": "polistep:station-speech-3minute-script-template",
+    "label": "PoliStep｜朝の駅頭演説で足を止めてもらう3分トーク台本テンプレート",
+    "sent_at": "2026-12-16T01:15:19.028644+09:00",
+    "parent_weight": 275
   }
 ]
