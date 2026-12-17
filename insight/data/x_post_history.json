@@ -106,5 +106,11 @@
     "label": "PoliStep｜地方選挙 活動ノルマ＆費用・供託金シミュレーター【無料・",
     "sent_at": "2026-12-16T18:57:45.442358+09:00",
     "parent_weight": 276
+  },
+  {
+    "id": "polistep:door-to-door-activity-map-dx",
+    "label": "PoliStep｜紙の住宅地図は卒業！スマホ地図で重複訪問ゼロを実現する地",
+    "sent_at": "2026-12-17T11:49:58.199626+09:00",
+    "parent_weight": 275
   }
 ]
