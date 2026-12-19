@@ -118,5 +118,11 @@
     "label": "PoliDash｜選挙ポスター貼りボランティア募集と前日LINE連絡テンプ",
     "sent_at": "2026-12-18T10:46:42.685818+09:00",
     "parent_weight": 276
+  },
+  {
+    "id": "polistep:daily-activity-goal-reverse-calculation",
+    "label": "PoliStep｜選挙日から逆算する1日の訪問・駅頭ノルマ設計法",
+    "sent_at": "2026-12-19T10:41:23.418441+09:00",
+    "parent_weight": 274
   }
 ]
