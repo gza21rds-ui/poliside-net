@@ -722,7 +722,7 @@
         });
         window.addEventListener('mouseup', function () { isDown = false; });
         rail.addEventListener('click', function (e) {
-          if (moved) { e.preventDefault(); moved = false; }
+          if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
         }, true);
       });
     })();

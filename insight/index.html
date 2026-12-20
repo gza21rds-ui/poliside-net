@@ -630,7 +630,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261128"></script>
+  <script src="../js/main.js?v=20261221"></script>
   <script>
     document.addEventListener('DOMContentLoaded', async () => {
       const grid = document.getElementById('articlesGrid');
@@ -681,18 +681,23 @@
         if (typeof renderArticleCard === 'function') {
           return renderArticleCard(article);
         }
+        const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         const icons = { '選挙': '🗳️', '議会': '🏛️', '発信': '📢', '考え方': '💡', '政策': '📋' };
         const icon = icons[article.category] || '📄';
-        const imgHtml = article.thumbnail ? `<img src="${article.thumbnail}" alt="${article.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover;">` : `<div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;">${icon}</div>`;
-        const href = article.static_url || `/insight/article.html?slug=${article.slug}`;
-        const dateStr = article.published_at ? new Date(article.published_at).toLocaleDateString('ja-JP', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+        const safeTitle = esc(article.title || '');
+        const safeCat = esc(article.category || 'その他');
+        const safeLead = article.lead ? esc(article.lead.substring(0, 80) + '...') : '';
+        const safeThumb = article.thumbnail ? esc(article.thumbnail) : '';
+        const imgHtml = safeThumb ? `<img src="${safeThumb}" alt="${safeTitle}" loading="lazy" style="width:100%;height:100%;object-fit:cover;">` : `<div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;">${icon}</div>`;
+        const href = esc(article.static_url || `/insight/article.html?slug=${encodeURIComponent(article.slug || '')}`);
+        const dateStr = esc(article.published_at ? new Date(article.published_at).toLocaleDateString('ja-JP', { year: 'numeric', month: 'long', day: 'numeric' }) : '');
         return `
-          <a href="${href}" class="insight-card animate-on-scroll visible" data-category="${article.category || 'その他'}">
+          <a href="${href}" class="insight-card animate-on-scroll visible" data-category="${safeCat}">
             <div class="insight-card__img" style="padding:0; overflow:hidden; background: var(--color-bg-alt);">${imgHtml}</div>
             <div class="insight-card__body">
-              <span class="insight-card__category">${article.category || 'その他'}</span>
-              <h3 class="insight-card__title">${article.title}</h3>
-              <p class="insight-card__lead">${article.lead ? article.lead.substring(0, 80) + '...' : ''}</p>
+              <span class="insight-card__category">${safeCat}</span>
+              <h3 class="insight-card__title">${safeTitle}</h3>
+              <p class="insight-card__lead">${safeLead}</p>
               <span class="insight-card__date">${dateStr}</span>
             </div>
           </a>`;
@@ -777,7 +782,7 @@
       "url": "https://poliside.net",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://poliside.net/ogp.png"
+        "url": "https://poliside.net/ogp.jpg"
       }
     }
   }

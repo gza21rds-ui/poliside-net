@@ -19,31 +19,26 @@ function initNavigation() {
   const navLinks = document.querySelector('.nav__links');
   const overlay = document.querySelector('.nav__overlay');
   
-  if (!hamburger) return;
-  
+  if (!hamburger || !navLinks) return;
+
+  const setMenuState = (open) => {
+    hamburger.classList.toggle('active', open);
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navLinks.classList.toggle('open', open);
+    if (overlay) overlay.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+
   hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navLinks.classList.toggle('open');
-    if (overlay) overlay.classList.toggle('open');
-    document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+    setMenuState(!navLinks.classList.contains('open'));
   });
-  
+
   if (overlay) {
-    overlay.addEventListener('click', () => {
-      hamburger.classList.remove('active');
-      navLinks.classList.remove('open');
-      overlay.classList.remove('open');
-      document.body.style.overflow = '';
-    });
+    overlay.addEventListener('click', () => setMenuState(false));
   }
-  
+
   document.querySelectorAll('.nav__link').forEach(link => {
-    link.addEventListener('click', () => {
-      hamburger.classList.remove('active');
-      navLinks.classList.remove('open');
-      if (overlay) overlay.classList.remove('open');
-      document.body.style.overflow = '';
-    });
+    link.addEventListener('click', () => setMenuState(false));
   });
 }
 
@@ -133,19 +128,35 @@ function formatDate(dateStr) {
   return new Date(dateStr).toLocaleDateString('ja-JP', { year: 'numeric', month: 'long', day: 'numeric' });
 }
 
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function renderArticleCard(article) {
   const icons = { '選挙': '🗳️', '議会': '🏛️', '発信': '📢', '考え方': '💡', '政策': '📋' };
   const icon = icons[article.category] || '📄';
-  const imgHtml = article.thumbnail ? `<img src="${article.thumbnail}" alt="${article.title}" style="width:100%;height:100%;object-fit:cover;">` : `<div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;">${icon}</div>`;
-  const href = article.static_url || `/insight/article.html?slug=${article.slug}`;
+  const safeTitle = escapeHtml(article.title || '');
+  const safeCategory = escapeHtml(article.category || 'その他');
+  const safeLead = article.lead ? escapeHtml(article.lead.substring(0, 80) + '...') : '';
+  const safeThumb = article.thumbnail ? escapeHtml(article.thumbnail) : '';
+  const rawHref = article.static_url || `/insight/article.html?slug=${encodeURIComponent(article.slug || '')}`;
+  const safeHref = escapeHtml(rawHref);
+  const imgHtml = safeThumb
+    ? `<img src="${safeThumb}" alt="${safeTitle}" loading="lazy" style="width:100%;height:100%;object-fit:cover;">`
+    : `<div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;">${icon}</div>`;
   return `
-    <a href="${href}" class="insight-card animate-on-scroll">
+    <a href="${safeHref}" class="insight-card animate-on-scroll visible" data-category="${safeCategory}">
       <div class="insight-card__img" style="padding:0; overflow:hidden; background: var(--color-bg-alt);">${imgHtml}</div>
       <div class="insight-card__body">
-        <span class="insight-card__category">${article.category || 'その他'}</span>
-        <h3 class="insight-card__title">${article.title}</h3>
-        <p class="insight-card__lead">${article.lead ? article.lead.substring(0, 80) + '...' : ''}</p>
-        <span class="insight-card__date">${formatDate(article.published_at)}</span>
+        <span class="insight-card__category">${safeCategory}</span>
+        <h3 class="insight-card__title">${safeTitle}</h3>
+        <p class="insight-card__lead">${safeLead}</p>
+        <span class="insight-card__date">${escapeHtml(formatDate(article.published_at))}</span>
       </div>
     </a>`;
 }

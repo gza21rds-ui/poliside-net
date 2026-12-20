@@ -248,6 +248,7 @@ def build_product_spotlight_html(primary_product, slug):
 
 def build_bottom_cta_html(slug):
     polistep_bottom = build_utm_url("https://polistep.jp/", slug, "article_bottom_polistep")
+    polistep_bottom_btn = build_utm_url("https://polistep.jp/", slug, "article_bottom_polistep_btn")
     polidash_bottom = build_utm_url("https://polidash.jp/", slug, "article_bottom_polidash")
     return f"""<!-- BOTTOM_CTA_START -->
     <div class="article-cta-banner" style="max-width:760px; margin:48px auto; padding:36px 28px; background:#0F172A; color:#fff; border-radius:24px; text-align:center;">
@@ -262,7 +263,7 @@ def build_bottom_cta_html(slug):
           <i class="fab fa-line" style="font-size:1.3rem;"></i>
           <span>0円HP・無料相談を予約（LINE）</span>
         </a>
-        <a href="{polistep_bottom}" data-cta-location="article_bottom_polistep_btn" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:999px; background:#0284C7; color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem;">
+        <a href="{polistep_bottom_btn}" data-cta-location="article_bottom_polistep_btn" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:999px; background:#0284C7; color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem;">
           <i class="fas fa-shoe-prints"></i> PoliStepを無料で始める
         </a>
         <a href="/#pricing" data-cta-location="article_bottom_pricing" style="display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border-radius:999px; background:rgba(255,255,255,0.1); color:#fff; text-decoration:none; font-weight:700; font-size:0.92rem;">
@@ -328,6 +329,7 @@ def build_related_articles_html(current_slug, current_category, current_product,
 def generate_static_html(article_data, all_articles=None):
     slug = article_data["slug"]
     title = article_data["title"]
+    title_escaped = html_lib.escape(title, quote=True)
     category = article_data.get("category", "選挙")
     lead = article_data["lead"]
     tldr = article_data.get("tldr", lead)
@@ -358,13 +360,15 @@ def generate_static_html(article_data, all_articles=None):
     for f in faqs:
         q = f["q"]
         a = f["a"]
+        q_esc = html_lib.escape(q)
+        a_esc = html_lib.escape(a)
         faq_html_items.append(f"""
           <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; padding:24px; margin-bottom:16px; box-shadow:0 2px 8px rgba(15,23,42,0.03);">
             <h3 style="margin-top:0; margin-bottom:10px; font-size:1.1rem; color:#0F172A; display:flex; align-items:flex-start; gap:10px;">
               <span style="background:#F97316; color:#fff; border-radius:6px; padding:2px 8px; font-size:0.85rem; font-weight:800; flex-shrink:0;">Q</span>
-              <span>{q}</span>
+              <span>{q_esc}</span>
             </h3>
-            <p style="margin-bottom:0; color:#334155; font-size:0.98rem; line-height:1.75; padding-left:34px;">{a}</p>
+            <p style="margin-bottom:0; color:#334155; font-size:0.98rem; line-height:1.75; padding-left:34px;">{a_esc}</p>
           </div>
         """)
         faq_json_items.append({
@@ -532,10 +536,10 @@ def generate_static_html(article_data, all_articles=None):
         PoliSide
       </a>
       <div class="nav__links" id="mobile-menu">
-        <a href="../../index.html" class="nav__link">TOP</a>
-        <a href="../index.html" class="nav__link">政治活動ノウハウ記事</a>
-        <a href="../../index.html#lineup" class="nav__link">サービス</a>
-        <a href="../../index.html#pricing" class="nav__link">料金</a>
+        <a href="/" class="nav__link">TOP</a>
+        <a href="/insight/" class="nav__link">政治活動ノウハウ記事</a>
+        <a href="/#can" class="nav__link">サービス</a>
+        <a href="/#pricing" class="nav__link">料金</a>
         <a href="https://lin.ee/en5smI7" data-cta-location="article_nav_line" target="_blank" rel="noopener" class="nav__link nav__link--cta">
           <i class="fab fa-line"></i> LINE相談
         </a>
@@ -559,7 +563,7 @@ def generate_static_html(article_data, all_articles=None):
     </header>
 
     <article class="article-content">
-      <img src="{rel_thumb}" alt="{title}" style="width:100%; aspect-ratio:16/9; height:auto; object-fit:cover; border-radius:16px; margin-bottom:36px; box-shadow:0 8px 24px rgba(15,23,42,0.06);">
+      <img src="{rel_thumb}" alt="{title_escaped}" style="width:100%; aspect-ratio:16/9; height:auto; object-fit:cover; border-radius:16px; margin-bottom:36px; box-shadow:0 8px 24px rgba(15,23,42,0.06);">
 
       <!-- AEO Direct Answer / TL;DR Box -->
       <div class="tldr-box">
@@ -709,7 +713,7 @@ def update_sitemap(slug, published_at, all_articles=None):
         '  </url>',
         '  <url>',
         '    <loc>https://poliside.net/about</loc>',
-        '    <lastmod>2026-08-13</lastmod>',
+        f'    <lastmod>{date_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.8</priority>',
         '  </url>',
@@ -990,10 +994,12 @@ def refresh_existing_posts_seo(all_articles):
         page = page.replace("https://poliside.net/insight/index.html", "https://poliside.net/insight/")
         page = page.replace('href="../../index.html"', 'href="/"')
         page = page.replace('href="../../index.html#', 'href="/#')
+        page = page.replace('href="/#lineup" class="nav__link">サービス</a>', 'href="/#can" class="nav__link">サービス</a>')
         page = page.replace('href="../index.html"', 'href="/insight/"')
         page = page.replace('href="../../terms.html"', 'href="/terms"')
         page = page.replace('href="../../privacy.html"', 'href="/privacy"')
         page = page.replace('href="../../law.html"', 'href="/law"')
+        page = re.sub(r'js/main\.js\?v=\d+', 'js/main.js?v=20261221', page)
 
         # 6. Sync <title>, meta description, OGP/Twitter tags from articles.json
         t_esc = html_lib.escape(art["title"], quote=True)
@@ -1051,6 +1057,7 @@ def update_sister_site_feeds(article_data):
     """
     slug = article_data["slug"]
     title = article_data["title"]
+    title_escaped = html_lib.escape(title, quote=True)
     category = article_data.get("category", "選挙")
     published_at = article_data.get("published_at", datetime.now().strftime("%Y-%m-%dT09:00:00+09:00"))
     date_jp = format_jp_date(published_at)

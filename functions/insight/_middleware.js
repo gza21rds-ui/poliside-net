@@ -16,11 +16,16 @@ export async function onRequest(context) {
   // Fetch the actual static HTML page
   const response = await context.next();
 
-  // Fetch article data from MicroCMS
+  // Fetch article data from MicroCMS (requires Cloudflare Pages env secret)
+  const apiKey = context.env?.MICROCMS_API_KEY;
+  if (!apiKey || !/^[a-zA-Z0-9_-]{1,120}$/.test(slug)) {
+    return response;
+  }
+
   try {
-    const apiRes = await fetch(`https://poliside.microcms.io/api/v1/poliside?filters=slug[equals]${slug}&limit=1`, {
+    const apiRes = await fetch(`https://poliside.microcms.io/api/v1/poliside?filters=${encodeURIComponent(`slug[equals]${slug}`)}&limit=1`, {
       headers: {
-        'X-MICROCMS-API-KEY': 'NvwN8T5qbZ69fxMRR8zF2rDbrh0D2C0uPuoe'
+        'X-MICROCMS-API-KEY': apiKey
       }
     });
     const apiData = await apiRes.json();

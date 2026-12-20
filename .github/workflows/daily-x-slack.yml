@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: poliside-main-git-push
+  cancel-in-progress: false
+
 jobs:
   notify-daily-x-post:
     runs-on: ubuntu-latest

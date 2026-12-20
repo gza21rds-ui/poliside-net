@@ -1,13 +1,22 @@
 export async function onRequestGet(context) {
   const url = new URL(context.request.url);
-  const limit = url.searchParams.get('limit') || '100';
+  const rawLimit = parseInt(url.searchParams.get('limit') || '50', 10);
+  const limit = Number.isFinite(rawLimit) ? Math.min(Math.max(rawLimit, 1), 100) : 50;
 
-  let microCmsUrl = `https://poliside.microcms.io/api/v1/poliside?limit=${limit}`;
+  const apiKey = context.env?.MICROCMS_API_KEY;
+  if (!apiKey) {
+    return new Response(JSON.stringify({ data: [] }), {
+      status: 200,
+      headers: { 'Content-Type': 'application/json;charset=UTF-8' },
+    });
+  }
+
+  const microCmsUrl = `https://poliside.microcms.io/api/v1/poliside?limit=${limit}`;
 
   const response = await fetch(microCmsUrl, {
     headers: {
-      'X-MICROCMS-API-KEY': 'NvwN8T5qbZ69fxMRR8zF2rDbrh0D2C0uPuoe'
-    }
+      'X-MICROCMS-API-KEY': apiKey,
+    },
   });
 
   const data = await response.json();

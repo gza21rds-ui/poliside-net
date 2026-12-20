@@ -95,9 +95,12 @@ def generate_post_with_gemini(item: dict) -> str:
         for model in ("gemini-2.5-flash", "gemini-2.0-flash"):
             try:
                 endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+                gen_cfg = {"temperature": 0.65, "maxOutputTokens": 800}
+                if model.startswith("gemini-2.5"):
+                    gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
                 payload = json.dumps({
                     "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {"temperature": 0.65, "maxOutputTokens": 400},
+                    "generationConfig": gen_cfg,
                 }).encode("utf-8")
                 req = urllib.request.Request(
                     endpoint,
@@ -136,13 +139,15 @@ def fetch_remote_polistep_guides() -> list:
             slug = g.get("slug")
             if not slug:
                 continue
+            raw_pub = str(g.get("published_at") or "2026-12-01")
+            pub_iso = raw_pub if "T" in raw_pub else f"{raw_pub}T09:00:00+09:00"
             out.append({
                 "id": f"polistep:{slug}",
                 "product": "PoliStep",
                 "title": g.get("title", ""),
                 "lead": g.get("description", ""),
                 "url": f"https://polistep.jp/guides/{slug}",
-                "published_at": g.get("published_at", "2026-12-01") + "T09:00:00+09:00",
+                "published_at": pub_iso,
             })
         return out
     except Exception as exc:
@@ -339,6 +344,15 @@ def main():
     queue_data = load_json(QUEUE_PATH, {"initial_week": [], "sister_guides": []})
     articles = load_json(ARTICLES_PATH, [])
     history = load_json(HISTORY_PATH, [])
+
+    # 同日（JST）の重複送信ガード（cron遅延や誤った連続実行での二重消費を防止）
+    today_prefix = now_jst.strftime("%Y-%m-%d")
+    force_send = os.environ.get("FORCE_SEND", "").strip() == "1"
+    if not dry_run and not force_send:
+        already_today = [h for h in history if str(h.get("sent_at", "")).startswith(today_prefix)]
+        if already_today:
+            print(f"[SKIP] Already sent today ({today_prefix} JST): {already_today[-1].get('id')}. Set FORCE_SEND=1 to override.")
+            return
 
     post = select_next_post(queue_data, articles, history)
     print(f"[INFO] Selected post: {post['id']} ({post['label']})")
