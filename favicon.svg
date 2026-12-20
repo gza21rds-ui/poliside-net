@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
-  <rect width="120" height="120" rx="28" fill="#ffffff" />
-  
-  <!-- Left Pillar (The Candidate - Orange) -->
-  <path d="M 36 28 C 36 23.5 39.5 20 44 20 C 48.5 20 52 23.5 52 28 L 52 92 C 52 96.5 48.5 100 44 100 C 39.5 100 36 96.5 36 92 Z" fill="#F97316"/>
-  
-  <!-- Right Arch (The Supporter / PoliSide - Light Blue) overlapping and forming a 'P' -->
-  <path d="M 44 20 L 74 20 C 93.8 20 110 36.2 110 56 C 110 75.8 93.8 92 74 92 L 44 92 Z M 52 36 L 52 76 L 74 76 C 85 76 94 67 94 56 C 94 45 85 36 74 36 Z" fill="#0EA5E9" fill-rule="evenodd" opacity="0.95"/>
+  <rect width="120" height="120" rx="28" fill="#FFFFFF"/>
+  <!-- Right Upper Arch (PoliSide - Sky Blue #0EA5E9) raised so it clearly forms P, not D -->
+  <path d="M 38 20 L 68 20 C 85.2 20 97 31.2 97 46 C 97 60.8 85.2 72 68 72 L 38 72 Z M 46 36 L 46 56 L 67 56 C 74.2 56 79 51.6 79 46 C 79 40.4 74.2 36 67 36 Z" fill="#0EA5E9" fill-rule="evenodd"/>
+  <!-- Left Pillar in FRONT (Candidate - Orange #F97316) -->
+  <rect x="28" y="20" width="18" height="80" rx="9" fill="#F97316"/>
 </svg>
