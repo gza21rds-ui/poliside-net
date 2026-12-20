@@ -10,3 +10,7 @@
 /insight/data/*
   Cache-Control: no-cache, no-store, must-revalidate
   Access-Control-Allow-Origin: *
+
+/404.html
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=86400

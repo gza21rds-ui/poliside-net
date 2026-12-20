@@ -104,11 +104,14 @@ def build_mid_article_cta_html(primary_product, slug):
           <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">2027年統一地方選キャンペーンで全機能0円。スマホ1つで活動記録・目標逆算・SNS日報生成まで完結します。</p>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="{polistep_url}" data-cta-location="article_mid_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem; white-space:nowrap;">
+          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#EA580C; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+            <i class="fas fa-calculator"></i> 10秒ノルマ試算（登録不要）
+          </a>
+          <a href="{polistep_url}" data-cta-location="article_mid_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
             <i class="fas fa-shoe-prints"></i> PoliStepを無料で試す
           </a>
-          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#fff; color:#0284C7; border:1px solid #7DD3FC; padding:10px 14px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
-            <i class="fas fa-calculator"></i> 10秒ノルマ試算
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+            <i class="fab fa-line"></i> 0円HP・無料LINE相談
           </a>
         </div>
       </aside>
@@ -123,11 +126,14 @@ def build_mid_article_cta_html(primary_product, slug):
           <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">住所リストを貼るだけで地図化＆スタッフへLINE共有。告示日当日のポスター貼りを最速で完了できます。</p>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="{url}" data-cta-location="article_mid_polidash" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#10B981; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem; white-space:nowrap;">
+          <a href="{url}" data-cta-location="article_mid_polidash" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#10B981; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
             <i class="fas fa-map-location-dot"></i> PoliDashを無料で試す
           </a>
           <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#fff; color:#0284C7; border:1px solid #BAE6FD; padding:10px 14px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
             <i class="fas fa-shoe-prints"></i> 活動ノルマ試算（PoliStep）
+          </a>
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+            <i class="fab fa-line"></i> 0円HP・無料LINE相談
           </a>
         </div>
       </aside>
