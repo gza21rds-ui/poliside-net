@@ -1,0 +1,370 @@
+/* ==========================================================================
+   PoliSide Home Theme — Morning Light & Real Election Photography
+   Loaded on index.html after css/style.css (zero impact on subpages).
+   Typography strictly unified to Noto Sans JP + Inter.
+   ========================================================================== */
+
+body[data-theme="1"] {
+  --color-primary: #0F3438;
+  --color-primary-light: #2A5256;
+  --color-accent: #DF6B27;
+  --color-accent-dark: #C25719;
+  --color-accent-pale: rgba(223, 107, 39, 0.09);
+  --color-bg: #F8F6F1;
+  --color-bg-alt: #EFF3F2;
+  --color-border: #DDE6E5;
+}
+
+body[data-theme="1"] .nav {
+  background: rgba(248, 246, 241, 0.92);
+}
+
+/* ---------- Common Photo Frame ---------- */
+.emo-photo {
+  position: relative;
+  overflow: hidden;
+  background: #1E293B;
+}
+.emo-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.emo-photo:hover img {
+  transform: scale(1.035);
+}
+
+/* ---------- HERO (Morning Light + Real Photo) ---------- */
+body[data-theme="1"] .mainimg {
+  padding: 112px 24px 76px;
+  background: linear-gradient(135deg, #F8F6F1 0%, #EDF5F4 48%, #E1F0EE 82%, #F8F6F1 100%);
+}
+body[data-theme="1"] .mainimg__inner {
+  max-width: 1120px;
+  gap: 44px;
+}
+body[data-theme="1"] .mainimg__content {
+  flex: 1.04;
+}
+body[data-theme="1"] .mainimg__graphic.hero-illustration {
+  flex: 1.06;
+  max-width: 540px;
+  display: block;
+}
+
+.hero-bg-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.hero-bg-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.10;
+  filter: blur(12px) saturate(1.1);
+  transform: scale(1.08);
+}
+
+/* Refined Editorial Monitor Notice */
+body[data-theme="1"] .hero-campaign-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #0F3438 !important;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 52, 56, 0.14);
+  border-left: 3px solid #D46525;
+  box-shadow: 0 2px 10px rgba(15, 52, 56, 0.05);
+  margin-bottom: 18px;
+}
+body[data-theme="1"] .hero-campaign-pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(15, 52, 56, 0.28);
+  border-left-color: #D46525;
+  box-shadow: 0 6px 18px rgba(15, 52, 56, 0.08);
+}
+body[data-theme="1"] .hero-campaign-pill__badge {
+  background: transparent;
+  color: #C85A1B;
+  border: 1px solid rgba(200, 90, 27, 0.45);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+body[data-theme="1"] .hero-campaign-pill__text {
+  color: #1E293B;
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+body[data-theme="1"] .hero-campaign-pill__strike {
+  color: #94A3B8;
+  font-family: var(--font-accent);
+  font-size: 0.8rem;
+  margin: 0 4px;
+}
+body[data-theme="1"] .hero-campaign-pill__text strong {
+  color: #0F3438;
+  font-weight: 800;
+  border-bottom: 2px solid rgba(212, 101, 37, 0.45);
+  padding-bottom: 1px;
+}
+body[data-theme="1"] .hero-campaign-pill__arrow {
+  color: #0F3438;
+  opacity: 0.55;
+  font-size: 0.72rem;
+}
+
+.emo-hero-frame {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 26px 60px rgba(15, 23, 42, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  aspect-ratio: 4 / 3;
+  background: #0F172A;
+}
+.emo-hero-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(255, 250, 240, 0.06) 0%, rgba(15, 52, 56, 0.18) 100%);
+  pointer-events: none;
+}
+.emo-hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: none;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.emo-hero-frame:hover img {
+  transform: scale(1.03);
+}
+.emo-hero-caption {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 3;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 12px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+.emo-hero-caption__tag {
+  font-family: var(--font-accent);
+  font-weight: 800;
+  font-size: 0.84rem;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: #0F3438;
+  background: #E8F2F1;
+  padding: 5px 9px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.emo-hero-caption__text {
+  font-size: 0.74rem;
+  line-height: 1.48;
+  color: var(--color-text);
+  border-left: 1px solid var(--color-border);
+  padding-left: 12px;
+  text-align: left;
+}
+
+/* ---------- EMO FIELD ARCHIVE BAND (between #worry and #can) ---------- */
+.emo-interlude {
+  padding: 76px 0;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(135deg, #0B2629 0%, #143E42 100%);
+}
+.emo-interlude__inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 28px;
+  position: relative;
+  z-index: 2;
+}
+.emo-interlude__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  margin-bottom: 36px;
+}
+.emo-interlude__eyebrow {
+  display: inline-block;
+  font-family: var(--font-accent);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #F2B58A;
+}
+.emo-interlude__title {
+  color: #fff !important;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(1.28rem, 2.1vw, 1.72rem);
+  line-height: 1.55;
+  letter-spacing: 0.03em;
+  margin: 0;
+}
+.emo-interlude__desc {
+  max-width: 360px;
+  font-size: 0.86rem;
+  line-height: 1.85;
+  color: rgba(255, 255, 255, 0.78);
+  margin: 0;
+}
+.emo-interlude__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.emo-film-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  padding: 9px 9px 13px;
+  backdrop-filter: blur(6px);
+}
+.emo-film-card:nth-child(2n) {
+  margin-top: 18px;
+}
+.emo-film-card__img {
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.emo-film-card__meta {
+  display: block;
+  font-family: var(--font-accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 3px;
+  font-weight: 700;
+  color: #F2B58A;
+}
+.emo-film-card__cap {
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+/* Harmonized Deep Teal Surfaces */
+body[data-theme="1"] .hp-mockup-showcase,
+body[data-theme="1"] .pricing-monitor-banner {
+  background: linear-gradient(135deg, #0D2D30 0%, #17494D 100%);
+}
+
+/* Allow YouTube video play interaction */
+body[data-theme="1"] .youtube-wrapper iframe {
+  pointer-events: auto;
+}
+
+/* ---------- BOTTOM CTA Photo Backdrop ---------- */
+.cta-section.emo-cta-photo {
+  position: relative;
+  overflow: hidden;
+  padding: 96px 0;
+  color: #fff;
+  background: #0B2629;
+}
+.emo-cta-photo__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.emo-cta-photo__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.28;
+}
+.emo-cta-photo__veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(circle at center, rgba(11, 38, 41, 0.56) 0%, rgba(11, 38, 41, 0.92) 85%);
+}
+.cta-section.emo-cta-photo .container {
+  position: relative;
+  z-index: 2;
+}
+.cta-section.emo-cta-photo .cta-section__title {
+  color: #fff !important;
+}
+.cta-section.emo-cta-photo .cta-section__sub {
+  color: rgba(255, 255, 255, 0.86) !important;
+}
+.cta-section.emo-cta-photo .cta-note {
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+.cta-section.emo-cta-photo .cta-note strong {
+  color: #FDBA74 !important;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  body[data-theme="1"] .mainimg {
+    padding: 88px 18px 54px;
+  }
+  body[data-theme="1"] .mainimg__inner {
+    flex-direction: column;
+    text-align: left;
+    gap: 28px;
+  }
+  body[data-theme="1"] .mainimg__graphic.hero-illustration {
+    order: -1;
+    max-width: 100% !important;
+  }
+  .emo-hero-frame {
+    aspect-ratio: auto;
+  }
+  .emo-hero-frame img {
+    aspect-ratio: 4 / 3;
+  }
+  .emo-hero-caption {
+    position: static;
+    border-radius: 0 0 20px 20px;
+    border-top: 1px solid var(--color-border);
+    box-shadow: none;
+    padding: 10px 12px;
+  }
+  .emo-interlude__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .emo-interlude__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .emo-film-card:nth-child(2n) {
+    margin-top: 0;
+  }
+}

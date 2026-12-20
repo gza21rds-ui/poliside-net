@@ -36,15 +36,17 @@
   <!-- Favicon -->
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <meta name="theme-color" content="#0F172A">
+  <meta name="theme-color" content="#0F3438">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="images/home/hero-morning-station.webp" fetchpriority="high">
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" as="style">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" crossorigin="anonymous"><style>.animate-on-scroll{opacity:1!important;transform:none!important}</style></noscript>
   <link rel="stylesheet" href="css/style.css?v=20261212c">
+  <link rel="stylesheet" href="css/emo-home.css?v=20261220">
 
   <!-- JSON-LD: WebSite / Organization / Service -->
   <script type="application/ld+json">
@@ -109,7 +111,7 @@
   ]
   </script>
 </head>
-<body>
+<body data-theme="1">
 
   <!-- ===== NAVIGATION ===== -->
   <nav class="nav" role="navigation" aria-label="メインナビゲーション">
@@ -139,6 +141,7 @@
 
   <!-- ===== HERO ===== -->
   <section class="mainimg">
+    <div class="hero-bg-photo" aria-hidden="true"><img src="images/home/hero-morning-station.webp" alt="" width="1800" height="1202"></div>
     <!-- Decorative background circles -->
     <div class="hero-deco-circle" style="width:500px;height:500px;top:-100px;right:-100px;background:radial-gradient(circle,rgba(249,115,22,0.12),transparent 70%);"></div>
     <div class="hero-deco-circle" style="width:400px;height:400px;bottom:-80px;left:-80px;background:radial-gradient(circle,rgba(14,165,233,0.10),transparent 70%);"></div>
@@ -146,10 +149,10 @@
 
     <div class="mainimg__inner">
       <div class="mainimg__content">
-        <!-- 先着10名限定 0円キャンペーン告知ピル -->
+        <!-- 先着10名限定 モニター告知（落ち着いたエディトリアルデザイン） -->
         <a href="#pricing" class="hero-campaign-pill">
-          <span class="hero-campaign-pill__badge">先着10名限定</span>
-          <span class="hero-campaign-pill__text">初期HP制作費 <span class="hero-campaign-pill__strike">50,000円</span><strong>0円モニター開放中</strong></span>
+          <span class="hero-campaign-pill__badge">先着10名モニター</span>
+          <span class="hero-campaign-pill__text">初期HP制作費 <span class="hero-campaign-pill__strike">50,000円</span> → <strong>0円で開放中</strong></span>
           <i class="fas fa-chevron-right hero-campaign-pill__arrow"></i>
         </a>
 
@@ -172,21 +175,23 @@
             <div class="cta-btn__shimmer"></div>
             <svg viewBox="0 0 24 24" class="line-icon" xmlns="http://www.w3.org/2000/svg"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
             <span class="cta-btn__text">
-              <span class="cta-btn__sub">先着10名限定・初期HP制作費0円モニター受付中</span>
+              <span class="cta-btn__sub">初回60分無料・LINEでかんたん予約</span>
               <span class="cta-btn__main">無料相談を予約する（LINE）</span>
             </span>
             <i class="fas fa-arrow-right cta-btn__arrow"></i>
           </a>
-          <div class="hero-cta-annotation">
-            <span class="badge-accent">先着10名</span>
-            <span>初回相談無料・初期HP制作費0円モニター受付中（月額5,000円〜）</span>
-          </div>
         </div>
       </div>
 
-      <!-- Hero SVG Illustration: Concrete UI/Product Mockups for Accompaniment -->
+      <!-- Hero Real Election Photo -->
       <div class="mainimg__graphic hero-illustration">
-        <img src="images/hero-online-support-happy.webp" alt="カジュアルな空間で候補者と戦略を壁打ちするPoliSide伴走サポート" width="1024" height="1024" fetchpriority="high" decoding="async" class="hero-image-render" style="width: 100%; height: auto; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.15); display: block;" />
+        <div class="emo-hero-frame">
+          <img src="images/home/hero-morning-station.webp" alt="朝の駅前で市民に笑顔で歩み寄り挨拶する選挙活動の記録" width="1800" height="1202" fetchpriority="high" decoding="async" style="object-position:26% 22%;">
+          <div class="emo-hero-caption">
+            <span class="emo-hero-caption__tag">07:15 AM</span>
+            <span class="emo-hero-caption__text">最初の一歩は、誰かと目を合わせることから。<br>同じ現場を歩いた当事者が、隣で言葉とWebを整えます。</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -289,6 +294,49 @@
               <li>自分の想いが有権者に届いているか不安だ</li>
             </ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FIELD ARCHIVE (現場の記録) ===== -->
+    <section class="emo-interlude" aria-label="現場の記録">
+      <div class="emo-interlude__inner">
+        <div class="emo-interlude__head animate-on-scroll">
+          <div>
+            <span class="emo-interlude__eyebrow">Field Archive — Morning Light</span>
+            <h2 class="emo-interlude__title">机上の空論ではなく、<br>同じ朝を歩いた当事者だから、隣に立てる。</h2>
+          </div>
+          <p class="emo-interlude__desc">駅頭で立ち止まってくれた1人の笑顔も、チラシを受け取ってもらえない冷たい朝も。現場の温度を知っているから、飾らない言葉と届くWeb設計ができます。</p>
+        </div>
+        <div class="emo-interlude__grid animate-on-scroll">
+          <figure class="emo-film-card">
+            <div class="emo-photo emo-film-card__img">
+              <img src="images/home/field-morning.webp" alt="朝の駅頭、ひとりの挨拶から信頼は始まる。" width="1280" height="852" decoding="async" style="object-position:50% 22%;">
+            </div>
+            <span class="emo-film-card__meta">01 / MORNING</span>
+            <figcaption class="emo-film-card__cap">朝の駅頭、ひとりの挨拶から信頼は始まる。</figcaption>
+          </figure>
+          <figure class="emo-film-card">
+            <div class="emo-photo emo-film-card__img">
+              <img src="images/home/field-listening.webp" alt="世代を超えて届くのは、自分の言葉で語る政策。" width="1400" height="933" decoding="async" style="object-position:48% 20%;">
+            </div>
+            <span class="emo-film-card__meta">02 / LISTENING</span>
+            <figcaption class="emo-film-card__cap">世代を超えて届くのは、自分の言葉で語る政策。</figcaption>
+          </figure>
+          <figure class="emo-film-card">
+            <div class="emo-photo emo-film-card__img">
+              <img src="images/home/field-digital.webp" alt="街での出会いを、スマホの公式HPとLINEへ繋ぐ。" width="1280" height="853" decoding="async" style="object-position:50% 24%;">
+            </div>
+            <span class="emo-film-card__meta">03 / DIGITAL</span>
+            <figcaption class="emo-film-card__cap">街での出会いを、スマホの公式HPとLINEへ繋ぐ。</figcaption>
+          </figure>
+          <figure class="emo-film-card">
+            <div class="emo-photo emo-film-card__img">
+              <img src="images/home/field-footwork.webp" alt="等身大の活動が、そのまま応援したくなる物語に。" width="1280" height="852" decoding="async" style="object-position:50% 22%;">
+            </div>
+            <span class="emo-film-card__meta">04 / FOOTWORK</span>
+            <figcaption class="emo-film-card__cap">等身大の活動が、そのまま応援したくなる物語に。</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -774,7 +822,11 @@
   </div>
 
   <!-- ===== CTA (Bottom) ===== -->
-  <section class="section section--alt cta-section">
+  <section class="section section--alt cta-section emo-cta-photo">
+    <div class="emo-cta-photo__bg" aria-hidden="true">
+      <img src="images/home/cta-bridge.webp" alt="" width="1280" height="855" loading="lazy" decoding="async" style="object-position:50% 28%;">
+    </div>
+    <div class="emo-cta-photo__veil" aria-hidden="true"></div>
     <div class="container animate-on-scroll">
       <h2 class="cta-section__title">まずは、ひとりで抱えないことから。</h2>
       <p class="cta-section__sub">あなたの想いを、聞かせてください。</p>
