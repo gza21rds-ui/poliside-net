@@ -155,13 +155,17 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
     for h in history:
         sent_map[h["id"]] = h.get("sent_at", "")
 
-    # 1. Initial curated 7-day sequence first (PoliStep-heavy from Day 4 onwards)
+    # 1. Initial curated sequence first (Day 0 launch video + Days 1-7 + 0-yen campaign)
     for entry in queue_data.get("initial_week", []):
         if entry["id"] not in sent_map:
             return {
                 "id": entry["id"],
                 "label": entry["label"],
                 "product": entry["product"],
+                "account": entry.get(
+                    "account",
+                    "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+                ),
                 "parent": trim_to_x_weight(entry["parent"]),
                 "reply": entry["reply"],
                 "source": "initial_week",
@@ -229,6 +233,7 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
         "id": chosen["id"],
         "label": f"{chosen['product']}｜{short_title[:28]}",
         "product": chosen["product"],
+        "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
         "parent": parent_text,
         "reply": reply_text,
         "source": "auto_rotation_polistep_first",
@@ -238,6 +243,10 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
 def send_slack(webhook_url: str, post: dict, date_str: str):
     p_weight = x_weight(post["parent"])
     r_weight = x_weight(post["reply"])
+    account_note = post.get(
+        "account",
+        "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+    )
 
     blocks = [
         {
@@ -253,7 +262,7 @@ def send_slack(webhook_url: str, post: dict, date_str: str):
             "elements": [
                 {
                     "type": "mrkdwn",
-                    "text": f"*テーマ:* {post['label']}　|　*親ポスト:* {p_weight}/280　|　*リプライ:* {r_weight}/280",
+                    "text": f"*テーマ:* {post['label']}\n*投稿先:* {account_note}\n*文字数:* 親ポスト {p_weight}/280　|　リプライ {r_weight}/280",
                 }
             ],
         },
