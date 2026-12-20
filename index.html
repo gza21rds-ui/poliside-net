@@ -12,7 +12,7 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PoliSide（ポリサイド）｜初期HP制作0円モニター受付中・若手政治家の選挙準備伴走支援</title>
-  <meta name="description" content="PoliSide（ポリサイド）公式サイト。先着10名限定で候補者ホームページ制作の初期費用が0円モニター（通常5万円・月額5,000円〜）。地盤・看板・カバンなしから挑む若手政治家・新人候補者向けに、初回60分無料LINE相談、無料DXアプリPoliStep・PoliDashで伴走支援します。">
+  <meta name="description" content="PoliSide（ポリサイド）公式サイト。先着10名限定で候補者ホームページ制作の初期費用が0円モニター（通常5万円・月額5,000円〜）。初回60分無料LINE相談、無料DXアプリPoliStep・PoliDashで若手政治家・新人候補者を伴走支援します。">
   <meta name="keywords" content="PoliSide,ポリサイド,政治家 ホームページ 作成 0円,候補者HP,若手議員,候補者支援,伴走型サポート,選挙準備,立候補">
   <meta name="author" content="PoliSide">
   <meta name="format-detection" content="telephone=no">
@@ -47,6 +47,7 @@
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" crossorigin="anonymous"><style>.animate-on-scroll{opacity:1!important;transform:none!important}</style></noscript>
   <link rel="stylesheet" href="css/style.css?v=20261212c">
   <link rel="stylesheet" href="css/emo-home.css?v=20261220b">
+  <link rel="stylesheet" href="css/slim-home.css?v=20261220c">
 
   <!-- JSON-LD: WebSite / Organization / Service -->
   <script type="application/ld+json">
@@ -111,7 +112,7 @@
   ]
   </script>
 </head>
-<body data-theme="1">
+<body data-theme="1" class="is-slim">
 
   <!-- ===== NAVIGATION ===== -->
   <nav class="nav" role="navigation" aria-label="メインナビゲーション">
@@ -121,61 +122,52 @@
         PoliSide
       </a>
       <div class="nav__links" id="mobile-menu">
-        <a href="/" class="nav__link">TOP</a>
-        <a href="/insight/" class="nav__link">政治活動ノウハウ記事</a>
-        <a href="#lineup" class="nav__link">サービス</a>
+        <a href="#can" class="nav__link">支援内容</a>
         <a href="#pricing" class="nav__link">料金</a>
         <a href="#story" class="nav__link">運営者</a>
+        <a href="/insight/" class="nav__link">ノウハウ記事</a>
         <a href="https://lin.ee/en5smI7" data-cta-location="home_nav" target="_blank" rel="noopener" class="nav__link nav__link--cta">
           <i class="fab fa-line"></i> LINE相談
         </a>
       </div>
       <button class="nav__hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="mobile-menu" type="button" style="background:none;border:none;cursor:pointer;">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
     </div>
     <div class="nav__overlay"></div>
   </nav>
 
-  <!-- ===== HERO ===== -->
-  <section class="mainimg">
+  <!-- ===== 1. HERO ===== -->
+  <section id="top" class="mainimg">
     <div class="hero-bg-photo" aria-hidden="true"><img src="images/home/hero-morning-station.webp" alt="" width="1800" height="1202"></div>
-    <!-- Decorative background circles -->
-    <div class="hero-deco-circle" style="width:500px;height:500px;top:-100px;right:-100px;background:radial-gradient(circle,rgba(249,115,22,0.12),transparent 70%);"></div>
-    <div class="hero-deco-circle" style="width:400px;height:400px;bottom:-80px;left:-80px;background:radial-gradient(circle,rgba(14,165,233,0.10),transparent 70%);"></div>
-    <div class="hero-deco-circle" style="width:300px;height:300px;top:50%;left:40%;background:radial-gradient(circle,rgba(249,115,22,0.06),transparent 70%);"></div>
 
     <div class="mainimg__inner">
       <div class="mainimg__content">
-        <!-- 先着10名限定 モニター告知（落ち着いたエディトリアルデザイン） -->
         <a href="#pricing" class="hero-campaign-pill">
           <span class="hero-campaign-pill__badge">先着10名モニター</span>
-          <span class="hero-campaign-pill__text">初期HP制作費 <span class="hero-campaign-pill__strike">50,000円</span> → <strong>0円で開放中</strong></span>
+          <span class="hero-campaign-pill__text">初期HP制作 <span class="hero-campaign-pill__strike">50,000円</span> → <strong>0円で開放中</strong></span>
           <i class="fas fa-chevron-right hero-campaign-pill__arrow"></i>
         </a>
 
-        <!-- 信頼マイクロバッジ群 -->
         <div class="hero-trust-badges">
           <span class="hero-badge"><i class="fas fa-gift"></i> 初回60分無料</span>
-          <span class="hero-badge"><i class="fas fa-laptop"></i> オンライン全国対応</span>
-          <span class="hero-badge"><i class="fas fa-user-shield"></i> 完全秘密厳守</span>
+          <span class="hero-badge"><i class="fas fa-laptop"></i> 全国オンライン</span>
+          <span class="hero-badge"><i class="fas fa-user-shield"></i> 秘密厳守</span>
+          <span class="hero-badge"><i class="fas fa-balance-scale"></i> 政党・無所属不問</span>
         </div>
 
-        <p class="mainimg__sub">初めての選挙・20〜40代の挑戦を伴走支援</p>
+        <p class="mainimg__sub">初めての選挙・20〜40代の挑戦へ</p>
         <h1 class="mainimg__title">政治の挑戦を、<br><span class="highlight">ひとりにしない。</span></h1>
         <p class="mainimg__desc">
-          地盤・看板・カバンなしからの挑戦に、隣に立つ伴走パートナー。<br>
-          政策の言語化から候補者HP構築・SNS戦略まで一緒に考えます。
+          立候補経験者が隣に立ち、候補者HP制作から<br class="pc-only">日々の発信・戦略まで伴走支援します。
         </p>
-        
+
         <div class="hero-cta-wrapper">
           <a href="https://lin.ee/en5smI7" data-cta-location="home_hero" target="_blank" rel="noopener" class="cta-btn--hero">
             <div class="cta-btn__shimmer"></div>
             <svg viewBox="0 0 24 24" class="line-icon" xmlns="http://www.w3.org/2000/svg"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
             <span class="cta-btn__text">
-              <span class="cta-btn__sub">初回60分無料・LINEでかんたん予約</span>
+              <span class="cta-btn__sub">初回60分無料・無理な営業ゼロ</span>
               <span class="cta-btn__main">無料相談を予約する（LINE）</span>
             </span>
             <i class="fas fa-arrow-right cta-btn__arrow"></i>
@@ -183,213 +175,130 @@
         </div>
       </div>
 
-      <!-- Hero Real Election Photo -->
       <div class="mainimg__graphic hero-illustration">
         <div class="emo-hero-frame">
-          <img src="images/home/hero-morning-station.webp" alt="朝の駅前で市民に笑顔で歩み寄り挨拶する選挙活動の記録" width="1800" height="1202" fetchpriority="high" decoding="async" style="object-position:26% 22%;">
-          <div class="emo-hero-caption">
+          <img src="images/home/hero-morning-station.webp" alt="朝の駅前で市民に笑顔で挨拶する選挙活動の記録" width="1800" height="1202" fetchpriority="high" decoding="async" style="object-position:26% 22%;">
+          <div class="emo-hero-caption emo-hero-caption--slim">
             <span class="emo-hero-caption__tag">07:15 AM</span>
-            <span class="emo-hero-caption__text">最初の一歩は、誰かと目を合わせることから。<br>同じ現場を歩いた当事者が、隣で言葉とWebを整えます。</span>
+            <span class="emo-hero-caption__text">同じ現場を歩いた当事者が伴走します</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-<!-- 4大安心コミットメントバー -->
-  <div class="trust-guarantee-bar">
-    <div class="container">
-      <div class="trust-guarantee-grid">
-        <div class="trust-guarantee-item">
-          <div class="trust-icon"><i class="fas fa-user-lock"></i></div>
-          <div class="trust-text">
-            <strong>完全秘密厳守</strong>
-            <span>相談内容は外部に一切非公開</span>
-          </div>
-        </div>
-        <div class="trust-guarantee-item">
-          <div class="trust-icon"><i class="fas fa-hand-holding-heart"></i></div>
-          <div class="trust-text">
-            <strong>無理な営業ゼロ</strong>
-            <span>契約の強要や押し売りは一切なし</span>
-          </div>
-        </div>
-        <div class="trust-guarantee-item">
-          <div class="trust-icon"><i class="fas fa-balance-scale"></i></div>
-          <div class="trust-text">
-            <strong>政党・会派・無所属不問</strong>
-            <span>あらゆる立場・志を歓迎します</span>
-          </div>
-        </div>
-        <div class="trust-guarantee-item">
-          <div class="trust-icon"><i class="fas fa-video"></i></div>
-          <div class="trust-text">
-            <strong>全国どこでもオンライン</strong>
-            <span>ZoomやLINEで全国からご相談可能</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <main class="contents-body">
-    <!-- ===== FREE DX TOOL EARLY CALLOUT (PoliStep) ===== -->
-    <section style="background: linear-gradient(135deg, #F0F9FF 0%, #FFFFFF 100%); border-bottom: 1px solid #E2E8F0; padding: 24px 0;">
-      <div class="container">
-        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; background:#FFFFFF; border:1.5px solid #7DD3FC; border-radius:16px; padding:18px 22px; box-shadow:0 4px 16px rgba(14,165,233,0.06);">
-          <div style="flex:1 1 320px;">
-            <span style="display:inline-block; background:#E0F2FE; color:#0369A1; font-size:0.74rem; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:6px;">まずは無料ツールから始める方へ</span>
-            <div style="font-size:1.05rem; font-weight:800; color:#0F172A; margin-bottom:4px;">日々の政治活動マップ＆10秒ノルマ試算「PoliStep」を完全0円で開放中</div>
-            <p style="margin:0; font-size:0.86rem; color:#475569; line-height:1.6;">LINE相談の前段階でも、姉妹アプリPoliStepで「1日の必要活動件数・供託金」を登録不要・10秒で無料試算できます。</p>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <a href="https://polistep.jp/simulator?utm_source=poliside&utm_medium=referral&utm_campaign=homepage&utm_content=home_early_polistep_sim" data-cta-location="home_early_polistep_sim" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:7px; background:#0284C7; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem; white-space:nowrap;">
-              <i class="fas fa-calculator"></i> 10秒で活動ノルマ試算（無料）
-            </a>
-            <a href="https://polistep.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=homepage&utm_content=home_early_polistep" data-cta-location="home_early_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:7px; background:#F8FAFC; color:#0F172A; border:1px solid #CBD5E1; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
-              <i class="fas fa-shoe-prints" style="color:#0284C7;"></i> PoliStepを見る
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== WORRY (こんなことで悩んでいませんか？) ===== -->
-    <section id="worry" class="section" style="background:#ffffff;">
-      <div class="container">
-        <div class="section-header animate-on-scroll">
-          <div class="section-header__tag">TROUBLES</div>
-          <h2 class="section-header__title">こんなことで<br><span class="text-gradient">悩んでいませんか？</span></h2>
-          <p class="section-header__lead">準備の進め方から日々の孤独感まで、政治活動特有の重圧を一人で抱える必要はありません。</p>
-        </div>
-        
-        <div class="gridbox gridbox-col3">
-          <div class="worry-card animate-on-scroll">
-            <div class="worry-card__icon-wrap">
-              <i class="fas fa-compass" aria-hidden="true"></i>
-            </div>
-            <h3>準備の進め方</h3>
-            <ul>
-              <li>選挙に出るって、何をどこまで準備すればいいか分からない</li>
-              <li>立候補を決意したが、全体像が見えない</li>
-            </ul>
-          </div>
-          <div class="worry-card animate-on-scroll delay-1">
-            <div class="worry-card__icon-wrap">
-              <i class="fas fa-user-shield" aria-hidden="true"></i>
-            </div>
-            <h3>孤独と不安</h3>
-            <ul>
-              <li>毎日の活動に心が折れそうになる</li>
-              <li>誰にも本音で相談できず、一人で抱え込んでいる</li>
-            </ul>
-          </div>
-          <div class="worry-card animate-on-scroll delay-2">
-            <div class="worry-card__icon-wrap">
-              <i class="fas fa-bullhorn" aria-hidden="true"></i>
-            </div>
-            <h3>広報戦略</h3>
-            <ul>
-              <li>効果的なSNS発信や広報活動のやり方が分からない</li>
-              <li>自分の想いが有権者に届いているか不安だ</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== FIELD ARCHIVE (現場の記録) ===== -->
+    <!-- ===== 2. FIELD ARCHIVE (共感＋現場写真4枚を統合) ===== -->
     <section class="emo-interlude" aria-label="現場の記録">
       <div class="emo-interlude__inner">
         <div class="emo-interlude__head animate-on-scroll">
           <div>
-            <span class="emo-interlude__eyebrow">Field Archive — Morning Light</span>
-            <h2 class="emo-interlude__title">机上の空論ではなく、<br>同じ朝を歩いた当事者だから、隣に立てる。</h2>
+            <span class="emo-interlude__eyebrow">FIELD ARCHIVE</span>
+            <h2 class="emo-interlude__title">同じ朝を歩いた当事者だから、<br>隣に立てる。</h2>
           </div>
-          <p class="emo-interlude__desc">駅頭で立ち止まってくれた1人の笑顔も、チラシを受け取ってもらえない冷たい朝も。現場の温度を知っているから、飾らない言葉と届くWeb設計ができます。</p>
+          <p class="emo-interlude__desc">準備の迷いも、SNSの悩みも、孤独感も。答えを押し付けず、あなたの言葉とWebを一緒に整えます。</p>
         </div>
-        <div class="emo-interlude__grid animate-on-scroll">
+        <div class="sp-swipe-meta sp-swipe-meta--light" aria-hidden="true">
+          <span>横にスワイプ</span><i class="fas fa-arrow-right"></i>
+        </div>
+        <div class="emo-interlude__grid sp-swipe-rail animate-on-scroll" data-swipe-rail="field">
           <figure class="emo-film-card">
             <div class="emo-photo emo-film-card__img">
-              <img src="images/home/field-morning.webp" alt="朝の駅頭、ひとりの挨拶から信頼は始まる。" width="1280" height="852" decoding="async" style="object-position:50% 22%;">
+              <img src="images/home/field-morning.webp" alt="朝の駅頭での挨拶" width="1280" height="852" decoding="async" style="object-position:50% 22%;">
             </div>
             <span class="emo-film-card__meta">01 / MORNING</span>
-            <figcaption class="emo-film-card__cap">朝の駅頭、ひとりの挨拶から信頼は始まる。</figcaption>
+            <figcaption class="emo-film-card__cap">朝の駅頭、ひとりの挨拶から。</figcaption>
           </figure>
           <figure class="emo-film-card">
             <div class="emo-photo emo-film-card__img">
-              <img src="images/home/field-listening.webp" alt="世代を超えて届くのは、自分の言葉で語る政策。" width="1400" height="933" decoding="async" style="object-position:48% 20%;">
+              <img src="images/home/field-listening.webp" alt="有権者との対話" width="1400" height="933" decoding="async" style="object-position:48% 20%;">
             </div>
             <span class="emo-film-card__meta">02 / LISTENING</span>
-            <figcaption class="emo-film-card__cap">世代を超えて届くのは、自分の言葉で語る政策。</figcaption>
+            <figcaption class="emo-film-card__cap">自分の言葉で語る政策。</figcaption>
           </figure>
           <figure class="emo-film-card">
             <div class="emo-photo emo-film-card__img">
-              <img src="images/home/field-digital.webp" alt="街での出会いを、スマホの公式HPとLINEへ繋ぐ。" width="1280" height="853" decoding="async" style="object-position:50% 24%;">
+              <img src="images/home/field-digital.webp" alt="街の出会いをWebへ繋ぐ" width="1280" height="853" decoding="async" style="object-position:50% 24%;">
             </div>
             <span class="emo-film-card__meta">03 / DIGITAL</span>
-            <figcaption class="emo-film-card__cap">街での出会いを、スマホの公式HPとLINEへ繋ぐ。</figcaption>
+            <figcaption class="emo-film-card__cap">街の出会いをHPとLINEへ。</figcaption>
           </figure>
           <figure class="emo-film-card">
             <div class="emo-photo emo-film-card__img">
-              <img src="images/home/field-footwork.webp" alt="等身大の活動が、そのまま応援したくなる物語に。" width="1280" height="852" decoding="async" style="object-position:50% 22%;">
+              <img src="images/home/field-footwork.webp" alt="等身大の地域活動" width="1280" height="852" decoding="async" style="object-position:50% 22%;">
             </div>
             <span class="emo-film-card__meta">04 / FOOTWORK</span>
-            <figcaption class="emo-film-card__cap">等身大の活動が、そのまま応援したくなる物語に。</figcaption>
+            <figcaption class="emo-film-card__cap">等身大の活動が信頼になる。</figcaption>
           </figure>
         </div>
+        <div class="sp-swipe-dots sp-swipe-dots--light" data-swipe-dots="field" aria-label="スライド切り替え"></div>
       </div>
     </section>
 
-<!-- ===== CAN (PoliSideで支援しています) ===== -->
+    <!-- ===== 3. WHAT WE DO + DEMO ===== -->
     <section id="can" class="section section--alt">
       <div class="container">
         <div class="section-header animate-on-scroll">
-          <div class="section-header__tag">WHAT WE DO</div>
-          <h2 class="section-header__title">PoliSideで<br><span class="text-gradient">支援していること</span></h2>
-          <p class="section-header__lead">有権者に想いを届けるWebサイトの制作から、日々の戦略・発信の壁打ちまで伴走します。</p>
-        </div>
-        <div class="gridbox gridbox-col2">
-          <div class="gridbox-border animate-on-scroll" style="position:relative;overflow:hidden;">
-            <!-- Card decorative bg -->
-            <div style="position:absolute;top:-30px;right:-30px;width:120px;height:120px;border-radius:50%;background:var(--color-accent-pale);pointer-events:none;"></div>
-            <figure style="background:linear-gradient(135deg,#FFF7ED,#FFEDD5);"><i class="fas fa-laptop-code"></i></figure>
-            <h3><span>候補者ホームページ作成</span></h3>
-            <p style="margin-bottom: 16px; color: var(--color-text); line-height: 1.6;">あなたの想いや政策が伝わるホームページを、一緒に考えながらつくります。</p>
-            <ul>
-              <li>スマホ対応（レスポンシブ）デザイン</li>
-              <li>政策・プロフィールページの作成</li>
-              <li>SNSリンク連携</li>
-            </ul>
-          </div>
-          <div class="gridbox-border animate-on-scroll delay-1" style="position:relative;overflow:hidden;">
-            <div style="position:absolute;top:-30px;right:-30px;width:120px;height:120px;border-radius:50%;background:var(--color-sage-pale);pointer-events:none;"></div>
-            <figure style="background:linear-gradient(135deg,#EFF6FF,#DBEAFE);color:#0EA5E9;"><i class="fas fa-handshake-angle"></i></figure>
-            <h3><span>継続伴走サポート</span></h3>
-            <p style="margin-bottom: 16px; color: var(--color-text); line-height: 1.6;">HPの運用だけでなく、毎月の定期相談であなたの政治活動に伴走します。</p>
-            <ul>
-              <li>月1回 / 60分のオンライン相談</li>
-              <li>HP保守運用・コンテンツ更新対応</li>
-              <li>広報戦略や日々の活動に関するアドバイザリー</li>
-            </ul>
-          </div>
+          <div class="section-header__tag">SERVICES</div>
+          <h2 class="section-header__title">PoliSideで<span class="text-gradient">できること</span></h2>
         </div>
 
+        <div class="slim-service-rail-wrap">
+          <div class="sp-swipe-meta" aria-hidden="true">
+            <span>横にスワイプ</span><i class="fas fa-arrow-right"></i>
+          </div>
+          <div class="slim-service-grid sp-swipe-rail" data-swipe-rail="services">
+            <div class="slim-service-card animate-on-scroll">
+              <div class="slim-service-card__top">
+                <div class="slim-service-card__icon slim-service-card__icon--orange"><i class="fas fa-laptop-code"></i></div>
+                <div>
+                  <span class="slim-service-card__num">01 / WEB</span>
+                  <h3 class="slim-service-card__title">候補者公式HPの制作</h3>
+                </div>
+              </div>
+              <p class="slim-service-card__desc">想いと政策が伝わるスマホ対応サイトを一式構築します。</p>
+              <div class="slim-tags">
+                <span class="slim-tag"><i class="fas fa-check"></i> 政策・プロフィール</span>
+                <span class="slim-tag"><i class="fas fa-check"></i> 公式LINE・SNS連携</span>
+                <span class="slim-tag"><i class="fas fa-check"></i> AIEO / SEO対応</span>
+              </div>
+            </div>
+
+            <div class="slim-service-card animate-on-scroll delay-1">
+              <div class="slim-service-card__top">
+                <div class="slim-service-card__icon slim-service-card__icon--teal"><i class="fas fa-handshake-angle"></i></div>
+                <div>
+                  <span class="slim-service-card__num">02 / ADVISOR</span>
+                  <h3 class="slim-service-card__title">月1回の継続伴走</h3>
+                </div>
+              </div>
+              <p class="slim-service-card__desc">HPの更新運用に加え、活動や発信の悩みを毎月壁打ちできます。</p>
+              <div class="slim-tags">
+                <span class="slim-tag"><i class="fas fa-check"></i> 月60分オンライン相談</span>
+                <span class="slim-tag"><i class="fas fa-check"></i> HP保守・更新</span>
+                <span class="slim-tag"><i class="fas fa-check"></i> チラシ・SNS相談</span>
+              </div>
+            </div>
+          </div>
+          <div class="sp-swipe-dots" data-swipe-dots="services" aria-label="スライド切り替え"></div>
+        </div>
+
+        <!-- Yamada Taro Demo Showcase -->
         <div class="hp-mockup-showcase animate-on-scroll" aria-label="候補者HP制作サンプル">
           <div>
-            <span class="hp-mockup-showcase__eyebrow"><i class="fas fa-desktop"></i> 候補者HP制作サンプル（実ページ公開中）</span>
-            <h3 class="hp-mockup-showcase__title">LINE・SNS連動からAIEO/SEOまで。<br>今どきの技術でつくる候補者公式HP</h3>
+            <span class="hp-mockup-showcase__eyebrow"><i class="fas fa-desktop"></i> 制作サンプル公開中</span>
+            <h3 class="hp-mockup-showcase__title">本番クオリティの候補者HPを、<br>実際に触って確認できます。</h3>
             <p class="hp-mockup-showcase__desc">
-              「本当にこの価格でちゃんとしたサイトが作れるの？」という不安を解消するため、架空モデル（山田 太郎）の本番クオリティの完成サンプルを公開しています。公式LINE体験やSNS連動、AI検索（AIEO）対策まで実際に触ってお試しください。
+              架空モデル「山田 太郎」の公式HPサンプルを公開中。デザインやスマホ表示、LINE動線をそのまま体験できます。
             </p>
-            <ul class="hp-mockup-showcase__points">
-              <li><i class="fas fa-check-circle"></i> 問い合わせは公式LINE＆リッチメニューで双方向完結</li>
-              <li><i class="fas fa-check-circle"></i> X・Instagram・YouTubeと連動する生きたサイト設計</li>
-              <li><i class="fas fa-check-circle"></i> AIEO（AI検索最適化）＋SEO構造化データ標準実装</li>
-            </ul>
+            <div class="slim-demo-pills">
+              <span class="slim-demo-pill"><i class="fas fa-check"></i> 公式LINE連携</span>
+              <span class="slim-demo-pill"><i class="fas fa-check"></i> SNS連動</span>
+              <span class="slim-demo-pill"><i class="fas fa-check"></i> AIEO / SEO標準</span>
+            </div>
             <div class="hp-demo-actions">
               <a href="/demo/yamada-taro/" class="hp-demo-btn">
-                <span>制作サンプル（山田 太郎 公式HP）を見る</span>
+                <span>制作サンプル（山田 太郎 HP）を見る</span>
                 <i class="fas fa-arrow-up-right-from-square"></i>
               </a>
             </div>
@@ -408,124 +317,27 @@
               <div class="hp-demo-phone" aria-hidden="true">
                 <img src="images/demo-yamada-sp.webp?v=20261212c" alt="山田太郎 候補者公式HP制作サンプル（スマホ画面）" width="340" height="653" loading="lazy" class="hp-demo-phone__img">
               </div>
-              <span class="hp-demo-float-tip"><i class="fas fa-hand-pointer"></i> クリックして実ページを体験</span>
+              <span class="hp-demo-float-tip"><i class="fas fa-hand-pointer"></i> タップして実ページを見る</span>
             </a>
           </div>
         </div>
       </div>
     </section>
 
-<!-- ===== POINT (3つのスタンス) ===== -->
-    <section id="point" class="section" style="background:#ffffff;">
-      <div class="container">
-        <div class="section-header animate-on-scroll">
-          <div class="section-header__tag">OUR STANCE</div>
-          <h2 class="section-header__title">PoliSide 伴走サポート<br><span class="text-gradient">3つのスタンス</span></h2>
-          <p class="section-header__lead">答えを押し付けるコンサルティングではなく、候補者本人の主体性を第一に尊重するパートナーシップです。</p>
-        </div>
-
-        <div class="gridbox gridbox-col3">
-          <div class="gridbox-border point-card animate-on-scroll">
-            <span class="point-card__num">01</span>
-            <div class="lineup-card__icon" style="background:linear-gradient(135deg,#FFF7ED,#FFEDD5); width: 48px; height: 48px; margin: 0 auto 16px; border-radius: 12px; font-size: 1.2rem; display: flex; align-items: center; justify-content: center;">
-              <i class="fas fa-comments" style="color:#F97316;"></i>
-            </div>
-            <h3><span>助言はするが、<br>決定はしない</span></h3>
-            <p style="color: var(--color-text); line-height: 1.6;">
-              最終的に責任を負うのは候補者自身です。PoliSideはプロとして助言を行いますが、決断を代行したり答えを押し付けることはありません。
-            </p>
-          </div>
-          <div class="gridbox-border point-card animate-on-scroll delay-1">
-            <span class="point-card__num">02</span>
-            <div class="lineup-card__icon" style="background:linear-gradient(135deg,#EFF6FF,#DBEAFE); width: 48px; height: 48px; margin: 0 auto 16px; border-radius: 12px; font-size: 1.2rem; display: flex; align-items: center; justify-content: center;">
-              <i class="fas fa-tasks" style="color:#0EA5E9;"></i>
-            </div>
-            <h3><span>整えるが、<br>代行はしない</span></h3>
-            <p style="color: var(--color-text); line-height: 1.6;">
-              想いを言語化し、形にする手助けはしますが、本人の言葉でないものは有権者に届きません。あくまで思考を「整える」ことに注力します。
-            </p>
-          </div>
-          <div class="gridbox-border point-card animate-on-scroll delay-2">
-            <span class="point-card__num">03</span>
-            <div class="lineup-card__icon" style="background:linear-gradient(135deg,#F0FDF4,#DCFCE7); width: 48px; height: 48px; margin: 0 auto 16px; border-radius: 12px; font-size: 1.2rem; display: flex; align-items: center; justify-content: center;">
-              <i class="fas fa-people-arrows" style="color:#22C55E;"></i>
-            </div>
-            <h3><span>考える場を<br>一緒につくる</span></h3>
-            <p style="color: var(--color-text); line-height: 1.6;">
-              立ち止まって振り返る時間が、政治活動には必要です。月に一度、フラットに相談できる「壁打ち相手」として隣に立ち続けます。
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-<!-- ===== FLOW (ご利用の流れ) ===== -->
-    <section id="flow" class="section section--alt">
-      <div class="container">
-        <div class="section-header animate-on-scroll">
-          <div class="section-header__tag">FLOW</div>
-          <h2 class="section-header__title">ご利用の<span class="text-gradient">流れ</span></h2>
-          <p class="section-header__lead">まずはLINEでの初回無料相談から。無理な営業や契約の強要は一切ありません。</p>
-        </div>
-        <div class="flow-grid">
-          <div class="flow-step animate-on-scroll">
-            <span class="flow-step__label">STEP 01</span>
-            <div class="flow-step__icon flow-step__icon--line" aria-hidden="true">
-              <i class="fab fa-line"></i>
-            </div>
-            <h4 class="flow-step__title">LINE相談・ヒアリング</h4>
-            <p class="flow-step__desc">まずはLINEから気軽にご連絡ください。<br>初回60分無料相談にて、状況をじっくり伺います。</p>
-          </div>
-          <div class="flow-connector"></div>
-          <div class="flow-step animate-on-scroll delay-1">
-            <span class="flow-step__label">STEP 02</span>
-            <div class="flow-step__icon flow-step__icon--accent" aria-hidden="true">
-              <i class="fas fa-laptop-code"></i>
-            </div>
-            <h4 class="flow-step__title">HP構築・戦略設計</h4>
-            <p class="flow-step__desc">一緒に考えながら、あなたの政策が伝わるホームページを作成します。</p>
-          </div>
-          <div class="flow-connector"></div>
-          <div class="flow-step animate-on-scroll delay-2">
-            <span class="flow-step__label">STEP 03</span>
-            <div class="flow-step__icon" aria-hidden="true">
-              <i class="fas fa-handshake-angle"></i>
-            </div>
-            <h4 class="flow-step__title">継続伴走スタート</h4>
-            <p class="flow-step__desc">HP完成後も、月1回の定期相談で走り続けるあなたをサポートします。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-<!-- ===== PRICING ===== -->
+    <!-- ===== 4. PRICING + FLOW STRIP + COLLAPSIBLE CONDITIONS ===== -->
     <section id="pricing" class="section" style="background:#ffffff;">
       <div class="container">
         <div class="section-header animate-on-scroll">
           <div class="section-header__tag">PRICING</div>
-          <h2 class="section-header__title">シンプルで明朗な<br><span class="text-gradient">料金プラン</span></h2>
-          <p class="section-header__lead">初期構築から毎月の伴走まで、若手候補者が無理なく続けられる安心の適正価格です。</p>
+          <h2 class="section-header__title">シンプルな<span class="text-gradient">料金プラン</span></h2>
+          <p class="section-header__lead">先着10名限定で初期HP制作費0円。月額5,000円のみで始められます。</p>
         </div>
 
-        <!-- 先着10名限定モニターキャンペーンバナー -->
-        <div class="pricing-monitor-banner animate-on-scroll">
-          <div>
-            <span class="pricing-monitor-banner__tag"><i class="fas fa-bolt"></i> 先着10名様限定・モニター開放中</span>
-            <h3 class="pricing-monitor-banner__title">通常50,000円の<span>初期HP制作費を0円</span>で開放中</h3>
-            <p class="pricing-monitor-banner__sub">月額継続サポート（5,000円/月）のみで公式サイトを立ち上げ可能。まずは初回無料相談でご案内します。</p>
-          </div>
-          <a href="https://lin.ee/en5smI7" data-cta-location="home_pricing_monitor" target="_blank" rel="noopener" class="pricing-monitor-banner__cta">
-            <i class="fab fa-line"></i> モニター枠を相談する
-          </a>
-        </div>
-        
         <div class="pricing-grid-wrap">
-          <!-- 初期構築プラン -->
           <div class="pricing-card animate-on-scroll">
             <div class="pricing-card__header">
-              <span class="pricing-badge">HP作成 / 先着10名モニター</span>
-              <h3 class="pricing-card__title">初期構築プラン</h3>
-              <p class="pricing-card__desc">想いと政策を有権者に届けるための公式Web基盤づくり</p>
+              <span class="pricing-badge">HP制作 / 先着10名モニター</span>
+              <h3 class="pricing-card__title">初期構築</h3>
             </div>
             <div class="pricing-card__price-box">
               <div class="price-strike-row">
@@ -539,39 +351,20 @@
               </div>
             </div>
             <ul class="pricing-feature-list">
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span>スマホ完全対応（レスポンシブ）デザイン</span>
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span>政策・プロフィール・想いを伝えるページ作成</span>
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span>公式SNS（X/Instagram/LINE）連携設定</span>
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span>初回ヒアリング＆戦略構成の壁打ち相談込み</span>
-              </li>
+              <li><i class="fas fa-check-circle"></i><span>スマホ対応 公式HP一式</span></li>
+              <li><i class="fas fa-check-circle"></i><span>政策・プロフィール構成の壁打ち</span></li>
+              <li><i class="fas fa-check-circle"></i><span>公式LINE・SNS連携設定</span></li>
             </ul>
             <div class="pricing-card__btn-box">
-              <a href="https://lin.ee/en5smI7" data-cta-location="home_pricing_sub" target="_blank" rel="noopener" class="pricing-btn pricing-btn--sub">
-                モニター枠の空きを確認する
-              </a>
+              <a href="https://lin.ee/en5smI7" data-cta-location="home_pricing_sub" target="_blank" rel="noopener" class="pricing-btn pricing-btn--sub">モニター枠の空きを確認する</a>
             </div>
           </div>
 
-          <!-- 月額継続サポート（推奨） -->
           <div class="pricing-card pricing-card--featured animate-on-scroll delay-1">
-            <div class="pricing-featured-tag">
-              <i class="fas fa-crown"></i> モニターの方も月額費用のみ
-            </div>
+            <div class="pricing-featured-tag"><i class="fas fa-crown"></i> 契約縛りなし・いつでも休止可</div>
             <div class="pricing-card__header">
-              <span class="pricing-badge pricing-badge--accent">伴走サポート</span>
-              <h3 class="pricing-card__title">月額継続サポート</h3>
-              <p class="pricing-card__desc">日々の政治活動の悩みや広報戦略をいつでも壁打ち</p>
+              <span class="pricing-badge pricing-badge--accent">継続サポート</span>
+              <h3 class="pricing-card__title">月額伴走プラン</h3>
             </div>
             <div class="pricing-card__price-box">
               <div class="price-main">
@@ -579,83 +372,95 @@
                 <span class="price-amount-large price-amount-large--accent">5,000</span>
                 <span class="price-tax-label">/ 月（税別）</span>
               </div>
-              <span class="price-daily-badge">1日あたり約166円</span>
+              <span class="price-daily-badge">サーバー・保守管理込み</span>
             </div>
             <ul class="pricing-feature-list">
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span><strong>月1回 / 60分のオンライン個別伴走相談</strong></span>
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span>HP保守運用＆ドメイン管理（サーバー代込）</span>
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span>お知らせ・記事などの更新・微修正サポート</span>
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <span><strong>政治活動・議会質問・チラシ等の壁打ち</strong></span>
-              </li>
+              <li><i class="fas fa-check-circle"></i><span><strong>月1回 / 60分</strong>のオンライン伴走相談</span></li>
+              <li><i class="fas fa-check-circle"></i><span>HP保守運用・お知らせ等の更新対応</span></li>
+              <li><i class="fas fa-check-circle"></i><span>チラシ・SNS・議会質問の壁打ち</span></li>
             </ul>
-            <div class="pricing-card__guarantee">
-              <i class="fas fa-shield-alt"></i> 契約期間の縛りなし・いつでも休止／再開可能
-            </div>
             <div class="pricing-card__btn-box">
-              <a href="https://lin.ee/en5smI7" data-cta-location="home_pricing_main" target="_blank" rel="noopener" class="pricing-btn pricing-btn--cta">
-                無料相談で詳しく聞く
-              </a>
+              <a href="https://lin.ee/en5smI7" data-cta-location="home_pricing_main" target="_blank" rel="noopener" class="pricing-btn pricing-btn--cta">まずは無料相談（60分）へ</a>
             </div>
           </div>
         </div>
 
-        <!-- 先着10名モニター適用条件 -->
-        <div class="pricing-monitor-box animate-on-scroll">
-          <div class="pricing-monitor-box__head">
-            <i class="fas fa-clipboard-check"></i>
-            <span>先着10名限定「初期HP制作費0円モニター」の適用条件</span>
+        <!-- 1-Line Compact Flow -->
+        <div id="flow" class="slim-flow-strip animate-on-scroll" aria-label="ご利用の流れ">
+          <div class="slim-flow-step">
+            <span class="slim-flow-step__num slim-flow-step__num--line">01</span>
+            <div class="slim-flow-step__body">
+              <strong>LINEで無料相談（60分）</strong>
+              <span>現状の整理だけでも歓迎です</span>
+            </div>
           </div>
-          <ul class="pricing-monitor-list">
-            <li><i class="fas fa-check"></i><span><strong>月額継続サポート（5,000円/月・税別）</strong>をご契約いただけること</span></li>
-            <li><i class="fas fa-check"></i><span><strong>選挙時のポスター印刷はPoliSideへご委託</strong>いただくこと（適正価格・事前見積提示）</span></li>
-            <li><i class="fas fa-check"></i><span>初回60分無料相談にて出馬準備の方針を確認でき、<strong>制作実績・ご利用の声の掲載</strong>にご協力いただけること</span></li>
-          </ul>
-          <p class="pricing-monitor-note">
-            ※法令遵守の徹底について：本モニターは公開条件を満たす方すべてが対象の商業キャンペーンです。選挙ポスター印刷は各自治体の公費負担（選挙公営）上限内の適正価格にて独立して見積・契約し、HP制作費の上乗せ請求は一切行いません。なお、供託金没収点未満等により公費負担の対象外となった場合は、ポスター印刷の実費分をご負担いただきます。
-          </p>
+          <div class="slim-flow-step">
+            <span class="slim-flow-step__num">02</span>
+            <div class="slim-flow-step__body">
+              <strong>HP構築・方針整理</strong>
+              <span>一緒に言葉を整えながら制作</span>
+            </div>
+          </div>
+          <div class="slim-flow-step">
+            <span class="slim-flow-step__num">03</span>
+            <div class="slim-flow-step__body">
+              <strong>月額伴走スタート</strong>
+              <span>月1回の壁打ちとHP保守</span>
+            </div>
+          </div>
         </div>
+
+        <!-- Collapsible Legal & Monitor Conditions (Full legal text preserved inside) -->
+        <details class="slim-legal-details animate-on-scroll">
+          <summary>
+            <span class="slim-legal-details__label">
+              <i class="fas fa-clipboard-check"></i>
+              先着10名「初期HP制作費0円モニター」の適用条件・法令遵守について確認する
+            </span>
+            <i class="fas fa-chevron-down slim-legal-details__chev"></i>
+          </summary>
+          <div class="slim-legal-details__body">
+            <ul class="slim-legal-details__list">
+              <li><i class="fas fa-check"></i><span><strong>月額継続サポート（5,000円/月・税別）</strong>をご契約いただけること</span></li>
+              <li><i class="fas fa-check"></i><span><strong>選挙時のポスター印刷をPoliSideへご委託</strong>いただけること（適正価格・事前見積提示）</span></li>
+              <li><i class="fas fa-check"></i><span>初回無料相談で方針を確認でき、<strong>制作実績・ご利用の声の掲載</strong>にご協力いただけること</span></li>
+            </ul>
+            <p class="slim-legal-details__note">
+              ※法令遵守について：本モニターは公開条件を満たす方すべてが対象の商業キャンペーンです。選挙ポスター印刷は各自治体の公費負担（選挙公営）上限内の適正価格にて独立して見積・契約し、HP制作費の上乗せ請求は一切行いません。供託金没収点未満等により公費負担の対象外となった場合は、ポスター印刷の実費分をご負担いただきます。
+            </p>
+          </div>
+        </details>
       </div>
     </section>
 
-    <!-- ===== STORY (YouTube) ===== -->
+    <!-- ===== 5. STORY (YouTube) ===== -->
     <section id="story" class="section section--alt">
       <div class="container">
         <div class="section-header animate-on-scroll">
-          <div class="section-header__tag">OUR STORY</div>
-          <h2 class="section-header__title">なぜPoliSideが<br><span class="text-gradient">生まれたのか</span></h2>
+          <div class="section-header__tag">STORY</div>
+          <h2 class="section-header__title">運営者について</h2>
         </div>
         <div class="story-layout">
           <div class="story-text animate-on-scroll">
-            <p style="font-size:1.05rem;line-height:1.9;color:var(--color-text);margin-bottom:24px;">
-              私自身も地方選挙への<strong style="color:var(--color-accent);">立候補経験</strong>があります。<br>
-              過酷な政治活動において、私が最後まで折れずに走り抜くことができたのは、隣で支えてくれる心強いチームの存在があったからでした。
+            <p class="slim-story-lead">
+              私自身も地方選挙への<strong style="color:var(--color-accent);">立候補経験</strong>があります。過酷な活動を走り抜けられたのは、隣で支えてくれた仲間がいたからでした。
             </p>
-            <blockquote>
-              「『誰かが隣にいてくれる』という安心感が、どれほど候補者の限界を引き上げてくれるかを知っている。<br>だから今度は、私があなたの『隣』を走る番です。」
+            <blockquote class="slim-story-quote">
+              「誰かが隣にいてくれる」安心感が、挑戦の限界を引き上げてくれる。今度は私が、あなたの隣を走る番です。
             </blockquote>
-            <p style="font-size:0.95rem;line-height:1.7;color:var(--color-text-light);margin-top:20px;">
-              孤独な挑戦を強いられがちな若手・新人候補者にこそ、本当に頼れる「伴走型の支援」が必要だと確信し、PoliSideを立ち上げました。
-            </p>
+            <div class="slim-story-pills">
+              <span class="slim-tag"><i class="fas fa-check"></i> 助言はするが決定はしない</span>
+              <span class="slim-tag"><i class="fas fa-check"></i> 代行ではなく一緒に整える</span>
+            </div>
           </div>
           <div class="story__visual animate-on-scroll delay-1">
             <div class="story__video-wrapper youtube-wrapper">
-              <iframe 
-                src="https://www.youtube-nocookie.com/embed/XFIQ67GPbz0" 
-                title="YouTube video player" 
-                frameborder="0" 
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/XFIQ67GPbz0"
+                title="PoliSide 運営者メッセージ動画"
+                frameborder="0"
                 loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen>
               </iframe>
             </div>
@@ -664,109 +469,104 @@
       </div>
     </section>
 
-<!-- ===== FAQ ===== -->
+    <!-- ===== 6. FAQ (Clean Accordion) ===== -->
     <section id="faq" class="section" style="background:#ffffff;">
       <div class="container--narrow">
         <div class="section-header animate-on-scroll">
           <div class="section-header__tag">FAQ</div>
           <h2 class="section-header__title">よくある<span class="text-gradient">ご質問</span></h2>
-          <p class="section-header__lead">サービス内容やご相談の流れについて、よくいただくご質問にお答えします。</p>
         </div>
-        <div class="faq-list">
-          <div class="faq-item animate-on-scroll">
-            <button class="faq-question">
-              <span class="faq-icon">Q</span>
-              <span class="faq-text">PoliSideは誰向けのサービスですか？</span>
-              <i class="fas fa-chevron-down faq-toggle"></i>
-            </button>
-            <div class="faq-answer">
-              <p>主に初めて選挙に挑戦する若手候補者や、日々の活動に悩む若手地方議員の方を対象とした伴走型オンラインサポートサービスです。</p>
+        <div class="slim-faq-list animate-on-scroll">
+          <details class="slim-faq-item">
+            <summary>
+              <span class="slim-faq-q">Q</span>
+              <span class="slim-faq-title">誰向けのサービスですか？</span>
+              <i class="fas fa-chevron-down slim-faq-plus"></i>
+            </summary>
+            <div class="slim-faq-answer">
+              <p>初めて選挙に挑戦する20〜40代の候補者や、日々の活動・発信に悩む若手地方議員の方を対象としています（政党・会派・無所属は問いません）。</p>
             </div>
-          </div>
-          <div class="faq-item animate-on-scroll delay-1">
-            <button class="faq-question">
-              <span class="faq-icon">Q</span>
-              <span class="faq-text">どんなサポートを受けられますか？</span>
-              <i class="fas fa-chevron-down faq-toggle"></i>
-            </button>
-            <div class="faq-answer">
-              <p>議会質問の作成サポート、チラシやSNS発信の壁打ち、政策のブラッシュアップなど、実務からメンタル面まで幅広くオンラインで相談に乗ります。代行ではなく、一緒に考える「伴走型」のスタンスです。</p>
+          </details>
+          <details class="slim-faq-item">
+            <summary>
+              <span class="slim-faq-q">Q</span>
+              <span class="slim-faq-title">どんな相談ができますか？</span>
+              <i class="fas fa-chevron-down slim-faq-plus"></i>
+            </summary>
+            <div class="slim-faq-answer">
+              <p>HP制作や政策の言語化、SNS・チラシの壁打ち、議会質問の整理まで幅広く対応します。代行ではなく一緒に考える伴走スタイルです。</p>
             </div>
-          </div>
-          <div class="faq-item animate-on-scroll delay-2">
-            <button class="faq-question">
-              <span class="faq-icon">Q</span>
-              <span class="faq-text">相談は有料ですか？</span>
-              <i class="fas fa-chevron-down faq-toggle"></i>
-            </button>
-            <div class="faq-answer">
-              <p>初回の60分相談は完全無料です。まずはLINE公式アカウントからお気軽にお問い合わせいただき、現状の課題を整理する場としてご活用ください。</p>
+          </details>
+          <details class="slim-faq-item">
+            <summary>
+              <span class="slim-faq-q">Q</span>
+              <span class="slim-faq-title">初回相談は本当に無料ですか？</span>
+              <i class="fas fa-chevron-down slim-faq-plus"></i>
+            </summary>
+            <div class="slim-faq-answer">
+              <p>はい、初回60分は完全無料です。無理な営業や契約の強要は一切ありませんので、現状整理の場としてお気軽にご利用ください。</p>
             </div>
-          </div>
-          <div class="faq-item animate-on-scroll delay-3">
-            <button class="faq-question">
-              <span class="faq-icon">Q</span>
-              <span class="faq-text">先着10名限定の「初期HP制作費0円モニター」に隠れた追加費用はありますか？</span>
-              <i class="fas fa-chevron-down faq-toggle"></i>
-            </button>
-            <div class="faq-answer">
-              <p>隠れた追加費用は一切ありません。月額継続サポート（5,000円/月・税別）のご利用と、選挙時のポスター印刷の当方へのご委託（自治体の公費負担上限内の適正価格で事前見積提示／HP制作費の上乗せなし）、および制作実績掲載へのご協力を条件に初期制作費を無料開放しています。</p>
+          </details>
+          <details class="slim-faq-item">
+            <summary>
+              <span class="slim-faq-q">Q</span>
+              <span class="slim-faq-title">0円モニターに隠れた追加費用はありますか？</span>
+              <i class="fas fa-chevron-down slim-faq-plus"></i>
+            </summary>
+            <div class="slim-faq-answer">
+              <p>ありません。月額5,000円（税別）のご利用と、選挙時のポスター印刷委託（公費負担上限内の適正価格・事前見積提示）、実績掲載へのご協力を条件に初期制作費を無料開放しています。</p>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== RELATED LINKS / LINEUP ===== -->
-    <section id="lineup" class="section">
-      <div class="container">
-        <div class="section-header animate-on-scroll">
-          <div class="section-header__tag">LINEUP</div>
-          <h2 class="section-header__title">PoliSide<br><span class="text-gradient">サービスラインナップ</span></h2>
-          <p class="section-header__lead">政治活動のあらゆるステージをテクノロジーと伴走で支えるプロダクト群です。</p>
-        </div>
-        <div class="gridbox gridbox-col3">
-          <div class="lineup-card animate-on-scroll">
-            <div class="lineup-card__icon" style="background:linear-gradient(135deg,#F0FDF4,#DCFCE7);">
-              <i class="fas fa-newspaper" style="color:#22C55E;"></i>
-            </div>
-            <span class="lineup-card__badge lineup-card__badge--active">公開中</span>
-            <h3>政治活動ノウハウ記事</h3>
-            <p>選挙・議会・政策に関する知見をまとめた記事メディア。</p>
-            <a href="/insight/" class="cta-btn" style="padding: 12px 24px; font-size: 0.95rem;">記事を読む</a>
-          </div>
-          <div class="lineup-card animate-on-scroll delay-1">
-            <div class="lineup-card__icon" style="background:linear-gradient(135deg,#FFF7ED,#FFEDD5);">
-              <i class="fas fa-chart-line" style="color:#F97316;"></i>
-            </div>
-            <span class="lineup-card__badge lineup-card__badge--active">公開中</span>
-            <h3>PoliDash</h3>
-            <p>選挙ポスター貼付管理アプリ。住所一括登録・AIルート自動生成・スタッフへのLINE共有と進捗管理をスマホひとつで一元化します。</p>
-            <a href="https://polidash.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=homepage&utm_content=lineup_polidash" data-cta-location="lineup_polidash" target="_blank" rel="noopener" class="cta-btn" style="padding: 12px 24px; font-size: 0.95rem;">詳しく見る</a>
-          </div>
-          <div class="lineup-card animate-on-scroll delay-2">
-            <div class="lineup-card__icon" style="background:linear-gradient(135deg,#EFF6FF,#DBEAFE);">
-              <i class="fas fa-shoe-prints" style="color:#0EA5E9;"></i>
-            </div>
-            <span class="lineup-card__badge lineup-card__badge--active">公開中</span>
-            <h3>PoliStep</h3>
-            <p>政治活動DXアプリ。日々の地域訪問・街頭演説・ビラ配りを地図とグラフで可視化し、目標日からの逆算ノルマ算出と日報共有を自動化します。</p>
-            <a href="https://polistep.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=homepage&utm_content=lineup_polistep" data-cta-location="lineup_polistep" target="_blank" rel="noopener" class="cta-btn" style="padding: 12px 24px; font-size: 0.95rem;">詳しく見る</a>
-          </div>
+          </details>
         </div>
       </div>
     </section>
 
-<!-- ===== INSIGHT (最新の政治活動ノウハウ記事) ===== -->
-    <section id="insight" class="section" style="background:#ffffff;">
+    <!-- ===== 7. FREE TOOLS & LATEST INSIGHTS ===== -->
+    <section id="insight" class="section section--alt">
       <div class="container">
         <div class="section-header animate-on-scroll">
-          <div class="section-header__tag">INSIGHTS</div>
-          <h2 class="section-header__title">最新の政治活動<span class="text-gradient">ノウハウ記事</span></h2>
-          <p class="section-header__lead">初めての選挙に挑戦する20〜40代候補者のための実践ガイドを公開しています。</p>
+          <div class="section-header__tag">TOOLS &amp; INSIGHTS</div>
+          <h2 class="section-header__title">無料DXツール・<span class="text-gradient">ノウハウ記事</span></h2>
         </div>
 
-        <div class="insight-grid insight-grid--home">
+        <!-- Compact 2-up Free Tools Strip -->
+        <div class="slim-tools-rail-wrap">
+          <div class="sp-swipe-meta" aria-hidden="true">
+            <span>無料アプリ（横にスワイプ）</span><i class="fas fa-arrow-right"></i>
+          </div>
+          <div id="lineup" class="slim-tools-strip sp-swipe-rail animate-on-scroll" data-swipe-rail="tools">
+            <a href="https://polistep.jp/simulator?utm_source=poliside&utm_medium=referral&utm_campaign=homepage&utm_content=lineup_polistep" data-cta-location="lineup_polistep" target="_blank" rel="noopener" class="slim-tool-card">
+              <div class="slim-tool-card__left">
+                <div class="slim-tool-card__icon" style="background:#EFF6FF; color:#0284C7;"><i class="fas fa-shoe-prints"></i></div>
+                <div>
+                  <span class="slim-tool-card__badge">無料アプリ</span>
+                  <h3 class="slim-tool-card__name">PoliStep（活動マップ＆10秒ノルマ試算）</h3>
+                  <p class="slim-tool-card__sub">1日の必要活動件数を登録不要で試算・記録</p>
+                </div>
+              </div>
+              <span class="slim-tool-card__arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <a href="https://polidash.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=homepage&utm_content=lineup_polidash" data-cta-location="lineup_polidash" target="_blank" rel="noopener" class="slim-tool-card">
+              <div class="slim-tool-card__left">
+                <div class="slim-tool-card__icon" style="background:#FFF7ED; color:#EA580C;"><i class="fas fa-map-marked-alt"></i></div>
+                <div>
+                  <span class="slim-tool-card__badge">無料アプリ</span>
+                  <h3 class="slim-tool-card__name">PoliDash（ポスター貼付管理）</h3>
+                  <p class="slim-tool-card__sub">掲示板ルート自動生成とLINE進捗共有</p>
+                </div>
+              </div>
+              <span class="slim-tool-card__arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
+            </a>
+          </div>
+          <div class="sp-swipe-dots" data-swipe-dots="tools" aria-label="スライド切り替え"></div>
+        </div>
+
+        <!-- Latest Insights (Auto-publish markers 100% preserved; leads hidden via CSS) -->
+        <div class="sp-swipe-meta" aria-hidden="true">
+          <span>最新記事（横にスワイプ）</span><i class="fas fa-arrow-right"></i>
+        </div>
+        <div class="insight-grid insight-grid--home sp-swipe-rail" data-swipe-rail="insights">
           <!-- LATEST_INSIGHTS_START -->
           <a href="/insight/posts/poster-volunteer-recruitment-and-line-briefing-template" class="insight-card animate-on-scroll" data-category="選挙">
             <div class="insight-card__img" style="padding:0; overflow:hidden; background: var(--color-bg-alt);">
@@ -803,6 +603,7 @@
           </a>
           <!-- LATEST_INSIGHTS_END -->
         </div>
+        <div class="sp-swipe-dots" data-swipe-dots="insights" aria-label="スライド切り替え"></div>
 
         <div class="home-insight-more animate-on-scroll">
           <a href="/insight/" class="home-insight-more__btn">
@@ -821,7 +622,7 @@
     </a>
   </div>
 
-  <!-- ===== CTA (Bottom) ===== -->
+  <!-- ===== 8. CTA (Bottom) ===== -->
   <section class="section section--alt cta-section emo-cta-photo">
     <div class="emo-cta-photo__bg" aria-hidden="true">
       <img src="images/home/cta-bridge.webp" alt="" width="1280" height="855" loading="lazy" decoding="async" style="object-position:50% 28%;">
@@ -829,12 +630,11 @@
     <div class="emo-cta-photo__veil" aria-hidden="true"></div>
     <div class="container animate-on-scroll">
       <h2 class="cta-section__title">まずは、ひとりで抱えないことから。</h2>
-      <p class="cta-section__sub">あなたの想いを、聞かせてください。</p>
+      <p class="cta-section__sub">初回60分無料。LINEで気軽にご相談ください。</p>
       <a href="https://lin.ee/en5smI7" data-cta-location="home_bottom_cta" target="_blank" rel="noopener" class="cta-btn">
         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
         <span>無料相談を予約する（LINE）</span>
       </a>
-      <p class="cta-note"><strong>初回相談０円！</strong><br>LINE追加後、簡単なアンケートに回答いただくと<br>初回60分の無料相談をご案内します。</p>
     </div>
   </section>
 
@@ -866,12 +666,65 @@
   <script>
     (function () {
       var fb = document.querySelector('.floating-btn');
-      if (!fb) return;
-      function syncFloating() {
-        fb.classList.toggle('is-shown', window.scrollY > 380);
+      if (fb) {
+        function syncFloating() {
+          fb.classList.toggle('is-shown', window.scrollY > 380);
+        }
+        window.addEventListener('scroll', syncFloating, { passive: true });
+        syncFloating();
       }
-      window.addEventListener('scroll', syncFloating, { passive: true });
-      syncFloating();
+
+      document.querySelectorAll('[data-swipe-rail]').forEach(function (rail) {
+        var key = rail.getAttribute('data-swipe-rail');
+        var dotsWrap = document.querySelector('[data-swipe-dots="' + key + '"]');
+        var items = Array.prototype.slice.call(rail.children);
+        if (!dotsWrap || items.length < 2) return;
+
+        var dots = items.map(function (item, idx) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'sp-swipe-dot' + (idx === 0 ? ' is-active' : '');
+          btn.setAttribute('aria-label', (idx + 1) + '枚目に移動');
+          btn.addEventListener('click', function () {
+            rail.scrollTo({ left: item.offsetLeft - rail.offsetLeft - 18, behavior: 'smooth' });
+          });
+          dotsWrap.appendChild(btn);
+          return btn;
+        });
+
+        function updateActive() {
+          var scrollLeft = rail.scrollLeft;
+          var bestIdx = 0;
+          var bestDist = Infinity;
+          items.forEach(function (item, idx) {
+            var dist = Math.abs((item.offsetLeft - rail.offsetLeft - 18) - scrollLeft);
+            if (dist < bestDist) {
+              bestDist = dist;
+              bestIdx = idx;
+            }
+          });
+          dots.forEach(function (d, i) { d.classList.toggle('is-active', i === bestIdx); });
+        }
+        rail.addEventListener('scroll', updateActive, { passive: true });
+
+        var isDown = false, startX = 0, startScroll = 0, moved = false;
+        rail.addEventListener('mousedown', function (e) {
+          isDown = true;
+          moved = false;
+          startX = e.pageX;
+          startScroll = rail.scrollLeft;
+        });
+        window.addEventListener('mousemove', function (e) {
+          if (!isDown) return;
+          var dx = e.pageX - startX;
+          if (Math.abs(dx) > 5) moved = true;
+          rail.scrollLeft = startScroll - dx;
+        });
+        window.addEventListener('mouseup', function () { isDown = false; });
+        rail.addEventListener('click', function (e) {
+          if (moved) { e.preventDefault(); moved = false; }
+        }, true);
+      });
     })();
   </script>
 
@@ -898,31 +751,31 @@
     "@type": "FAQPage",
     "mainEntity": [{
       "@type": "Question",
-      "name": "PoliSideは誰向けのサービスですか？",
+      "name": "誰向けのサービスですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "主に初めて選挙に挑戦する若手候補者や、日々の活動に悩む若手地方議員の方を対象とした伴走型オンラインサポートサービスです。"
+        "text": "初めて選挙に挑戦する20〜40代の候補者や、日々の活動・発信に悩む若手地方議員の方を対象としています（政党・会派・無所属は問いません）。"
       }
     }, {
       "@type": "Question",
-      "name": "どんなサポートを受けられますか？",
+      "name": "どんな相談ができますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "議会質問の作成サポート、チラシやSNS発信の壁打ち、政策のブラッシュアップなど、実務からメンタル面まで幅広くオンラインで相談に乗ります。代行ではなく、一緒に考える「伴走型」のスタンスです。"
+        "text": "HP制作や政策の言語化、SNS・チラシの壁打ち、議会質問の整理まで幅広く対応します。代行ではなく一緒に考える伴走スタイルです。"
       }
     }, {
       "@type": "Question",
-      "name": "相談は有料ですか？",
+      "name": "初回相談は本当に無料ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "初回の60分相談は完全無料です。まずはLINE公式アカウントからお気軽にお問い合わせいただき、現状の課題を整理する場としてご活用ください。"
+        "text": "はい、初回60分は完全無料です。無理な営業や契約の強要は一切ありませんので、現状整理の場としてお気軽にご利用ください。"
       }
     }, {
       "@type": "Question",
-      "name": "先着10名限定の「初期HP制作費0円モニター」に隠れた追加費用はありますか？",
+      "name": "0円モニターに隠れた追加費用はありますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "隠れた追加費用は一切ありません。月額継続サポート（5,000円/月・税別）のご利用と、選挙時のポスター印刷の当方へのご委託（公費負担上限内の適正価格で事前見積提示／HP制作費の上乗せなし）、および制作実績掲載へのご協力を条件に初期制作費を無料開放しています。"
+        "text": "ありません。月額5,000円（税別）のご利用と、選挙時のポスター印刷委託（公費負担上限内の適正価格・事前見積提示）、実績掲載へのご協力を条件に初期制作費を無料開放しています。"
       }
     }]
   }
