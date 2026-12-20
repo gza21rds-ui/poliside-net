@@ -268,11 +268,17 @@ body[data-theme="1"].is-slim .hp-mockup-showcase__desc {
 
 /* ---------- PRICING: Unified 2-card + 1-line Flow + Collapsible Legal ---------- */
 body[data-theme="1"].is-slim .pricing-grid-wrap {
-  margin-top: 0;
-  gap: 20px;
+  max-width: 920px;
+  margin: 0 auto;
+  gap: 24px;
+  align-items: stretch;
 }
 
 body[data-theme="1"].is-slim .pricing-card {
+  max-width: none !important;
+  width: 100%;
+  min-width: 0;
+  margin-top: 0 !important;
   padding: 28px 26px 26px;
 }
 
@@ -296,7 +302,8 @@ body[data-theme="1"].is-slim .pricing-feature-list li {
 
 /* Compact 3-Step Flow Strip inside Pricing */
 .slim-flow-strip {
-  margin-top: 28px;
+  max-width: 920px;
+  margin: 28px auto 0;
   background: #F8F6F1;
   border: 1px solid var(--color-border);
   border-radius: 16px;
@@ -360,7 +367,8 @@ body[data-theme="1"].is-slim .pricing-feature-list li {
 
 /* Collapsible Monitor Conditions & Legal Details */
 .slim-legal-details {
-  margin-top: 18px;
+  max-width: 920px;
+  margin: 18px auto 0;
   background: #ffffff;
   border: 1px solid #D7E2E0;
   border-radius: 14px;
