@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [政治活動チラシのポスティング完全ガイド｜配布枚数の目安・反応率を上げるエリア選定と禁止事項チェック](https://poliside.net/insight/posts/local-election-posting-flyer-efficiency-and-legal-rules): 新人候補者が政治活動用チラシ（討議資料）をポスティングする際の適切な配布枚数、1時間あたりの実測ペース、反応率を高めるエリア選定のコツ、公職選挙法上の禁止事項まで実務目線で整理しました。
 - [選挙ポスター貼りボランティア募集と前日LINE連絡テンプレ｜少人数でも貼り切る段取り](https://poliside.net/insight/posts/poster-volunteer-recruitment-and-line-briefing-template): 無所属・新人陣営が選挙ポスター貼りのボランティアを集める現実的な声掛け手順と、公選法（無報酬ルール）を守りつつ告示日当日に迷わず動ける「前日・当日LINE連絡テンプレート」をそのまま使える形で公開します。
 - [政治活動用ポスター（2連ポスター）の掲示交渉のコツと貼付箇所管理｜剥がれ・期限切れを防ぐマップ運用術](https://poliside.net/insight/posts/political-activity-poster-negotiation-and-tracking): 政治活動用ポスター（2連ポスター等）の掲示交渉の進め方と、貼付箇所の地図管理・メンテナンス方法を解説。公職選挙法上の政治活動と選挙運動の区別や寄附行為の禁止事項を押さえつつ、PoliStepを活用した写真付き貼付管理とチーム共有の実務手順を紹介します。
 - [紙の住宅地図と蛍光ペンでの地域回りは限界？スマホ地図アプリで重複訪問ゼロ＆対話ログを残す政治活動DX](https://poliside.net/insight/posts/door-to-door-residential-map-vs-polistep-dx): 地域回りやポスティングで紙の住宅地図と蛍光ペンを使い続けると、共有の手間や重複・情報散逸が課題になります。公職選挙法上の戸別訪問禁止と政治活動の違いを整理しつつ、PoliStep等を活用した記録・共有の政治活動DXを解説します。

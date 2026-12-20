@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-042",
+    "title": "政治活動チラシのポスティング完全ガイド｜配布枚数の目安・反応率を上げるエリア選定と禁止事項チェック",
+    "slug": "local-election-posting-flyer-efficiency-and-legal-rules",
+    "category": "発信",
+    "lead": "新人候補者が政治活動用チラシ（討議資料）をポスティングする際の適切な配布枚数、1時間あたりの実測ペース、反応率を高めるエリア選定のコツ、公職選挙法上の禁止事項まで実務目線で整理しました。",
+    "polidash_note": "告示日当日の選挙ポスター貼りも、地図とルートで効率化したい方はPoliDash（無料）をご活用ください。",
+    "polistep_note": "ポスティング済みエリアの塗り分け・1日の配布ノルマ逆算・重複防止をスマホ地図で完結できるのがPoliStep（無料）です。",
+    "published_at": "2026-12-20T09:00:00+09:00",
+    "thumbnail": "/images/insight/policy-pamphlet-flyer-structure-for-young-candidates.jpg",
+    "static_url": "/insight/posts/local-election-posting-flyer-efficiency-and-legal-rules",
+    "primary_product": "PoliStep",
+    "published": true
+  },
+  {
     "id": "topic-039",
     "title": "選挙ポスター貼りボランティア募集と前日LINE連絡テンプレ｜少人数でも貼り切る段取り",
     "slug": "poster-volunteer-recruitment-and-line-briefing-template",

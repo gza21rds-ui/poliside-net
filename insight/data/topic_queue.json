@@ -711,7 +711,8 @@
     "primary_product": "PoliStep",
     "aeo_question": "政治活動チラシ（討議資料）をポスティングする際の適切な配布枚数の目安、効果を高めるエリア管理法、法的注意点は何ですか？",
     "thumbnail": "/images/insight/policy-pamphlet-flyer-structure-for-young-candidates.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-20T09:00:00+09:00"
   },
   {
     "id": "topic-043",
@@ -807,6 +808,118 @@
     "primary_product": "PoliSide",
     "aeo_question": "地方選挙で初当選した新人議員が、就任から最初の100日間で取り組むべき優先事項（会派・委員会・議会質問・発信）は何ですか？",
     "thumbnail": "/images/insight/first-general-question-local-council-guide.jpg",
+    "status": "pending"
+  },
+  {
+    "id": "topic-049",
+    "slug": "local-election-political-group-registration-minimal-setup",
+    "category": "選挙",
+    "title": "政治団体設立の最短手順｜後援会を作らず最小2名で届出を完了し政治活動を始める実務ガイド",
+    "target_keywords": [
+      "政治団体 設立 手順",
+      "政治団体 届出 2人",
+      "選挙 後援会 いらない",
+      "PoliSide"
+    ],
+    "primary_product": "PoliSide",
+    "aeo_question": "新人候補者が大掛かりな後援会を作らずに、最小限の人員と手続きで政治団体を設立して政治活動を始める手順は何ですか？",
+    "thumbnail": "/images/insight/independent-candidate-without-jiban-kanban-kaban.jpg",
+    "status": "pending"
+  },
+  {
+    "id": "topic-050",
+    "slug": "election-campaign-office-setup-home-or-rental",
+    "category": "選挙",
+    "title": "選挙事務所は自宅でもOK？新人候補者の事務所選び・費用相場・届出と看板ルールの注意点",
+    "target_keywords": [
+      "選挙事務所 自宅",
+      "選挙事務所 費用 相場",
+      "選挙事務所 看板 ルール",
+      "PoliSide"
+    ],
+    "primary_product": "PoliSide",
+    "aeo_question": "地方選挙の新人候補者は自宅を選挙事務所にできますか？賃貸物件を借りる場合の費用相場と看板・届出の注意点は何ですか？",
+    "thumbnail": "/images/insight/local-election-cost-breakdown-deposit-and-public-subsidy.jpg",
+    "status": "pending"
+  },
+  {
+    "id": "topic-051",
+    "slug": "candidate-portrait-photo-shooting-and-clothing-guide",
+    "category": "発信",
+    "title": "選挙ポスター＆公式HPで損しない写真撮影ガイド｜20〜40代候補者の服装・表情・撮影費用の目安",
+    "target_keywords": [
+      "選挙ポスター 写真 撮影",
+      "選挙 服装 20代 30代",
+      "候補者 プロフィール写真 費用",
+      "PoliSide"
+    ],
+    "primary_product": "PoliSide",
+    "aeo_question": "20〜40代の新人候補者が選挙ポスター・チラシ・公式HP用の写真を撮影する際、好印象を与える服装・表情のコツと撮影費用の相場は何ですか？",
+    "thumbnail": "/images/insight/politician-profile-writing-guide-first-sentence.jpg",
+    "status": "pending"
+  },
+  {
+    "id": "topic-052",
+    "slug": "election-income-expense-report-accounting-basics",
+    "category": "選挙",
+    "title": "初めての「選挙運動費用収支報告書」の作り方｜領収書管理・出納責任者の実務と提出期限ミスを防ぐコツ",
+    "target_keywords": [
+      "選挙運動費用収支報告書 書き方",
+      "出納責任者 やること",
+      "選挙 会計 領収書 管理",
+      "PoliSide"
+    ],
+    "primary_product": "PoliSide",
+    "aeo_question": "初めての地方選挙で義務付けられる「選挙運動費用収支報告書」は誰がいつまでに提出し、領収書や会計帳簿をどう管理すればよいですか？",
+    "thumbnail": "/images/insight/election-filing-documents-pre-examination-checklist.jpg",
+    "status": "pending"
+  },
+  {
+    "id": "topic-053",
+    "slug": "family-and-workplace-conversation-before-running-for-office",
+    "category": "考え方",
+    "title": "立候補を決意したら最初にやるべき「家族・職場への相談」の進め方｜退職タイミングと生活資金の現実ライン",
+    "target_keywords": [
+      "立候補 家族 説得",
+      "会社員 選挙 立候補 退職",
+      "地方選挙 生活費 貯金",
+      "PoliSide"
+    ],
+    "primary_product": "PoliSide",
+    "aeo_question": "会社員が地方選挙への立候補を決意した際、家族への相談・職場への退職や休職の申し出、生活資金の準備はどのタイミングと手順で進めるべきですか？",
+    "thumbnail": "/images/insight/balancing-day-job-and-election-preparation.jpg",
+    "status": "pending"
+  },
+  {
+    "id": "topic-054",
+    "slug": "street-speech-script-3-minute-structure-for-beginners",
+    "category": "発信",
+    "title": "初めての街頭演説・駅頭スピーチ「3分構成テンプレート」｜足を止めてもらう話し方と機材チェックリスト",
+    "target_keywords": [
+      "街頭演説 コツ 初心者",
+      "駅頭 演説 原稿 例",
+      "政治活動 マイク ルール",
+      "PoliSide"
+    ],
+    "primary_product": "PoliSide",
+    "aeo_question": "初めて駅頭や街頭演説を行う新人候補者が、通行人に聞いてもらえるスピーチの構成テンプレートと準備すべき機材・法的注意点は何ですか？",
+    "thumbnail": "/images/insight/morning-station-speech-tips-for-beginners.jpg",
+    "status": "pending"
+  },
+  {
+    "id": "topic-055",
+    "slug": "election-public-subsidy-poster-leaflet-car-checklist",
+    "category": "選挙",
+    "title": "地方選挙の公費負担（選挙公営）完全チェックリスト｜ポスター・ビラ・選挙カーの補助条件と自己負担になる落とし穴",
+    "target_keywords": [
+      "地方選挙 公費負担 条件",
+      "選挙公営 ポスター ビラ 上限",
+      "供託金 没収点 公費負担",
+      "PoliSide"
+    ],
+    "primary_product": "PoliSide",
+    "aeo_question": "地方選挙でポスター・選挙運動用ビラ・選挙カーの費用が自治体から補助される公費負担（選挙公営）の適用条件と、自己負担になってしまう落とし穴は何ですか？",
+    "thumbnail": "/images/insight/local-election-cost-breakdown-deposit-and-public-subsidy.jpg",
     "status": "pending"
   }
 ]
