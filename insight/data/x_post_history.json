@@ -124,5 +124,11 @@
     "label": "PoliStep｜選挙日から逆算する1日の訪問・駅頭ノルマ設計法",
     "sent_at": "2026-12-19T10:41:23.418441+09:00",
     "parent_weight": 274
+  },
+  {
+    "id": "polistep:sns-daily-report-activity-workflow",
+    "label": "PoliStep｜毎日の駅頭・地域回りを30秒でSNS日報画像にする発信ル",
+    "sent_at": "2026-12-20T10:26:56.524762+09:00",
+    "parent_weight": 276
   }
 ]
