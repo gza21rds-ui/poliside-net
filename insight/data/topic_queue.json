@@ -728,7 +728,8 @@
     "primary_product": "PoliDash",
     "aeo_question": "公営ポスター掲示板が100〜200箇所ある自治体で告示日当日にポスターを貼り切るには、何人のスタッフと何時間が必要ですか？",
     "thumbnail": "/images/insight/election-poster-management-route-optimization-polidash.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-21T09:00:00+09:00"
   },
   {
     "id": "topic-044",

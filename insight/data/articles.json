@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-043",
+    "title": "公営掲示板100箇所・200箇所を何人で何時間かかる？選挙ポスター貼りの人員・所要時間シミュレーション",
+    "slug": "municipality-poster-board-count-and-time-simulation",
+    "category": "選挙",
+    "lead": "公営ポスター掲示板が100箇所・200箇所ある自治体で、告示日当日にポスターを貼り切るには何人・何時間必要なのか？都市部と郊外の実測ペースから逆算する人員シミュレーションと少人数攻略法を解説します。",
+    "polidash_note": "選管の掲示板住所リストを取り込むだけでAI最適ルート作成＆リアルタイム進捗共有ができる無料アプリがPoliDashです。",
+    "polistep_note": "告示日前の地域回りや政治活動用ポスターの管理にはPoliStepの地図ログ機能をご活用ください。",
+    "published_at": "2026-12-21T09:00:00+09:00",
+    "thumbnail": "/images/insight/election-poster-management-route-optimization-polidash.jpg",
+    "static_url": "/insight/posts/municipality-poster-board-count-and-time-simulation",
+    "primary_product": "PoliDash",
+    "published": true
+  },
+  {
     "id": "topic-042",
     "title": "政治活動チラシのポスティング完全ガイド｜配布枚数の目安・反応率を上げるエリア選定と禁止事項チェック",
     "slug": "local-election-posting-flyer-efficiency-and-legal-rules",
