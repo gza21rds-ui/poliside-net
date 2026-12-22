@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-044",
+    "title": "候補者・地方議員の公式LINE設計ガイド｜初回あいさつ・リッチメニュー・ブロックされない配信頻度の鉄則",
+    "slug": "candidate-official-line-rich-menu-and-welcome-message",
+    "category": "発信",
+    "lead": "政治家・新人候補者が公式LINEを導入する際の初回あいさつ文、押されやすいリッチメニュー4分割の構成、ブロックを防ぐ配信頻度の目安、選挙期間中の注意点まで実務ベースで解説します。",
+    "polidash_note": "公式LINEはポスター貼りボランティアへの一斉連絡・PoliDash共有URLの配布窓口としてもそのまま活躍します。",
+    "polistep_note": "地域回りで出会った方へ名刺やチラシから公式LINE登録をご案内し、活動量はPoliStepで可視化しましょう。",
+    "published_at": "2026-12-22T09:00:00+09:00",
+    "thumbnail": "/images/insight/sns-x-instagram-line-strategy-for-local-politicians.jpg",
+    "static_url": "/insight/posts/candidate-official-line-rich-menu-and-welcome-message",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-043",
     "title": "公営掲示板100箇所・200箇所を何人で何時間かかる？選挙ポスター貼りの人員・所要時間シミュレーション",
     "slug": "municipality-poster-board-count-and-time-simulation",
