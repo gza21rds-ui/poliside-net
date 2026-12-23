@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する](https://poliside.net/insight/posts/election-daily-activity-kpi-and-reverse-calculation): 地方選挙で「毎日なんとなく活動して不安になる」状態から抜け出すために、過去の最下位当選票（当選ライン）から逆算して、駅頭・チラシ配布・対話件数の1日目標（KPI）を設計する具体的計算式を解説します。
 - [候補者・地方議員の公式LINE設計ガイド｜初回あいさつ・リッチメニュー・ブロックされない配信頻度の鉄則](https://poliside.net/insight/posts/candidate-official-line-rich-menu-and-welcome-message): 政治家・新人候補者が公式LINEを導入する際の初回あいさつ文、押されやすいリッチメニュー4分割の構成、ブロックを防ぐ配信頻度の目安、選挙期間中の注意点まで実務ベースで解説します。
 - [公営掲示板100箇所・200箇所を何人で何時間かかる？選挙ポスター貼りの人員・所要時間シミュレーション](https://poliside.net/insight/posts/municipality-poster-board-count-and-time-simulation): 公営ポスター掲示板が100箇所・200箇所ある自治体で、告示日当日にポスターを貼り切るには何人・何時間必要なのか？都市部と郊外の実測ペースから逆算する人員シミュレーションと少人数攻略法を解説します。
 - [政治活動チラシのポスティング完全ガイド｜配布枚数の目安・反応率を上げるエリア選定と禁止事項チェック](https://poliside.net/insight/posts/local-election-posting-flyer-efficiency-and-legal-rules): 新人候補者が政治活動用チラシ（討議資料）をポスティングする際の適切な配布枚数、1時間あたりの実測ペース、反応率を高めるエリア選定のコツ、公職選挙法上の禁止事項まで実務目線で整理しました。

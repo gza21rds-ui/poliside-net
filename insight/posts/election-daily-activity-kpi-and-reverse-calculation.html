@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QVR4P6J8D5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QVR4P6J8D5');
+  </script>
+  <title>地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する | PoliSide</title>
+  <meta name="description" content="地方選挙で「毎日なんとなく活動して不安になる」状態から抜け出すために、過去の最下位当選票（当選ライン）から逆算して、駅頭・チラシ配布・対話件数の1日目標（KPI）を設計する具体的計算式を解説します。">
+  <meta name="keywords" content="地方選挙 当選ライン 逆算, 選挙 活動量 目安 1日, 政治活動 目標管理 アプリ, PoliStep">
+  <meta name="author" content="PoliSide">
+  <link rel="canonical" href="https://poliside.net/insight/posts/election-daily-activity-kpi-and-reverse-calculation">
+
+  <!-- OGP -->
+  <meta property="og:title" content="地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する | PoliSide">
+  <meta property="og:description" content="地方選挙で「毎日なんとなく活動して不安になる」状態から抜け出すために、過去の最下位当選票（当選ライン）から逆算して、駅頭・チラシ配布・対話件数の1日目標（KPI）を設計する具体的計算式を解説します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://poliside.net/insight/posts/election-daily-activity-kpi-and-reverse-calculation">
+  <meta property="og:image" content="https://poliside.net/images/insight/local-election-preparation-roadmap-6months.jpg">
+  <meta property="og:site_name" content="PoliSide">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する">
+  <meta name="twitter:description" content="地方選挙で「毎日なんとなく活動して不安になる」状態から抜け出すために、過去の最下位当選票（当選ライン）から逆算して、駅頭・チラシ配布・対話件数の1日目標（KPI）を設計する具体的計算式を解説します。">
+  <meta name="twitter:image" content="https://poliside.net/images/insight/local-election-preparation-roadmap-6months.jpg">
+
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F97316">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" crossorigin="anonymous"></noscript>
+  <link rel="stylesheet" href="../../css/style.css?v=20261113">
+  <style>
+    .article-header { padding: 110px 0 48px; text-align: center; background: var(--color-bg-alt); border-bottom: 1px solid var(--color-border); }
+    .article-meta { font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 16px; }
+    .article-meta .cat-badge { display: inline-block; padding: 4px 14px; border-radius: 999px; background: rgba(249,115,22,0.12); color: var(--color-accent); font-weight: 700; margin-right: 12px; }
+    .article-title { font-size: clamp(1.5rem, 3.2vw, 2.1rem); font-weight: 800; color: var(--color-primary); line-height: 1.45; max-width: 820px; margin: 0 auto; }
+    .article-content { max-width: 760px; margin: 48px auto; padding: 0 20px; font-size: 1.04rem; line-height: 1.85; color: var(--color-text); }
+    .article-content h2 { margin-top: 52px; margin-bottom: 20px; font-size: 1.48rem; color: var(--color-primary); border-bottom: 2px solid var(--color-accent); padding-bottom: 10px; }
+    .article-content h3 { margin-top: 32px; margin-bottom: 14px; font-size: 1.22rem; color: var(--color-primary); }
+    .article-content p { margin-bottom: 22px; }
+    .article-content ul, .article-content ol { margin: 0 0 24px 22px; }
+    .article-content ul { list-style: disc; }
+    .article-content ol { list-style: decimal; }
+    .article-content li { margin-bottom: 10px; line-height: 1.75; }
+    .article-content table { width: 100%; border-collapse: collapse; margin: 28px 0; font-size: 0.95rem; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(15,23,42,0.04); }
+    .article-content th, .article-content td { border: 1px solid #E2E8F0; padding: 14px 16px; text-align: left; vertical-align: top; }
+    .article-content th { background: #F1F5F9; color: #0F172A; font-weight: 700; }
+    .tldr-box { background: #FFF7ED; border-left: 4px solid #F97316; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
+    .tldr-box__label { font-size: 0.85rem; font-weight: 800; color: #EA580C; letter-spacing: 0.06em; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+    .btn-back { display: inline-block; margin-top: 32px; color: var(--color-accent); font-weight: 700; text-decoration: none; }
+    .related-card:hover { border-color: #F97316 !important; transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="メインナビゲーション">
+    <div class="nav__inner">
+      <a href="/" class="nav__logo" style="display:flex; align-items:center; gap:10px;">
+        <img src="../../favicon.svg" alt="PoliSide Icon" style="width:26px; height:26px; border-radius:6px; box-shadow: 0 2px 6px rgba(249,115,22,0.3);">
+        PoliSide
+      </a>
+      <div class="nav__links" id="mobile-menu">
+        <a href="/" class="nav__link">TOP</a>
+        <a href="/insight/" class="nav__link">政治活動ノウハウ記事</a>
+        <a href="/#can" class="nav__link">サービス</a>
+        <a href="/#pricing" class="nav__link">料金</a>
+        <a href="https://lin.ee/en5smI7" data-cta-location="article_nav_line" target="_blank" rel="noopener" class="nav__link nav__link--cta">
+          <i class="fab fa-line"></i> LINE相談
+        </a>
+      </div>
+      <button class="nav__hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="mobile-menu" type="button" style="background:none;border:none;cursor:pointer;">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__overlay"></div>
+  </nav>
+
+  <main>
+    <header class="article-header">
+      <div class="container--narrow">
+        <div class="article-meta">
+          <span class="cat-badge">考え方</span>
+          <time datetime="2026-12-23">2026年12月23日</time>
+        </div>
+        <h1 class="article-title">地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する</h1>
+      </div>
+    </header>
+
+    <article class="article-content">
+      <img src="../../images/insight/local-election-preparation-roadmap-6months.jpg" alt="地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する" style="width:100%; aspect-ratio:16/9; height:auto; object-fit:cover; border-radius:16px; margin-bottom:36px; box-shadow:0 8px 24px rgba(15,23,42,0.06);">
+
+      <!-- AEO Direct Answer / TL;DR Box -->
+      <div class="tldr-box">
+        <div class="tldr-box__label"><i class="fas fa-lightbulb"></i> この記事の結論・要点（30秒でわかる要約）</div>
+        <p style="margin-bottom:0; color:#0F172A; font-weight:500; line-height:1.75;">活動KPIは①前回の最下位当選票×1.15〜1.2倍を目標得票数に設定し、②目標得票数の3〜5倍の「延べ接点数（チラシ配布＋駅頭＋地域対話＋LINE登録）」を総活動目標に置き、③告示日までの残り稼働日数で割って「1日のノルマ」へ落とし込むのが王道です。感覚ではなく数字で進捗を管理できるPoliStep（10秒ノルマ試算機能つき）を使えば迷いが消えます。</p>
+      </div>
+
+      
+<p>初めて地方選挙に挑戦するとき、一番メンタルを削られるのは「今のペースで本当に当選できるのか分からない」という霧の中にいる感覚です。大掛かりな後援会や組織票がない新人候補者ほど、<strong>感覚や根性論ではなく「当選ラインからの逆算数字（KPI）」</strong>を味方につける必要があります。</p>
+<p>この記事では、誰でも5分で組める<strong>日々の活動KPIの計算方法と、挫折しない管理のコツ</strong>を紹介します。</p>
+
+<h2>1. 当選ラインから「1日の活動ノルマ」を出す3ステップ計算式</h2>
+<p>まずは自治体の選管ページで<strong>直近2回分の最下位当選票数</strong>を確認し、少し余裕を見た「目標得票数（例：最下位当選票×1.15〜1.2倍）」を置きます。そこから逆算する標準モデルは以下の通りです。</p>
+<table>
+  <thead>
+    <tr>
+      <th>ステップ</th>
+      <th>計算の目安（例：目標得票 2,000票 / 残り120日）</th>
+      <th>意味と狙い</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>① 延べチラシ配布目標</strong></td>
+      <td>目標票 × 5〜8倍 ＝ 10,000〜16,000枚<br>→ <strong>1日 約100〜140枚</strong></td>
+      <td>認知の土台づくり。重点エリアへ2〜3回届けて名前と顔を定着させる。</td>
+    </tr>
+    <tr>
+      <td><strong>② 駅頭・街頭回数</strong></td>
+      <td>週3〜5回（1回60〜90分）<br>→ <strong>合計 50〜80回</strong></td>
+      <td>通勤・通学層への定時接触。同じ曜日・同じ場所に立ち続けることで信頼が積み上がる。</td>
+    </tr>
+    <tr>
+      <td><strong>③ 地域対話・LINE接点</strong></td>
+      <td>目標票 × 0.3〜0.5倍 ＝ 600〜1,000件<br>→ <strong>1日 5〜8件の対話・名刺交換</strong></td>
+      <td>「実際に話した」「LINEで繋がった」濃い支持層（コアファン）を可視化する。</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<!-- MID_CTA_START -->
+      <aside class="mid-article-cta" style="margin: 36px 0; padding: 22px 24px; border-radius: 16px; background: #F0F9FF; border: 1.5px solid #7DD3FC; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+        <div style="flex: 1 1 320px;">
+          <div style="font-size: 0.76rem; font-weight: 800; color: #0284C7; letter-spacing: 0.04em; margin-bottom: 4px;">完全0円・登録不要シミュレーターあり</div>
+          <div style="font-size: 1.05rem; font-weight: 800; color: #0F172A; margin-bottom: 4px;">日々の地域活動・駅頭・対話ログを地図で可視化「PoliStep」</div>
+          <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">2027年統一地方選キャンペーンで全機能0円。スマホ1つで活動記録・目標逆算・SNS日報生成まで完結します。</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <a href="https://polistep.jp/simulator?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_mid_polistep_simulator" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#EA580C; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+            <i class="fas fa-calculator"></i> 10秒ノルマ試算（登録不要）
+          </a>
+          <a href="https://polistep.jp/?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_mid_polistep" data-cta-location="article_mid_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+            <i class="fas fa-shoe-prints"></i> PoliStepを無料で試す
+          </a>
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+            <i class="fab fa-line"></i> 0円HP・無料LINE相談
+          </a>
+        </div>
+      </aside>
+      <!-- MID_CTA_END -->
+
+<h2>2. KPI設計で挫折しないための4つのルール</h2>
+<ul>
+  <li><strong>「週単位の合計」で調整する</strong>：雨の日や仕事・家庭の都合で動けない日は必ずあります。毎日完璧を求めず、週末にまとめてリカバリーできる「週次目標」にすると心が折れません。</li>
+  <li><strong>結果指標（票数）ではなく行動指標（枚数・回数）を追う</strong>：有権者の反応は日によって波があります。自分で100%コントロールできる「立つ回数」「配る枚数」「投稿数」をKPIに据えましょう。</li>
+  <li><strong>大掛かりな組織づくりより「初動の速さ」を優先する</strong>：理念と政治団体の最小届出が整ったら、立派な後援会づくりに何ヶ月もかけるより、翌週から駅頭と地域回りを始めて数字を積み上げた方が確実に強くなります。</li>
+  <li><strong>法令ルール（政治活動と選挙運動の区別）を守る</strong>：告示日前の地域回りでは「投票依頼」を行わないこと、選挙期間中の戸別訪問は公職選挙法で禁止されていることを常に意識し、適法な政治活動・地域課題ヒアリングとして実践してください。</li>
+</ul>
+
+<h2>3. 「PoliStep」の10秒ノルマ試算で今日やるべき量を決める</h2>
+<p>Excelや手書きノートでの集計は数日で止まりがちです。無料の政治活動DXアプリ「<a href="https://polistep.jp/simulator?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_inline_polistep" target="_blank" rel="noopener">PoliStep（10秒ノルマ試算）</a>」なら、目標得票数と選挙予定日を入力するだけで1日あたりの必要活動量がすぐ分かり、日々の駅頭やポスティング記録もスマホ地図にそのまま残せます。</p>
+
+
+      <!-- SPOTLIGHT_START -->
+        <div class="ecosystem-spotlight" style="margin: 48px 0; padding: 32px; border-radius: 20px; background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFC 100%); border: 2px solid #0EA5E9; box-shadow: 0 10px 28px rgba(14, 165, 233, 0.08);">
+          <div style="display:inline-block; background:#0EA5E9; color:#fff; font-size:0.78rem; font-weight:800; padding:4px 12px; border-radius:999px; margin-bottom:12px;">政治活動DX・フィールド活動可視化アプリ（完全0円）</div>
+          <h3 style="margin-top:0; margin-bottom:12px; font-size:1.35rem; color:#0F172A;">孤独なドブ板を可視化で変える「PoliStep（ポリステップ）」</h3>
+          <p style="margin-bottom:20px; color:#334155; font-size:0.98rem; line-height:1.75;">
+            日々の地域訪問・対話記録・ポスター貼付・街頭演説・ビラ配りをスマホ地図上でワンタップ記録。目標日からの1日あたりのノルマ自動逆算や、SNS・LINEグループへの日報画像自動生成まで完全無料でサポートします。候補者HP構築もPoliSideで<strong>先着10名・初期制作費0円モニター</strong>受付中。
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="https://polistep.jp/?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_spotlight_polistep" data-cta-location="article_spotlight_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:12px 24px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.95rem;">
+              <i class="fas fa-shoe-prints"></i> PoliStepを無料で始める
+            </a>
+            <a href="https://polistep.jp/simulator?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_spotlight_polistep_simulator" data-cta-location="article_spotlight_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 20px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.9rem;">
+              <i class="fas fa-calculator"></i> 10秒活動ノルマ試算（登録不要）
+            </a>
+            <a href="/#pricing" data-cta-location="article_spotlight_poliside_zero" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+              <i class="fas fa-laptop-code" style="color:#F97316;"></i> 初期HP制作0円モニター（PoliSide）
+            </a>
+          </div>
+        </div>
+        <!-- SPOTLIGHT_END -->
+
+      
+        <section style="margin-top: 56px; padding-top: 32px; border-top: 1px solid #E2E8F0;">
+          <h2 style="font-size:1.5rem; color:#0F172A; margin-bottom:24px;">よくある質問（FAQ）</h2>
+          
+          <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; padding:24px; margin-bottom:16px; box-shadow:0 2px 8px rgba(15,23,42,0.03);">
+            <h3 style="margin-top:0; margin-bottom:10px; font-size:1.1rem; color:#0F172A; display:flex; align-items:flex-start; gap:10px;">
+              <span style="background:#F97316; color:#fff; border-radius:6px; padding:2px 8px; font-size:0.85rem; font-weight:800; flex-shrink:0;">Q</span>
+              <span>地方選挙の当選ラインから逆算して、告示日までの毎日の駅頭・地域訪問・チラシ配布の目標件数をどう設計すればよいですか？</span>
+            </h3>
+            <p style="margin-bottom:0; color:#334155; font-size:0.98rem; line-height:1.75; padding-left:34px;">直近選挙の最下位当選票×1.15〜1.2倍を目標得票数に置き、延べチラシ配布数は目標票の5〜8倍、駅頭は週3〜5回、直接対話やLINE登録は目標票の30〜50%を総目標に設定して、残り日数で割って週次・日次ノルマへ落とし込むのが王道です。</p>
+          </div>
+        
+          <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; padding:24px; margin-bottom:16px; box-shadow:0 2px 8px rgba(15,23,42,0.03);">
+            <h3 style="margin-top:0; margin-bottom:10px; font-size:1.1rem; color:#0F172A; display:flex; align-items:flex-start; gap:10px;">
+              <span style="background:#F97316; color:#fff; border-radius:6px; padding:2px 8px; font-size:0.85rem; font-weight:800; flex-shrink:0;">Q</span>
+              <span>選挙まであと3ヶ月しかない場合、何のKPIを最優先すべきですか？</span>
+            </h3>
+            <p style="margin-bottom:0; color:#334155; font-size:0.98rem; line-height:1.75; padding-left:34px;">時間が限られる場合は広域に手を広げず、①地元や生活圏の重点エリアへの集中ポスティング、②乗降客数の多い駅・スーパー前での定時挨拶、③名刺・チラシから公式HP＆LINEへの導線整備の3つに絞って毎日回すのが最も効率的です。</p>
+          </div>
+        
+          <div style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; padding:24px; margin-bottom:16px; box-shadow:0 2px 8px rgba(15,23,42,0.03);">
+            <h3 style="margin-top:0; margin-bottom:10px; font-size:1.1rem; color:#0F172A; display:flex; align-items:flex-start; gap:10px;">
+              <span style="background:#F97316; color:#fff; border-radius:6px; padding:2px 8px; font-size:0.85rem; font-weight:800; flex-shrink:0;">Q</span>
+              <span>SNSのフォロワー数や『いいね』数はKPIに入れるべきですか？</span>
+            </h3>
+            <p style="margin-bottom:0; color:#334155; font-size:0.98rem; line-height:1.75; padding-left:34px;">全国から反応が集まるXのインプレッションや『いいね』は選挙区外の割合が高いため、主要KPIには不向きです。SNSは「投稿本数（週3〜5本）」を行動KPIにし、反応は地域密着の「公式LINE登録数」や「HP閲覧数」で見るのが現実的です。</p>
+          </div>
+        
+        </section>
+        
+
+      <!-- AUTHOR_BOX_START -->
+      <aside class="author-eeat-box" style="margin-top: 40px; padding: 20px 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.03);">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: linear-gradient(135deg, #F97316, #EA580C); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0;">
+          <i class="fas fa-user-check" aria-hidden="true"></i>
+        </div>
+        <div style="flex: 1 1 280px;">
+          <div style="font-size: 0.74rem; font-weight: 800; color: #EA580C; letter-spacing: 0.04em; margin-bottom: 4px;">執筆・監修プロフィール</div>
+          <div style="font-size: 1rem; font-weight: 800; color: #0F172A; margin-bottom: 6px;">PoliSide（ポリサイド）選挙DX編集部</div>
+          <p style="margin: 0 0 8px; font-size: 0.86rem; color: #475569; line-height: 1.7;">
+            地方選挙への立候補経験者と、無料政治活動DXアプリ「PoliStep」「PoliDash」の開発運営チームが、総務省・自治体選挙管理委員会の公開資料および現場オペレーション実績に基づいて執筆・更新しています。
+          </p>
+          <a href="/about" style="font-size: 0.84rem; font-weight: 700; color: #0284C7; text-decoration: none;">運営者・編集方針を見る →</a>
+        </div>
+      </aside>
+      <!-- AUTHOR_BOX_END -->
+
+      <!-- 公職選挙法・法令遵守に関する注意事項 -->
+      <div style="margin-top: 40px; padding: 18px 22px; background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 12px; font-size: 0.86rem; color: #475569; line-height: 1.7;">
+        <strong style="color: #0F172A;"><i class="fas fa-scale-balanced" style="color: #64748B; margin-right: 6px;"></i>法令遵守（公職選挙法等）に関するご注意</strong><br>
+        本記事は一般的な政治活動・選挙準備の情報提供を目的としており、特定の法的判断や選挙運動を誘導するものではありません。告示日前の投票依頼（事前運動）や戸別訪問、寄附行為等は公職選挙法により厳しく制限されています。選挙の種類や自治体によって運用・届出要件が異なる場合がありますので、実際の活動や制作物の仕様については必ず事前に管轄の選挙管理委員会へご確認ください。
+      </div>
+    </article>
+
+    <!-- RELATED_ARTICLES_START -->
+    <section class="related-articles" aria-label="あわせて読みたい関連記事" style="max-width:760px; margin:48px auto 0; padding:0 20px;">
+      <h2 style="font-size:1.35rem; font-weight:800; color:#0F172A; margin-bottom:18px; display:flex; align-items:center; gap:10px;">
+        <i class="fas fa-book-open" style="color:#F97316;"></i>
+        <span>あわせて読みたい実践ガイド</span>
+      </h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:16px;">
+        
+          <a href="/insight/posts/social-media-buzz-vs-actual-votes-in-local-elections" class="related-card" data-cta-location="related_article" style="display:block; background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; padding:20px; text-decoration:none; transition:border-color 0.2s, transform 0.2s; box-shadow:0 2px 8px rgba(15,23,42,0.03);">
+            <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px; font-size:0.78rem;">
+              <span style="background:rgba(249,115,22,0.12); color:#EA580C; font-weight:700; padding:2px 10px; border-radius:999px;">考え方</span>
+              <span style="color:#64748B;">2026年11月28日</span>
+            </div>
+            <div style="font-size:1rem; font-weight:800; color:#0F172A; line-height:1.5; margin-bottom:6px;">「SNSでバズったのに落選？」ネットの数字と現場の票の決定的な違い｜地方議会選で本当に追うべき指標</div>
+            <p style="margin:0; font-size:0.86rem; color:#475569; line-height:1.6;">SNSで万バズして全国から何万件もいいねを集めた候補者が、なぜ地方選挙の本番で落選してしまうのか？ネットの数字（虚栄の指標）と現場の票の決定的な…</p>
+          </a>
+          <a href="/insight/posts/local-election-dx-vs-national-campaign-myths" class="related-card" data-cta-location="related_article" style="display:block; background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; padding:20px; text-decoration:none; transition:border-color 0.2s, transform 0.2s; box-shadow:0 2px 8px rgba(15,23,42,0.03);">
+            <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px; font-size:0.78rem;">
+              <span style="background:rgba(249,115,22,0.12); color:#EA580C; font-weight:700; padding:2px 10px; border-radius:999px;">考え方</span>
+              <span style="color:#64748B;">2026年11月24日</span>
+            </div>
+            <div style="font-size:1rem; font-weight:800; color:#0F172A; line-height:1.5; margin-bottom:6px;">無所属新人が「国政・知事選の派手なネット選挙」を真似してはいけない理由｜地方選挙で本当に効く草の根DX戦略</div>
+            <p style="margin:0; font-size:0.86rem; color:#475569; line-height:1.6;">国政選挙や大都市の知事選で話題になる「数万フォロワー」や「ショート動画のバズ」を、市区町村の地方議会選挙で真似しても票につながらない理由を解説。…</p>
+          </a>
+          <a href="/insight/posts/balancing-day-job-and-election-preparation" class="related-card" data-cta-location="related_article" style="display:block; background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; padding:20px; text-decoration:none; transition:border-color 0.2s, transform 0.2s; box-shadow:0 2px 8px rgba(15,23,42,0.03);">
+            <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px; font-size:0.78rem;">
+              <span style="background:rgba(249,115,22,0.12); color:#EA580C; font-weight:700; padding:2px 10px; border-radius:999px;">考え方</span>
+              <span style="color:#64748B;">2026年11月21日</span>
+            </div>
+            <div style="font-size:1rem; font-weight:800; color:#0F172A; line-height:1.5; margin-bottom:6px;">会社員・子育て世代が働きながら地方選挙の準備を進めるタイムマネジメント術｜限られた時間で成果を出す優先順位</div>
+            <p style="margin:0; font-size:0.86rem; color:#475569; line-height:1.6;">会社員や共働き・子育て世代の若手挑戦者が、仕事を続けながら限られた時間で地方選挙の準備を進めるためのタイムマネジメント術を解説。平日朝晩と週末の…</p>
+          </a>
+      </div>
+    </section>
+    <!-- RELATED_ARTICLES_END -->
+
+    <!-- 記事読了後のCTA導線 -->
+    <!-- BOTTOM_CTA_START -->
+    <div class="article-cta-banner" style="max-width:760px; margin:48px auto; padding:36px 28px; background:#0F172A; color:#fff; border-radius:24px; text-align:center;">
+      <div style="display:inline-block; background:rgba(249,115,22,0.2); color:#FDBA74; border:1px solid rgba(249,115,22,0.4); font-size:0.78rem; font-weight:800; padding:4px 14px; border-radius:999px; margin-bottom:14px;">先着10名限定｜初期HP制作費 0円モニター受付中（月額5,000円〜）</div>
+      <h3 style="color:#fff; font-size:1.4rem; margin-bottom:12px;">まずは、ひとりで抱えないことから。</h3>
+      <p style="color:#CBD5E1; font-size:0.98rem; line-height:1.8; margin-bottom:24px;">
+        PoliSideは、若手候補者・若手議員の「隣に立つ」伴走型サポートです。<br>
+        日々の政治活動の地図記録（<a href="https://polistep.jp/?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_bottom_polistep" data-cta-location="article_bottom_polistep" target="_blank" rel="noopener" style="color:#38BDF8; text-decoration:underline;">PoliStep・無料</a>）・ポスター貼付管理（<a href="https://polidash.jp/?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_bottom_polidash" data-cta-location="article_bottom_polidash" target="_blank" rel="noopener" style="color:#34D399; text-decoration:underline;">PoliDash・無料</a>）・初期制作費0円モニターHPまで、初回60分無料でご相談いただけます。
+      </p>
+      <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:12px;">
+        <a href="https://lin.ee/en5smI7" data-cta-location="article_bottom_line" target="_blank" rel="noopener" class="cta-btn">
+          <i class="fab fa-line" style="font-size:1.3rem;"></i>
+          <span>0円HP・無料相談を予約（LINE）</span>
+        </a>
+        <a href="https://polistep.jp/?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_bottom_polistep_btn" data-cta-location="article_bottom_polistep_btn" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:999px; background:#0284C7; color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem;">
+          <i class="fas fa-shoe-prints"></i> PoliStepを無料で始める
+        </a>
+        <a href="/#pricing" data-cta-location="article_bottom_pricing" style="display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border-radius:999px; background:rgba(255,255,255,0.1); color:#fff; text-decoration:none; font-weight:700; font-size:0.92rem;">
+          <i class="fas fa-home"></i> 料金・モニター詳細を見る
+        </a>
+      </div>
+    </div>
+    <!-- BOTTOM_CTA_END -->
+
+    <div style="text-align:center; padding-bottom: 64px;">
+      <a href="/insight/" class="btn-back"><i class="fas fa-arrow-left"></i> 政治活動ノウハウ記事一覧へ戻る</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <span class="footer__logo">PoliSide</span>
+        <div class="footer__links">
+          <a href="/" class="footer__link">TOP</a>
+          <a href="/insight/" class="footer__link">政治活動ノウハウ記事</a>
+          <a href="https://polidash.jp/?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_footer_polidash" data-cta-location="article_footer_polidash" target="_blank" rel="noopener" class="footer__link">PoliDash（ポスター管理）</a>
+          <a href="https://polistep.jp/?utm_source=poliside&utm_medium=article&utm_campaign=election-daily-activity-kpi-and-reverse-calculation&utm_content=article_footer_polistep" data-cta-location="article_footer_polistep" target="_blank" rel="noopener" class="footer__link">PoliStep（活動記録DX）</a>
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_footer_line" target="_blank" rel="noopener" class="footer__link">LINE相談</a>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <a href="/terms">利用規約</a>
+        <a href="/privacy">プライバシーポリシー</a>
+        <a href="/law">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 PoliSide. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js?v=20261214"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する",
+  "description": "地方選挙で「毎日なんとなく活動して不安になる」状態から抜け出すために、過去の最下位当選票（当選ライン）から逆算して、駅頭・チラシ配布・対話件数の1日目標（KPI）を設計する具体的計算式を解説します。",
+  "image": [
+    "https://poliside.net/images/insight/local-election-preparation-roadmap-6months.jpg"
+  ],
+  "datePublished": "2026-12-23T09:00:00+09:00",
+  "dateModified": "2026-12-23T09:00:00+09:00",
+  "author": {
+    "@type": "Organization",
+    "name": "PoliSide（ポリサイド）選挙DX編集部",
+    "url": "https://poliside.net/about",
+    "description": "地方選挙の立候補経験者と政治活動DXアプリ（PoliStep・PoliDash）開発陣が、公職選挙法・選管公開資料および現場実務に基づき執筆・監修",
+    "knowsAbout": [
+      "地方選挙",
+      "公職選挙法",
+      "選挙公営",
+      "政治活動DX",
+      "候補者広報"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PoliSide",
+    "url": "https://poliside.net",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://poliside.net/ogp.jpg"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://poliside.net/insight/posts/election-daily-activity-kpi-and-reverse-calculation"
+  },
+  "mentions": [
+    {
+      "@type": "Service",
+      "name": "PoliSide（ポリサイド）",
+      "url": "https://poliside.net",
+      "description": "若手候補者・若手議員の隣に立つ伴走型サポート＆候補者ホームページ構築サービス"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PoliDash（ポリダッシュ）",
+      "url": "https://polidash.jp",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "選挙ポスター貼付管理アプリ。住所一括登録・AI最適ルート自動生成・専用URLでのスタッフ共有・リアルタイム進捗管理"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PoliStep（ポリステップ）",
+      "url": "https://polistep.jp",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "日々の政治活動（地域訪問・対話記録・ポスター貼付・街頭演説・ビラ配り等）をスマホ地図上で可視化・逆算管理・日報画像生成できる政治活動DXアプリ"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "地方選挙の当選ラインから逆算して、告示日までの毎日の駅頭・地域訪問・チラシ配布の目標件数をどう設計すればよいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "直近選挙の最下位当選票×1.15〜1.2倍を目標得票数に置き、延べチラシ配布数は目標票の5〜8倍、駅頭は週3〜5回、直接対話やLINE登録は目標票の30〜50%を総目標に設定して、残り日数で割って週次・日次ノルマへ落とし込むのが王道です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "選挙まであと3ヶ月しかない場合、何のKPIを最優先すべきですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "時間が限られる場合は広域に手を広げず、①地元や生活圏の重点エリアへの集中ポスティング、②乗降客数の多い駅・スーパー前での定時挨拶、③名刺・チラシから公式HP＆LINEへの導線整備の3つに絞って毎日回すのが最も効率的です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "SNSのフォロワー数や『いいね』数はKPIに入れるべきですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "全国から反応が集まるXのインプレッションや『いいね』は選挙区外の割合が高いため、主要KPIには不向きです。SNSは「投稿本数（週3〜5本）」を行動KPIにし、反応は地域密着の「公式LINE登録数」や「HP閲覧数」で見るのが現実的です。"
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "TOP",
+      "item": "https://poliside.net/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "政治活動ノウハウ記事",
+      "item": "https://poliside.net/insight/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する",
+      "item": "https://poliside.net/insight/posts/election-daily-activity-kpi-and-reverse-calculation"
+    }
+  ]
+}
+  </script>
+</body>
+</html>

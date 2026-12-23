@@ -762,7 +762,8 @@
     "primary_product": "PoliStep",
     "aeo_question": "地方選挙の当選ラインから逆算して、告示日までの毎日の駅頭・地域訪問・チラシ配布の目標件数をどう設計すればよいですか？",
     "thumbnail": "/images/insight/local-election-preparation-roadmap-6months.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-23T09:00:00+09:00"
   },
   {
     "id": "topic-046",

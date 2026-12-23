@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-045",
+    "title": "地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する",
+    "slug": "election-daily-activity-kpi-and-reverse-calculation",
+    "category": "考え方",
+    "lead": "地方選挙で「毎日なんとなく活動して不安になる」状態から抜け出すために、過去の最下位当選票（当選ライン）から逆算して、駅頭・チラシ配布・対話件数の1日目標（KPI）を設計する具体的計算式を解説します。",
+    "polidash_note": "告示日当日のポスター貼付タスクは、PoliDashで残数・完了率をリアルタイム可視化できます。",
+    "polistep_note": "当選ラインと選挙日を入れるだけで1日の活動ノルマを10秒で逆算できる無料アプリがPoliStepです。",
+    "published_at": "2026-12-23T09:00:00+09:00",
+    "thumbnail": "/images/insight/local-election-preparation-roadmap-6months.jpg",
+    "static_url": "/insight/posts/election-daily-activity-kpi-and-reverse-calculation",
+    "primary_product": "PoliStep",
+    "published": true
+  },
+  {
     "id": "topic-044",
     "title": "候補者・地方議員の公式LINE設計ガイド｜初回あいさつ・リッチメニュー・ブロックされない配信頻度の鉄則",
     "slug": "candidate-official-line-rich-menu-and-welcome-message",
