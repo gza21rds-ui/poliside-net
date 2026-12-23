@@ -10,5 +10,11 @@
     "label": "Day 1｜地方選挙の費用相場と公費負担",
     "sent_at": "2026-12-22T12:30:24.303780+09:00",
     "parent_weight": 269
+  },
+  {
+    "id": "day2_legal_checklist",
+    "label": "Day 2｜事前運動違反ライン OK/NGチェックリスト",
+    "sent_at": "2026-12-23T11:56:12.542645+09:00",
+    "parent_weight": 255
   }
 ]
