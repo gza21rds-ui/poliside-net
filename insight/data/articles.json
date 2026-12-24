@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-046",
+    "title": "告示日朝の「届出順抽選・掲示板番号確定」から一斉貼り出し開始までの最短オペレーション手順",
+    "slug": "election-poster-board-number-lottery-and-day1-workflow",
+    "category": "選挙",
+    "lead": "選挙の告示日朝8:30に行われる立候補届出の順番抽選から、ポスター掲示板番号の確定、全ボランティアへの一斉連絡・貼り出し開始までを1分でも速くミスなく回す実務タイムスケジュールを解説します。",
+    "polidash_note": "番号確定の合図と同時に、各ボランティアがPoliDashの最適ルートで迷わず一斉スタートできます。",
+    "polistep_note": "告示日までの事前活動ログはPoliStepで整理し、告示日当日のチーム編成に活かしましょう。",
+    "published_at": "2026-12-24T09:00:00+09:00",
+    "thumbnail": "/images/insight/election-filing-documents-pre-examination-checklist.jpg",
+    "static_url": "/insight/posts/election-poster-board-number-lottery-and-day1-workflow",
+    "primary_product": "PoliDash",
+    "published": true
+  },
+  {
     "id": "topic-045",
     "title": "地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する",
     "slug": "election-daily-activity-kpi-and-reverse-calculation",

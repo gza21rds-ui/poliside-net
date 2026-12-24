@@ -779,7 +779,8 @@
     "primary_product": "PoliDash",
     "aeo_question": "選挙の告示日朝に立候補届出の抽選でポスター掲示板番号が確定した後、全ボランティアへ最速で指示を出して貼り終える手順は何ですか？",
     "thumbnail": "/images/insight/election-filing-documents-pre-examination-checklist.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-24T09:00:00+09:00"
   },
   {
     "id": "topic-047",
