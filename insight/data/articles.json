@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-047",
+    "title": "有権者が投票直前に必ず見る「選挙公報」の作り方｜限られた枠で記憶に残るレイアウトとキャッチコピー設計",
+    "slug": "election-bulletin-senkyo-koho-copywriting-guide",
+    "category": "発信",
+    "lead": "無党派層が投票先を決める際にもっとも参照する「選挙公報」。限られた白黒（または単色）の枠の中で埋もれず記憶に残るレイアウトの黄金比、キャッチコピーの作り方、入稿時の法的注意点を解説します。",
+    "polidash_note": "選挙公報と合わせて、公営掲示板のポスター掲出もPoliDashで初日に確実に完了させましょう。",
+    "polistep_note": "選挙公報に書くべき「地域のリアルな課題」は、日々のPoliStep対話ログから拾い上げると説得力が段違いです。",
+    "published_at": "2026-12-25T09:00:00+09:00",
+    "thumbnail": "/images/insight/consistent-policy-pillars-across-flyers-and-website.jpg",
+    "static_url": "/insight/posts/election-bulletin-senkyo-koho-copywriting-guide",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-046",
     "title": "告示日朝の「届出順抽選・掲示板番号確定」から一斉貼り出し開始までの最短オペレーション手順",
     "slug": "election-poster-board-number-lottery-and-day1-workflow",

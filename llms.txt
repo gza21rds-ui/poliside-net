@@ -64,6 +64,7 @@
 - **記事一覧ページ**: https://poliside.net/insight/
 
 <!-- ARTICLES_START -->
+- [有権者が投票直前に必ず見る「選挙公報」の作り方｜限られた枠で記憶に残るレイアウトとキャッチコピー設計](https://poliside.net/insight/posts/election-bulletin-senkyo-koho-copywriting-guide): 無党派層が投票先を決める際にもっとも参照する「選挙公報」。限られた白黒（または単色）の枠の中で埋もれず記憶に残るレイアウトの黄金比、キャッチコピーの作り方、入稿時の法的注意点を解説します。
 - [告示日朝の「届出順抽選・掲示板番号確定」から一斉貼り出し開始までの最短オペレーション手順](https://poliside.net/insight/posts/election-poster-board-number-lottery-and-day1-workflow): 選挙の告示日朝8:30に行われる立候補届出の順番抽選から、ポスター掲示板番号の確定、全ボランティアへの一斉連絡・貼り出し開始までを1分でも速くミスなく回す実務タイムスケジュールを解説します。
 - [地方選挙で当選ラインから逆算する「日々の活動KPI」設計法｜駅頭・チラシ・対話件数の目標を毎日可視化する](https://poliside.net/insight/posts/election-daily-activity-kpi-and-reverse-calculation): 地方選挙で「毎日なんとなく活動して不安になる」状態から抜け出すために、過去の最下位当選票（当選ライン）から逆算して、駅頭・チラシ配布・対話件数の1日目標（KPI）を設計する具体的計算式を解説します。
 - [候補者・地方議員の公式LINE設計ガイド｜初回あいさつ・リッチメニュー・ブロックされない配信頻度の鉄則](https://poliside.net/insight/posts/candidate-official-line-rich-menu-and-welcome-message): 政治家・新人候補者が公式LINEを導入する際の初回あいさつ文、押されやすいリッチメニュー4分割の構成、ブロックを防ぐ配信頻度の目安、選挙期間中の注意点まで実務ベースで解説します。
