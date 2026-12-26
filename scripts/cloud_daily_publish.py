@@ -85,11 +85,13 @@ def generate_article_with_gemini(topic, published_at):
 - タイトル: {title}
 - カテゴリ: {category}
 - 関連プロダクト: {primary_product}
+- 5サービス構成: PoliStart(https://polistep.jp/start 出馬手続き解説リスト) / PoliStep(https://polistep.jp/ 活動マップ・ペース管理) / PoliDash(https://polidash.jp/ ポスター掲示板AI最短ルート) / PoliReport(https://polistep.jp/report 領収書AI仕分け・様式第14号出力) / PoliSide(https://poliside.net/ 伴走支援・初期HP制作0円モニター)
 - 狙いキーワード: {keywords}
 - 読者の核心質問: {aeo_q}
 
 【絶対ルール】
 - 汎用的な精神論や使い回しテンプレ文は一切書かず、このテーマ固有の具体的な数字・手順・比較表・チェックリスト・失敗例を盛り込むこと。
+- テーマに関連するサービス（特に PoliStart や PoliReport など）へ本文内から自然なHTMLリンク（例: `<a href="https://polistep.jp/start">PoliStart</a>`）を入れること。
 - 公職選挙法・政治資金規正法の遵守（事前運動・戸別訪問禁止、最終確認は管轄の選管へ）を自然な文脈で記載すること。
 - lead は 90〜120文字でこの記事固有の結論と読者ベネフィットを書くこと。
 - content_html は <h2> を3〜4個、比較 <table> を1個、<ul> チェックリストを1個以上含め、本文文字数 2,200〜3,200文字程度にすること。

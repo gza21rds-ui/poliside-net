@@ -79,7 +79,7 @@ def generate_post_with_gemini(item: dict) -> str:
 
     if api_key:
         prompt = (
-            "あなたは若手政治家・地方選挙の新人候補者を支援する「PoliSide（PoliStep・PoliDash運営）」のX公式アカウント運用担当です。\n"
+            "あなたは若手政治家・地方選挙の新人候補者を支援する「PoliSide（PoliStart・PoliStep・PoliDash・PoliReport・PoliSide運営）」のX公式アカウント運用担当です。\n"
             "以下の記事をもとに、保存・ブックマークしたくなるX（旧Twitter）の親ポスト本文を1本だけ作成してください。\n\n"
             "【絶対条件】\n"
             "- X無料アカウントの文字数上限（全角130文字以内・改行込みで厳密に260ウェイト以内）に収めること。\n"
@@ -215,8 +215,8 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
             "published_at": art.get("published_at", ""),
         })
 
-    # Target 80% PoliStep ratio: 4 out of every 5 auto-rotation posts promote PoliStep
-    is_other_slot = (len(history) % 5 == 4) and len(other_pool) > 0
+    # Balanced 50:50 rotation between PoliStep and PoliSide/PoliStart/PoliDash/PoliReport SEO pool
+    is_other_slot = (len(history) % 2 == 1) and len(other_pool) > 0
     active_pool = other_pool if is_other_slot else (polistep_pool or other_pool)
 
     unseen = [p for p in active_pool if p["id"] not in sent_map]
@@ -241,7 +241,7 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
         "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
         "parent": parent_text,
         "reply": reply_text,
-        "source": "auto_rotation_polistep_first",
+        "source": "auto_rotation_5services_balanced",
     }
 
 

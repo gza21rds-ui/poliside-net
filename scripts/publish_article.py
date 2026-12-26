@@ -72,12 +72,16 @@ def build_utm_url(base_url, slug, content_loc, medium="article"):
 
 
 def add_utm_to_inline_ecosystem_links(content_html, slug):
-    """Attach UTM parameters to inline PoliStep / PoliDash links inside article body."""
+    """Attach UTM parameters to inline PoliStart / PoliStep / PoliDash / PoliReport links inside article body."""
     def repl(match):
         prefix, url, suffix = match.group(1), match.group(2), match.group(3)
         if "utm_source=" in url:
             return match.group(0)
-        if "polistep.jp" in url:
+        if "polistep.jp/start" in url:
+            new_url = build_utm_url(url, slug, "article_inline_polistart")
+        elif "polistep.jp/report" in url:
+            new_url = build_utm_url(url, slug, "article_inline_polireport")
+        elif "polistep.jp" in url:
             new_url = build_utm_url(url, slug, "article_inline_polistep")
         elif "polidash.jp" in url:
             new_url = build_utm_url(url, slug, "article_inline_polidash")
@@ -93,9 +97,53 @@ def add_utm_to_inline_ecosystem_links(content_html, slug):
 
 
 def build_mid_article_cta_html(primary_product, slug):
+    polistart_url = build_utm_url("https://polistep.jp/start", slug, "article_mid_polistart")
     polistep_url = build_utm_url("https://polistep.jp/", slug, "article_mid_polistep")
     polistep_sim_url = build_utm_url("https://polistep.jp/simulator", slug, "article_mid_polistep_simulator")
-    if primary_product == "PoliStep":
+    polireport_url = build_utm_url("https://polistep.jp/report", slug, "article_mid_polireport")
+    if primary_product == "PoliStart":
+        return f"""<!-- MID_CTA_START -->
+      <aside class="mid-article-cta" style="margin: 36px 0; padding: 22px 24px; border-radius: 16px; background: #F5F3FF; border: 1.5px solid #C4B5FD; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+        <div style="flex: 1 1 320px;">
+          <div style="font-size: 0.76rem; font-weight: 800; color: #5B4AE6; letter-spacing: 0.04em; margin-bottom: 4px;">出馬準備DX｜2027年統一地方選まで無料開放中</div>
+          <div style="font-size: 1.05rem; font-weight: 800; color: #0F172A; margin-bottom: 4px;">ややこしい出馬手続きをチェックリスト化「PoliStart」</div>
+          <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">政治団体設立届・立候補事前審査・供託金・証紙申請まで、手順解説＆サポート付きチェックリストで迷わず管理できます。</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <a href="{polistart_url}" data-cta-location="article_mid_polistart" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#5B4AE6; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+            <i class="fas fa-list-check"></i> PoliStartを無料で試す
+          </a>
+          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#fff; color:#2563EB; border:1px solid #BFDBFE; padding:10px 14px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+            <i class="fas fa-calculator"></i> 活動ノルマ試算
+          </a>
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+            <i class="fab fa-line"></i> 0円HP・無料LINE相談
+          </a>
+        </div>
+      </aside>
+      <!-- MID_CTA_END -->"""
+    elif primary_product == "PoliReport":
+        return f"""<!-- MID_CTA_START -->
+      <aside class="mid-article-cta" style="margin: 36px 0; padding: 22px 24px; border-radius: 16px; background: #ECFDF5; border: 1.5px solid #6EE7B7; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+        <div style="flex: 1 1 320px;">
+          <div style="font-size: 0.76rem; font-weight: 800; color: #109B6B; letter-spacing: 0.04em; margin-bottom: 4px;">政治資金収支報告DX｜2027年統一地方選まで無料開放中</div>
+          <div style="font-size: 1.05rem; font-weight: 800; color: #0F172A; margin-bottom: 4px;">領収書をAI自動仕分け・規定様式出力「PoliReport」</div>
+          <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">スマホ撮影で領収書の費目をAI自動仕分け。選管の規定フォーマット（様式第14号）へのデータ出力まで一括で効率化します。</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <a href="{polireport_url}" data-cta-location="article_mid_polireport" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#109B6B; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+            <i class="fas fa-file-invoice-dollar"></i> PoliReportを無料で試す
+          </a>
+          <a href="{polistart_url}" data-cta-location="article_mid_polistart_sub" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#fff; color:#5B4AE6; border:1px solid #DDD6FE; padding:10px 14px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+            <i class="fas fa-list-check"></i> 出馬手続きはPoliStart
+          </a>
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+            <i class="fab fa-line"></i> 0円HP・無料LINE相談
+          </a>
+        </div>
+      </aside>
+      <!-- MID_CTA_END -->"""
+    elif primary_product == "PoliStep":
         return f"""<!-- MID_CTA_START -->
       <aside class="mid-article-cta" style="margin: 36px 0; padding: 22px 24px; border-radius: 16px; background: #F0F9FF; border: 1.5px solid #7DD3FC; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
         <div style="flex: 1 1 320px;">
@@ -175,10 +223,54 @@ def inject_mid_article_cta(content_html, primary_product, slug):
 
 
 def build_product_spotlight_html(primary_product, slug):
+    polistart_primary = build_utm_url("https://polistep.jp/start", slug, "article_spotlight_polistart")
     polistep_primary = build_utm_url("https://polistep.jp/", slug, "article_spotlight_polistep")
     polistep_sim = build_utm_url("https://polistep.jp/simulator", slug, "article_spotlight_polistep_simulator")
     polidash_primary = build_utm_url("https://polidash.jp/", slug, "article_spotlight_polidash")
-    if primary_product == "PoliStep":
+    polireport_primary = build_utm_url("https://polistep.jp/report", slug, "article_spotlight_polireport")
+    if primary_product == "PoliStart":
+        return f"""<!-- SPOTLIGHT_START -->
+        <div class="ecosystem-spotlight" style="margin: 48px 0; padding: 32px; border-radius: 20px; background: linear-gradient(135deg, #F5F3FF 0%, #F8FAFC 100%); border: 2px solid #5B4AE6; box-shadow: 0 10px 28px rgba(91, 74, 230, 0.08);">
+          <div style="display:inline-block; background:#5B4AE6; color:#fff; font-size:0.78rem; font-weight:800; padding:4px 12px; border-radius:999px; margin-bottom:12px;">出馬準備DX・手続きチェックリスト（無料開放中）</div>
+          <h3 style="margin-top:0; margin-bottom:12px; font-size:1.35rem; color:#0F172A;">ややこしい出馬手続きを解説付きで管理「PoliStart（ポリスタート）」</h3>
+          <p style="margin-bottom:20px; color:#334155; font-size:0.98rem; line-height:1.75;">
+            政治団体設立届・立候補事前審査書類・供託金納付・証紙申請まで、初めてでも抜け漏れなく進められるチェックリストを用意。各項目のタブを開けば手順解説・必要書類ガイド・LINEサポートへすぐアクセスできます。
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="{polistart_primary}" data-cta-location="article_spotlight_polistart" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#5B4AE6; color:#fff; padding:12px 24px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.95rem;">
+              <i class="fas fa-list-check"></i> PoliStartを無料で始める
+            </a>
+            <a href="{polireport_primary}" data-cta-location="article_spotlight_polireport_sub" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#109B6B; border:1.5px solid #6EE7B7; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+              <i class="fas fa-file-invoice-dollar"></i> 収支報告は PoliReport
+            </a>
+            <a href="/#pricing" data-cta-location="article_spotlight_poliside_zero" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+              <i class="fas fa-laptop-code" style="color:#F97316;"></i> 初期HP制作0円モニター（PoliSide）
+            </a>
+          </div>
+        </div>
+        <!-- SPOTLIGHT_END -->"""
+    elif primary_product == "PoliReport":
+        return f"""<!-- SPOTLIGHT_START -->
+        <div class="ecosystem-spotlight" style="margin: 48px 0; padding: 32px; border-radius: 20px; background: linear-gradient(135deg, #ECFDF5 0%, #F8FAFC 100%); border: 2px solid #109B6B; box-shadow: 0 10px 28px rgba(16, 155, 107, 0.08);">
+          <div style="display:inline-block; background:#109B6B; color:#fff; font-size:0.78rem; font-weight:800; padding:4px 12px; border-radius:999px; margin-bottom:12px;">政治資金収支報告DX（無料開放中）</div>
+          <h3 style="margin-top:0; margin-bottom:12px; font-size:1.35rem; color:#0F172A;">領収書AI自動仕分け＆規定様式出力「PoliReport（ポリレポート）」</h3>
+          <p style="margin-bottom:20px; color:#334155; font-size:0.98rem; line-height:1.75;">
+            領収書をスマホで撮影するだけでAIが費目を自動仕分けし、手入力・Excel転記を大幅に削減。選管提出用の規定フォーマット（政治資金収支報告書・様式第14号）データ出力までワンストップで効率化できます。
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="{polireport_primary}" data-cta-location="article_spotlight_polireport" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#109B6B; color:#fff; padding:12px 24px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.95rem;">
+              <i class="fas fa-file-invoice-dollar"></i> PoliReportを無料で始める
+            </a>
+            <a href="{polistart_primary}" data-cta-location="article_spotlight_polistart_sub" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#5B4AE6; border:1.5px solid #C4B5FD; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+              <i class="fas fa-list-check"></i> 出馬手続きは PoliStart
+            </a>
+            <a href="/#pricing" data-cta-location="article_spotlight_poliside_zero" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+              <i class="fas fa-laptop-code" style="color:#F97316;"></i> 初期HP制作0円モニター（PoliSide）
+            </a>
+          </div>
+        </div>
+        <!-- SPOTLIGHT_END -->"""
+    elif primary_product == "PoliStep":
         return f"""<!-- SPOTLIGHT_START -->
         <div class="ecosystem-spotlight" style="margin: 48px 0; padding: 32px; border-radius: 20px; background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFC 100%); border: 2px solid #0EA5E9; box-shadow: 0 10px 28px rgba(14, 165, 233, 0.08);">
           <div style="display:inline-block; background:#0EA5E9; color:#fff; font-size:0.78rem; font-weight:800; padding:4px 12px; border-radius:999px; margin-bottom:12px;">政治活動DX・フィールド活動可視化アプリ（完全0円）</div>
@@ -223,23 +315,26 @@ def build_product_spotlight_html(primary_product, slug):
     else:
         return f"""<!-- SPOTLIGHT_START -->
         <div class="ecosystem-spotlight" style="margin: 48px 0; padding: 32px; border-radius: 20px; background: linear-gradient(135deg, #EFF6FF 0%, #FFF7ED 100%); border: 2px solid #0EA5E9; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);">
-          <div style="display:inline-block; background:#0284C7; color:#fff; font-size:0.78rem; font-weight:800; padding:4px 12px; border-radius:999px; margin-bottom:12px;">PoliSide × PoliStep 実践エコシステム</div>
-          <h3 style="margin-top:0; margin-bottom:12px; font-size:1.35rem; color:#0F172A;">まず無料で「日々の活動管理（PoliStep）」＋「初期HP制作0円モニター」</h3>
+          <div style="display:inline-block; background:#0284C7; color:#fff; font-size:0.78rem; font-weight:800; padding:4px 12px; border-radius:999px; margin-bottom:12px;">PoliSide 5サービス実践エコシステム（2027統一選まで無料開放中）</div>
+          <h3 style="margin-top:0; margin-bottom:12px; font-size:1.35rem; color:#0F172A;">出馬準備〜日々の活動〜収支報告〜HP伴走までを1つに</h3>
           <p style="margin-bottom:20px; color:#334155; font-size:0.98rem; line-height:1.75;">
-            選挙準備で最優先すべきは日々の行動量の可視化。無料アプリ<strong>「PoliStep」</strong>なら、スマホ地図での地域回り記録・1日ノルマの自動逆算・SNS日報生成が完全0円で使えます。さらに<strong>PoliSide</strong>では先着10名限定で<strong>候補者HP初期制作費0円モニター</strong>（通常5万円・月額5,000円〜）も受付中です。
+            ややこしい手続き（<strong>PoliStart</strong>）、日々の活動記録（<strong>PoliStep</strong>）、ポスター最短ルート（<strong>PoliDash</strong>）、領収書AI仕分け・規定様式出力（<strong>PoliReport</strong>）、そして伴走支援＆<strong>先着10名・初期HP制作0円モニター</strong>（<strong>PoliSide</strong>）まで、新人・若手候補の挑戦を丸ごと支えます。
           </p>
-          <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#0284C7; color:#fff; padding:12px 22px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.92rem;">
-              <i class="fas fa-shoe-prints"></i> PoliStepを無料で始める（活動DX）
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="{polistart_primary}" data-cta-location="article_spotlight_polistart_eco" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#fff; color:#5B4AE6; border:1.5px solid #C4B5FD; padding:10px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem;">
+              <i class="fas fa-list-check"></i> PoliStart（出馬手続き）
             </a>
-            <a href="{polistep_sim}" data-cta-location="article_spotlight_polistep_simulator" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
-              <i class="fas fa-calculator"></i> 10秒ノルマ試算
+            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#2563EB; color:#fff; padding:10px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+              <i class="fas fa-shoe-prints"></i> PoliStep（活動DX）
             </a>
-            <a href="/#pricing" data-cta-location="article_spotlight_poliside" style="display:inline-flex; align-items:center; gap:8px; background:#F97316; color:#fff; padding:12px 20px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.9rem;">
-              <i class="fas fa-handshake-angle"></i> 初期HP制作0円モニターを見る
+            <a href="{polidash_primary}" data-cta-location="article_spotlight_polidash_sub" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:10px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem;">
+              <i class="fas fa-map-location-dot"></i> PoliDash（ポスター）
             </a>
-            <a href="{polidash_primary}" data-cta-location="article_spotlight_polidash_sub" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem;">
-              <i class="fas fa-map-location-dot" style="color:#10B981;"></i> PoliDash（ポスター管理）
+            <a href="{polireport_primary}" data-cta-location="article_spotlight_polireport_eco" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#fff; color:#109B6B; border:1.5px solid #6EE7B7; padding:10px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem;">
+              <i class="fas fa-file-invoice-dollar"></i> PoliReport（収支報告）
+            </a>
+            <a href="/#pricing" data-cta-location="article_spotlight_poliside" style="display:inline-flex; align-items:center; gap:7px; background:#F47B20; color:#fff; padding:10px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+              <i class="fas fa-handshake-angle"></i> 初期HP制作0円モニター
             </a>
           </div>
         </div>
@@ -247,16 +342,18 @@ def build_product_spotlight_html(primary_product, slug):
 
 
 def build_bottom_cta_html(slug):
+    polistart_bottom = build_utm_url("https://polistep.jp/start", slug, "article_bottom_polistart")
     polistep_bottom = build_utm_url("https://polistep.jp/", slug, "article_bottom_polistep")
     polistep_bottom_btn = build_utm_url("https://polistep.jp/", slug, "article_bottom_polistep_btn")
     polidash_bottom = build_utm_url("https://polidash.jp/", slug, "article_bottom_polidash")
+    polireport_bottom = build_utm_url("https://polistep.jp/report", slug, "article_bottom_polireport")
     return f"""<!-- BOTTOM_CTA_START -->
     <div class="article-cta-banner" style="max-width:760px; margin:48px auto; padding:36px 28px; background:#0F172A; color:#fff; border-radius:24px; text-align:center;">
       <div style="display:inline-block; background:rgba(244,123,32,0.2); color:#FDBA74; border:1px solid rgba(244,123,32,0.4); font-size:0.78rem; font-weight:800; padding:4px 14px; border-radius:999px; margin-bottom:14px;">先着10名限定｜初期HP制作費 0円モニター（月額5,000円に全4DXアプリ込み）</div>
       <h3 style="color:#fff; font-size:1.4rem; margin-bottom:12px;">まずは、ひとりで抱えないことから。</h3>
       <p style="color:#CBD5E1; font-size:0.98rem; line-height:1.8; margin-bottom:24px;">
         PoliSideは、若手候補者・若手議員の「隣に立つ」伴走型サポートです。<br>
-        日々の政治活動の地図記録（<a href="{polistep_bottom}" data-cta-location="article_bottom_polistep" target="_blank" rel="noopener noreferrer" style="color:#38BDF8; text-decoration:underline;">PoliStep・無料</a>）・ポスター貼付管理（<a href="{polidash_bottom}" data-cta-location="article_bottom_polidash" target="_blank" rel="noopener noreferrer" style="color:#34D399; text-decoration:underline;">PoliDash・無料</a>）・初期制作費0円モニターHPまで、初回60分無料でご相談いただけます。
+        出馬手続き（<a href="{polistart_bottom}" data-cta-location="article_bottom_polistart" target="_blank" rel="noopener noreferrer" style="color:#C4B5FD; text-decoration:underline;">PoliStart</a>）・活動記録（<a href="{polistep_bottom}" data-cta-location="article_bottom_polistep" target="_blank" rel="noopener noreferrer" style="color:#60A5FA; text-decoration:underline;">PoliStep</a>）・ポスター管理（<a href="{polidash_bottom}" data-cta-location="article_bottom_polidash" target="_blank" rel="noopener noreferrer" style="color:#38BDF8; text-decoration:underline;">PoliDash</a>）・収支報告（<a href="{polireport_bottom}" data-cta-location="article_bottom_polireport" target="_blank" rel="noopener noreferrer" style="color:#34D399; text-decoration:underline;">PoliReport</a>）まで2027年統一地方選まで無料開放中。
       </p>
       <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:12px;">
         <a href="https://lin.ee/en5smI7" data-cta-location="article_bottom_line" target="_blank" rel="noopener noreferrer" class="cta-btn">

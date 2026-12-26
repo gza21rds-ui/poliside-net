@@ -1,71 +1,269 @@
 {
   "initial_week": [
     {
-      "id": "day0_launch_video_v23",
-      "label": "Day 0｜【動画投稿日】V23紹介動画ローンチ（個人→公式引用）",
+      "id": "day0_launch_video_v26",
+      "label": "Day 0｜【動画投稿日】V26紹介動画ローンチ（5サービス完全版）",
       "product": "PoliSide",
-      "account": "👤 個人（@takano_yosuke）でV23動画を添付して本投稿 → 10〜30分後に 🏢 公式（@PoliSide_jp）で引用リポスト＆両アカウントでピン留め",
-      "parent": "あと38票で落ちた27歳の品川区議選。\n街の声と向き合いたかったのに、紙の地図やポスター管理など事務作業に時間を奪われていました。\n\n同じ失敗をしてほしくないと思い、挑戦を支える3つの仕組みを作りました。\n\n①PoliStep\n②PoliDash\n③PoliSide\n\n詳細はリプへ👇",
-      "reply": "▼無料で使える2つのDXツール\n・活動マップ「PoliStep」\nhttps://polistep.jp/?utm_source=x&utm_medium=organic_social&utm_campaign=day0_launch_video_v23&utm_content=reply_polistep\n・選挙ポスター管理「PoliDash」\nhttps://polidash.jp/?utm_source=x&utm_medium=organic_social&utm_campaign=day0_launch_video_v23&utm_content=reply_polidash\n\n▼HP制作＆伴走「PoliSide」\nhttps://poliside.net/?utm_source=x&utm_medium=organic_social&utm_campaign=day0_launch_video_v23&utm_content=reply_poliside\n※先着10名モニター限定で初期HP制作費0円・初回60分無料相談受付中"
+      "account": "👤 個人（@takano_yosuke）でV26動画を添付して本投稿 → 10〜30分後に 🏢 公式（@PoliSide_jp）で引用リポスト＆両アカウントでピン留め",
+      "parent": "あと38票で落ちた27歳の品川区議会議員選挙。\n本当は街の声を聞くことに時間を使いたかったのに、現実は事務作業に奪われていました。\n\nこれから挑む人を支える5つの仕組みを作りました。\n\n①PoliStart\n②PoliStep\n③PoliDash\n④PoliReport\n⑤PoliSide\n\n詳細はリプへ👇",
+      "reply": "▼5つの仕組みまとめ・初回60分LINE無料相談\nhttps://poliside.net/?utm_source=x&utm_medium=organic_social&utm_campaign=launch_v26&utm_content=reply_link\n\n※2027年統一地方選まで無料開放中\n※先着10名限定で公式HP初期制作費0円モニター受付中"
     },
     {
-      "id": "day1_election_cost",
-      "label": "Day 1｜地方選挙の費用相場と公費負担",
-      "product": "PoliSide",
-      "parent": "「地方選挙は何百万円もかかる」と諦めていませんか？\n\n供託金没収ラインを超えれば、ポスター印刷・選挙カー・ビラ等は「公費負担（税金補助）」の対象に。\n自己負担で削るべきは告示前の固定費とポスター貼り外注（10〜30万円）です。\n\n市議・市長別の費用相場と公費負担の内訳はリプ欄👇",
-      "reply": "▼ 地方選挙の費用相場と自己負担・公費負担の内訳（保存版）\nhttps://poliside.net/insight/posts/local-election-cost-breakdown-deposit-and-public-subsidy?utm_source=x&utm_medium=organic_social&utm_campaign=day1_election_cost&utm_content=reply_link"
+      "id": "day01_unified_2027_calendar",
+      "label": "Day 1｜2027年統一地方選までの逆算準備カレンダー",
+      "product": "PoliStart",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "2027年統一地方選、何から始めるか迷っていませんか？\n\n実は差がつくのは告示後の1週間ではなく、半年前からの準備順。\n\n・政治団体設立届\n・政策とプロフィールの軸\n・HPと公式LINE導線\n・日々の駅頭＆対話ログ\n\n月別の逆算カレンダーはリプ欄👇",
+      "reply": "▼ 2027年統一地方選 逆算準備カレンダー\nhttps://poliside.net/insight/posts/unified-local-elections-2027-preparation-calendar?utm_source=x&utm_medium=organic_social&utm_campaign=day01_unified_2027&utm_content=reply_link"
     },
     {
-      "id": "day2_legal_checklist",
-      "label": "Day 2｜事前運動違反ライン OK/NGチェックリスト",
+      "id": "day02_election_cost",
+      "label": "Day 2｜地方選挙の費用相場と公費負担の内訳",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "「地方選挙は何百万円もかかる」と諦めていませんか？\n\n供託金没収ラインを超えれば、ポスター印刷・選挙カー・ビラ等は公費負担（税金補助）の対象に。\n自己負担で削るべきは告示前の固定費とポスター貼り外注費です。\n\n市議・市長別の費用相場と内訳はリプ欄👇",
+      "reply": "▼ 地方選挙の費用相場と公費負担の内訳\nhttps://poliside.net/insight/posts/local-election-cost-breakdown-deposit-and-public-subsidy?utm_source=x&utm_medium=organic_social&utm_campaign=day02_election_cost&utm_content=reply_link"
+    },
+    {
+      "id": "day03_legal_boundaries",
+      "label": "Day 3｜政治活動と選挙運動（事前運動違反）の境界線",
+      "product": "PoliStart",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "告示前の「うっかり事前運動違反」を防ぐ5つの確認。\n\n・政治団体設立届は提出済か\n・チラシに「立候補・投票」文言なし\n・スタッフに投票依頼NGを共有済\n・2連ポスター規定を確認済\n・迷う表現は選管へ事前相談\n\nOK/NG判断表はリプ欄👇",
+      "reply": "▼ 政治活動と選挙運動の法的境界線まとめ\nhttps://poliside.net/insight/posts/political-activity-vs-election-campaign-legal-boundaries?utm_source=x&utm_medium=organic_social&utm_campaign=day03_legal_boundaries&utm_content=reply_link"
+    },
+    {
+      "id": "day04_polistep_map_dx",
+      "label": "Day 4｜【PoliStep】紙の住宅地図を卒業する活動マップDX",
       "product": "PoliStep",
-      "parent": "告示前の「うっかり事前運動違反」を防ぐ出発前チェック5項目。\n\n✅政治団体設立届は提出済か\n✅チラシに「立候補・投票」文言なし\n✅スタッフに投票依頼NGを共有済\n✅2連ポスター規定を確認済\n✅迷う表現は選管へ事前相談\n\n善意の友人のひと言が一番危険。OK/NG表はリプ欄👇",
-      "reply": "▼ 政治活動の事前運動違反ライン完全チェックリスト\nhttps://polistep.jp/guides/pre-election-activity-legal-checklist?utm_source=x&utm_medium=organic_social&utm_campaign=day2_legal_checklist&utm_content=reply_link"
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "地域回りやポスティング、まだ紙の住宅地図にマーカーを引いていませんか？\n\n・雨で破れる\n・重複訪問が起きる\n・仲間と共有できない\n\nスマホ地図なら「留守・対話・ポスター許可」を1タップ記録して即共有。2027統一選まで0円。\n\n実践ガイドと無料アプリはリプ欄👇",
+      "reply": "▼ 紙の住宅地図とPoliStep比較ガイド\nhttps://poliside.net/insight/posts/door-to-door-residential-map-vs-polistep-dx?utm_source=x&utm_medium=organic_social&utm_campaign=day04_polistep_map&utm_content=reply_link\n\n▼ PoliStep（無料）\nhttps://polistep.jp/?utm_source=x&utm_medium=organic_social&utm_campaign=day04_polistep_app&utm_content=reply_link"
     },
     {
-      "id": "day3_poster_apps",
-      "label": "Day 3｜選挙ポスター無料アプリ徹底比較",
+      "id": "day05_polidash_route",
+      "label": "Day 5｜【PoliDash】選挙ポスター掲示板の最短ルート自動化",
       "product": "PoliDash",
-      "parent": "選挙ポスターの無料アプリは「作成」と「貼付管理」で分けるのが正解。\n\n【デザイン】Canva等（無料版はRGBのため印刷時CMYK・塗り足し・サイズ規定に注意）\n【掲示場管理】PoliDash（選管リスト一括地図化・AIルート・登録不要共有が完全0円）\n\n無料アプリ徹底比較はリプ欄👇",
-      "reply": "▼ 選挙ポスター作成・掲示管理の無料アプリ徹底比較\nhttps://polidash.jp/guides/free-election-poster-apps-comparison?utm_source=x&utm_medium=organic_social&utm_campaign=day3_poster_apps&utm_content=reply_link"
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "告示日当日の選挙ポスター貼り、地図づくりと担当割り振りで徹夜していませんか？\n\nPoliDashなら：\n・掲示板住所リストを一括地図化\n・AIが最短ルートを自動生成\n・アプリ登録不要でスタッフに共有\n\n貼り残しゼロで初日から活動に集中できます。詳細はリプ欄👇",
+      "reply": "▼ ポスター掲示板マッピング＆ルート設計\nhttps://poliside.net/insight/posts/election-poster-board-mapping-and-volunteer-routing?utm_source=x&utm_medium=organic_social&utm_campaign=day05_polidash_route&utm_content=reply_link\n\n▼ PoliDash（無料）\nhttps://polidash.jp/?utm_source=x&utm_medium=organic_social&utm_campaign=day05_polidash_app&utm_content=reply_link"
     },
     {
-      "id": "day4_polistep_simulator",
-      "label": "Day 4｜【無料ツール】地方選挙 活動ノルマ＆費用シミュレーター",
-      "product": "PoliStep",
-      "parent": "「1日何件動けば間に合う？供託金はいくら？」\n\n選挙規模と残日数を選ぶだけで、1日の必要活動件数・平日/土日配分・供託金・自己資金の目安が10秒で出る無料シミュレーターを作りました。\n\n登録不要・完全0円。2027年統一地方選の逆算にも使えます👇",
-      "reply": "▼ 地方選挙 活動ノルマ＆費用・供託金シミュレーター（登録不要・無料）\nhttps://polistep.jp/simulator?utm_source=x&utm_medium=organic_social&utm_campaign=day4_polistep_simulator&utm_content=reply_link"
+      "id": "day06_polireport_launch",
+      "label": "Day 6｜【PoliReport】領収書AI自動仕分け＆様式第14号出力",
+      "product": "PoliReport",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "選挙準備で一番後回しにされがちな「政治資金収支報告」。\n年末に領収書の山とExcel転記で徹夜しないために、PoliReportを作りました。\n\n・スマホ撮影でAIが費目を自動仕分け\n・選管の規定フォーマット（様式第14号）へ出力\n\n2027統一選まで無料開放中です。詳細はリプ欄👇",
+      "reply": "▼ PoliReport（収支報告DX・無料開放中）\nhttps://polistep.jp/report?utm_source=x&utm_medium=organic_social&utm_campaign=day06_polireport_app&utm_content=reply_link\n\n▼ 5サービスまとめ\nhttps://poliside.net/?utm_source=x&utm_medium=organic_social&utm_campaign=day06_poliside_top&utm_content=reply_link"
     },
     {
-      "id": "day5_station_log",
-      "label": "Day 5｜朝の駅立ち（辻立ち）効果測定ガイド",
-      "product": "PoliStep",
-      "parent": "朝の駅立ち、立ち位置が10m違うだけでチラシ受取率が2〜3倍変わります。\n\n終了後10秒だけこの4つを記録するのがおすすめ：\n・駅名と改札出口\n・時間帯（7時台vs8時台）\n・配布枚数と声掛け数\n・聞いた地域の声（1行）\n\n2週間で最強スポットが見えます。実践ガイドはリプ欄👇",
-      "reply": "▼ 朝の駅立ちの活動記録と効果測定ガイド\nhttps://polistep.jp/guides/station-speech-log-and-effect-tracking?utm_source=x&utm_medium=organic_social&utm_campaign=day5_station_log&utm_content=reply_link"
-    },
-    {
-      "id": "day6_polistep_group_reg",
-      "label": "Day 6｜政治団体設立届の出し方（最小2名体制）",
-      "product": "PoliStep",
-      "parent": "「大掛かりな後援会組織を作らないと政治活動できない」は誤解です。\n\n無所属新人が適法に活動開始する最短ルートは：\n①代表・会計の最小2名で選管へ政治団体設立届\n②政策3本柱を決めて即、駅立ち＆地域対話へ\n③スマホ地図（PoliStep・0円）で行動量を可視化\n\n手順はリプ欄👇",
-      "reply": "▼ 政治団体設立届の出し方完全ガイド（PoliStep）\nhttps://polistep.jp/guides/political-group-registration-steps-for-beginners?utm_source=x&utm_medium=organic_social&utm_campaign=day6_polistep_group_reg&utm_content=reply_link"
-    },
-    {
-      "id": "day7_6month_budget",
-      "label": "Day 7｜地盤なし無所属新人の6ヶ月計画＆予算配分",
-      "product": "PoliStep",
-      "parent": "地盤・看板・カバンなしの無所属新人がやりがちな失敗。\n\n「ロゴ・名刺・政策文言の推敲だけで2ヶ月溶かし、現場に立つ時間が足りなくなること」\n\n最小構成（政治団体届出・政策3本柱・HP＆LINE）が整ったら即現場へ。無料DXで固定費を削り行動量を積む6ヶ月計画はリプ欄👇",
-      "reply": "▼ 地盤なし無所属新人の6ヶ月スケジュール＆費用配分\nhttps://polistep.jp/guides/independent-newcomer-6month-activity-budget?utm_source=x&utm_medium=organic_social&utm_campaign=day7_6month_budget&utm_content=reply_link"
-    },
-    {
-      "id": "campaign_zero_yen_hp_polistep",
-      "label": "【新着】先着10名・初期HP制作0円モニター＋無料PoliStep",
+      "id": "day07_poliside_zero_yen",
+      "label": "Day 7｜【PoliSide】先着10名・初期HP制作0円モニター",
       "product": "PoliSide",
-      "parent": "無所属・新人の選挙準備で一番もったいないのが「制作費だけで数十万円消える」こと。\n\nPoliSideでは先着10名限定で、通常5万円の候補者HP初期制作費を【0円モニター】で受付中（月額5,000円〜・継続＋印刷条件あり）。\n日々の活動管理PoliStepも完全0円です。詳細はリプ欄👇",
-      "reply": "▼ 初期HP制作0円モニター（PoliSide・先着10名）\nhttps://poliside.net/?utm_source=x&utm_medium=organic_social&utm_campaign=zero_yen_hp_monitor&utm_content=reply_link#pricing\n\n▼ 10秒で活動ノルマ＆費用試算（PoliStep・無料）\nhttps://polistep.jp/simulator?utm_source=x&utm_medium=organic_social&utm_campaign=zero_yen_hp_monitor&utm_content=reply_sim"
+      "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
+      "parent": "新人候補が最初にやりがちなもったいない出費が「制作費だけで数十万円消える」こと。\n\nPoliSideでは先着10名限定で、通常5万円の公式HP初期制作費を0円モニター受付中（月5,000円〜・月1面談とチャット伴走込）。\n\nまずは初回60分のLINE無料相談から👇",
+      "reply": "▼ 初期HP制作0円モニター・伴走支援（PoliSide）\nhttps://poliside.net/?utm_source=x&utm_medium=organic_social&utm_campaign=day07_zero_yen_monitor&utm_content=reply_link"
+    },
+    {
+      "id": "day08_polistart_filing",
+      "label": "Day 8｜【PoliStart】立候補届出・事前審査書類チェックリスト",
+      "product": "PoliStart",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "初出馬で心が折れやすいのが、膨大な「立候補届出・事前審査書類」。\n\n・何が必須書類か分からない\n・選管の審査で差し戻される\n・締切の抜け漏れが怖い\n\nPoliStartなら手順解説＆サポート付きチェックリストで迷わず準備できます。\n\n完全ガイドはリプ欄👇",
+      "reply": "▼ 事前審査書類チェックリスト解説\nhttps://poliside.net/insight/posts/election-filing-documents-pre-examination-checklist?utm_source=x&utm_medium=organic_social&utm_campaign=day08_filing_checklist&utm_content=reply_link\n\n▼ PoliStart（無料）\nhttps://polistep.jp/start?utm_source=x&utm_medium=organic_social&utm_campaign=day08_polistart_app&utm_content=reply_link"
+    },
+    {
+      "id": "day09_group_notification",
+      "label": "Day 9｜政治団体設立届の出し方（最小2名体制）",
+      "product": "PoliStart",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "「大きな後援会を作らないと政治活動できない」は誤解です。\n\n無所属新人が適法にスタートする最短ルートは：\n①代表・会計の最小2名で選管へ設立届\n②政策3本柱を決めて即、駅立ちへ\n③スマホで活動ログを可視化\n\n提出手順と注意点はリプ欄👇",
+      "reply": "▼ 政治団体設立届の出し方ガイド\nhttps://poliside.net/insight/posts/how-to-submit-political-organization-notification?utm_source=x&utm_medium=organic_social&utm_campaign=day09_group_reg&utm_content=reply_link"
+    },
+    {
+      "id": "day10_balancing_day_job",
+      "label": "Day 10｜本業（会社員）と選挙準備を両立する時間術",
+      "product": "PoliSide",
+      "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
+      "parent": "脱サラせず会社員のまま出馬準備をする方が増えています。\n\n限られた時間で戦うコツは「作業の自動化」と「やることを3つに絞る」こと。\n\n・平日朝＝駅立ち\n・移動中＝スマホ記録\n・週末＝対話と発信\n\n両立ロードマップはリプ欄👇",
+      "reply": "▼ 仕事と選挙準備を両立する時間設計\nhttps://poliside.net/insight/posts/balancing-day-job-and-election-preparation?utm_source=x&utm_medium=organic_social&utm_campaign=day10_day_job&utm_content=reply_link"
+    },
+    {
+      "id": "day11_daily_kpi",
+      "label": "Day 11｜当選ラインから逆算する「1日の活動KPI」",
+      "product": "PoliStep",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "「毎日頑張っているけど、本当に間に合うのか…」\n選挙前の不安は、必要量が見えていないことから来ます。\n\n過去の最下位当選票から逆算すると、1日に必要な駅頭・チラシ・対話件数が見えてくる。\n\nKPI設計の計算式と無料ツールはリプ欄👇",
+      "reply": "▼ 当選ラインから逆算する活動KPI設計法\nhttps://poliside.net/insight/posts/election-daily-activity-kpi-and-reverse-calculation?utm_source=x&utm_medium=organic_social&utm_campaign=day11_kpi_calc&utm_content=reply_link"
+    },
+    {
+      "id": "day12_morning_station",
+      "label": "Day 12｜初心者向け・朝の駅立ちで反応を変えるコツ",
+      "product": "PoliStep",
+      "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
+      "parent": "朝の駅立ち、立つ場所が数メートル違うだけでチラシの受取率が大きく変わります。\n\n意識したいのは3つ：\n・改札を出た直後ではなく少し先\n・長話より明るい一言あいさつ\n・終了後に時間帯と反応を10秒メモ\n\n具体的な立ち位置とコツはリプ欄👇",
+      "reply": "▼ 初心者向け・朝の駅立ち実践コツ\nhttps://poliside.net/insight/posts/morning-station-speech-tips-for-beginners?utm_source=x&utm_medium=organic_social&utm_campaign=day12_station_tips&utm_content=reply_link"
+    },
+    {
+      "id": "day13_poster_simulation",
+      "label": "Day 13｜掲示板100〜200箇所は何人で何時間かかる？",
+      "product": "PoliDash",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "「ポスター貼りボランティア、何人集めればいい？」\n\n掲示板が100〜200箇所ある自治体では、エリア分割とルート設計しだいで完了時刻が数時間変わります。\n\n徒歩・自転車・車別の所要時間と少人数攻略シミュレーションはリプ欄👇",
+      "reply": "▼ 掲示板数別の人員・所要時間シミュレーション\nhttps://poliside.net/insight/posts/municipality-poster-board-count-and-time-simulation?utm_source=x&utm_medium=organic_social&utm_campaign=day13_poster_sim&utm_content=reply_link"
+    },
+    {
+      "id": "day14_independent_no_jiban",
+      "label": "Day 14｜地盤・看板・カバンなし無所属新人の勝ち筋",
+      "product": "PoliSide",
+      "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
+      "parent": "組織票がゼロの無所属新人が、既存候補と同じ土俵で戦うと消耗します。\n\n強みは「フットワーク」「デジタル対応」「しがらみのなさ」。\n固定費を抑えて、有権者と向き合う時間と検索されたときの信頼導線を整えるのが最短ルートです。\n\n詳細はリプ欄👇",
+      "reply": "▼ 地盤・看板・カバンなし無所属の戦略\nhttps://poliside.net/insight/posts/independent-candidate-without-jiban-kanban-kaban?utm_source=x&utm_medium=organic_social&utm_campaign=day14_no_jiban&utm_content=reply_link"
+    },
+    {
+      "id": "day15_senkyo_com_funnel",
+      "label": "Day 15｜選挙ドットコム×公式LINE×HPの最強導線設計",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "名前を検索されたとき、選挙ドットコムのプロフィールだけで止まっていませんか？\n\nおすすめの3ステップ導線：\n①検索→選挙ドットコムで認知\n②公式HPで人柄と政策3本柱を深掘り\n③公式LINEで接点を継続\n\n具体的な連携チェックリストはリプ欄👇",
+      "reply": "▼ 選挙ドットコム・LINE・公式HP連携ガイド\nhttps://poliside.net/insight/posts/integrating-senkyo-dot-com-line-and-official-website?utm_source=x&utm_medium=organic_social&utm_campaign=day15_web_funnel&utm_content=reply_link"
+    },
+    {
+      "id": "day16_official_line_menu",
+      "label": "Day 16｜ブロックされない候補者公式LINEの設計鉄則",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "候補者の公式LINE、せっかく登録されても「長文の一斉配信」が続くとすぐブロックされます。\n\nポイントは：\n・初回あいさつは3行以内\n・リッチメニューは迷わない4分割\n・配信は活動報告中心に週1〜月2回\n\n設計テンプレートはリプ欄👇",
+      "reply": "▼ 候補者公式LINEのリッチメニュー＆運用鉄則\nhttps://poliside.net/insight/posts/candidate-official-line-rich-menu-and-welcome-message?utm_source=x&utm_medium=organic_social&utm_campaign=day16_line_design&utm_content=reply_link"
+    },
+    {
+      "id": "day17_sns_role_split",
+      "label": "Day 17｜地方政治家のX・Instagram・LINE使い分け",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "全部のSNSに同じ文章をコピペしていませんか？\n役割を分けると運用が一気にラクになります。\n\n・X：速報・ノウハウ・同業者とのつながり\n・Instagram：人柄・街の風景・リール\n・LINE：濃い支援者との継続連絡\n\n使い分け戦略はリプ欄👇",
+      "reply": "▼ X・Instagram・LINEの役割分担戦略\nhttps://poliside.net/insight/posts/sns-x-instagram-line-strategy-for-local-politicians?utm_source=x&utm_medium=organic_social&utm_campaign=day17_sns_split&utm_content=reply_link"
+    },
+    {
+      "id": "day18_business_card_funnel",
+      "label": "Day 18｜名刺交換の「最初の3秒」でファンにするWeb導線",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "街頭や交流会で配った名刺、読まれる前に机の奥へ眠っていませんか？\n\nQRコードの遷移先が重たいページや情報過多なサイトだと即離脱されます。\n最初の3秒で「誰か・何を目指すか・何を見ればいいか」が伝わる導線設計はリプ欄👇",
+      "reply": "▼ 名刺から3秒で惹きつけるWeb導線設計\nhttps://poliside.net/insight/posts/first-three-seconds-web-funnel-from-business-cards?utm_source=x&utm_medium=organic_social&utm_campaign=day18_card_funnel&utm_content=reply_link"
+    },
+    {
+      "id": "day19_polireport_workflow",
+      "label": "Day 19｜【PoliReport】年末の領収書地獄をゼロにする習慣",
+      "product": "PoliReport",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "政治資金収支報告で毎年パンクする原因は「まとめて入力」です。\n\n領収書をもらった瞬間にスマホで撮るだけなら1回5秒。\nPoliReportがAIで費目を自動仕分けし、規定フォーマット出力までつなげます。\n\n無料開放中のうちに触ってみてください👇",
+      "reply": "▼ PoliReport（AI自動仕分け・規定様式出力）\nhttps://polistep.jp/report?utm_source=x&utm_medium=organic_social&utm_campaign=day19_polireport_habit&utm_content=reply_link"
+    },
+    {
+      "id": "day20_day1_lottery_workflow",
+      "label": "Day 20｜告示日朝の「届出順抽選→一斉貼り出し」最短手順",
+      "product": "PoliDash",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "告示日朝8:30の届出順抽選。\n番号が決まってから連絡網が混乱すると、最初の1時間をまるごと失います。\n\n・事前リハーサルで連絡手順を固定\n・番号確定の合図を1行テンプレ化\n・地図URLで即スタート\n\n最短オペレーション手順はリプ欄👇",
+      "reply": "▼ 告示日朝の抽選〜一斉貼り出し最短手順\nhttps://poliside.net/insight/posts/election-poster-board-number-lottery-and-day1-workflow?utm_source=x&utm_medium=organic_social&utm_campaign=day20_day1_lottery&utm_content=reply_link"
+    },
+    {
+      "id": "day21_mental_loneliness",
+      "label": "Day 21｜政治活動の「孤独」と燃え尽きをどう乗り越えるか",
+      "product": "PoliSide",
+      "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
+      "parent": "一番しんどいのに誰も教えてくれないのが、政治活動の「孤独感」です。\n\n正解が見えない中で毎朝駅に立ち、数字も反応も不安定。心が折れてしまう方を何人も見てきました。\nだからこそ「ひとりにしない伴走」が必要だと考えています。\n\n向き合い方の記事はリプ欄👇",
+      "reply": "▼ 政治活動の孤独と燃え尽きを防ぐ考え方\nhttps://poliside.net/insight/posts/overcoming-loneliness-and-mental-burnout-in-politics?utm_source=x&utm_medium=organic_social&utm_campaign=day21_mental&utm_content=reply_link"
+    },
+    {
+      "id": "day22_election_bulletin",
+      "label": "Day 22｜投票直前に見られる「選挙公報」の作り方",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "選挙公報は、多くの有権者が候補者を一覧比較する数少ない公式紙面です。\n\n限られた枠で記憶に残すコツは3つ：\n・政策を3本柱に絞り余白を作る\n・読みやすい見出しサイズ設計\n・誰に何を届けるか1行で明記\n\nレイアウト＆コピー設計はリプ欄👇",
+      "reply": "▼ 記憶に残る選挙公報のレイアウト＆コピー術\nhttps://poliside.net/insight/posts/election-bulletin-senkyo-koho-copywriting-guide?utm_source=x&utm_medium=organic_social&utm_campaign=day22_senkyo_koho&utm_content=reply_link"
+    },
+    {
+      "id": "day23_profile_first_sentence",
+      "label": "Day 23｜有権者が最初に読む「プロフィール1行目」の書き方",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "政治家のプロフィールで読まれない典型が「経歴の時系列リスト」です。\n\n最初の1行目に書くべきは：\n「誰の、どんな課題を、どう変えたい人なのか」。\n\nHP・SNS・チラシすべてで使い回せる1行目の作り方はリプ欄👇",
+      "reply": "▼ 政治家プロフィール1行目の書き方ガイド\nhttps://poliside.net/insight/posts/politician-profile-writing-guide-first-sentence?utm_source=x&utm_medium=organic_social&utm_campaign=day23_profile_copy&utm_content=reply_link"
+    },
+    {
+      "id": "day24_citizen_consultation",
+      "label": "Day 24｜日々の市民相談を「政策の種」に変える記録術",
+      "product": "PoliStep",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "「現場の声を政策に活かしたい」のに、メモが散らばって議会やチラシに活かせない…。\n\n相談を受けたら：\n・場所と年代（個人情報なし）\n・困りごとを1行\n・次に確認すること\nだけ残すと、政策の説得力が一気に増します。\n\n実践手順はリプ欄👇",
+      "reply": "▼ 市民相談を地域政策へ変える整理術\nhttps://poliside.net/insight/posts/turning-citizen-consultations-into-local-policies?utm_source=x&utm_medium=organic_social&utm_campaign=day24_citizen_policy&utm_content=reply_link"
+    },
+    {
+      "id": "day25_no_expensive_package",
+      "label": "Day 25｜高額な「選挙丸投げパッケージ」が不要な理由",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "選挙準備で数十万〜百万円超のパッケージを契約する前に立ち止まってほしいこと。\n\n・ポスター管理＝無料DX\n・活動記録＝無料DX\n・手続き・収支＝無料DX\n\n削れる固定費は削って、政策づくりと有権者との対話に資源を集中する戦略はリプ欄👇",
+      "reply": "▼ 高額パッケージに頼らないDX選挙戦略\nhttps://poliside.net/insight/posts/no-expensive-election-package-smart-dx-strategy?utm_source=x&utm_medium=organic_social&utm_campaign=day25_smart_dx&utm_content=reply_link"
+    },
+    {
+      "id": "day26_supporter_security",
+      "label": "Day 26｜支援者名簿のExcel管理に潜むリスクと安全策",
+      "product": "PoliStep",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "USBや個人PCのExcelで支援者リストを回すのは、情報漏えいと更新停止のもと。\n\n現場で意識したいのは：\n・個人情報と活動ログの切り分け\n・アクセス権限の最小化\n・共有リンクの取り扱いルール\n\n少人数陣営向けの安全管理ガイドはリプ欄👇",
+      "reply": "▼ 支援者名簿管理とプライバシー安全策\nhttps://poliside.net/insight/posts/supporter-list-management-and-privacy-security?utm_source=x&utm_medium=organic_social&utm_campaign=day26_security&utm_content=reply_link"
+    },
+    {
+      "id": "day27_aeo_ai_search",
+      "label": "Day 27｜これからは「AI検索（AEO）」で見つかる候補者が強い",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "有権者が投票前に「〇〇市 候補者 比較」とAIに聞く時代が始まっています。\n\nAIに正しく紹介されるには：\n・公式HPに明確な政策・経歴を構造化して記載\n・SNSや選挙ドットコムと情報を一致\n\n候補者向けAEO対策の基本はリプ欄👇",
+      "reply": "▼ 候補者のためのAI検索（AEO）戦略\nhttps://poliside.net/insight/posts/aeo-ai-search-election-strategy-for-candidates?utm_source=x&utm_medium=organic_social&utm_campaign=day27_aeo_strategy&utm_content=reply_link"
+    },
+    {
+      "id": "day28_buzz_vs_votes",
+      "label": "Day 28｜SNSの「バズ」と地方選挙の「実際の得票」は別物",
+      "product": "PoliSide",
+      "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
+      "parent": "全国で10万回再生されても、投票できるのは選挙区内の有権者だけです。\n\n地方選挙で大切なのは「広さ」より「地域内の認知と信頼」。\nバズを追いかけて消耗するより、地域の悩みと日々の歩みをコツコツ届ける方がずっと強い。\n\n解説記事はリプ欄👇",
+      "reply": "▼ SNSのバズと地方選挙の得票のリアル\nhttps://poliside.net/insight/posts/social-media-buzz-vs-actual-votes-in-local-elections?utm_source=x&utm_medium=organic_social&utm_campaign=day28_buzz_vs_votes&utm_content=reply_link"
+    },
+    {
+      "id": "day29_no_campaign_car",
+      "label": "Day 29｜「選挙カーなし」でも戦う地方選挙デジタル戦略",
+      "product": "PoliSide",
+      "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+      "parent": "費用や音量への配慮から「選挙カーを使わない」選択肢をとる若手候補が増えています。\n\nただし、ただ減らすだけでは認知が足りません。\n自転車・徒歩街宣＋地図公開＋SNSショート動画でカバーする実践戦略はリプ欄👇",
+      "reply": "▼ 選挙カーなし地方選挙の戦い方\nhttps://poliside.net/insight/posts/local-election-without-campaign-car-strategy?utm_source=x&utm_medium=organic_social&utm_campaign=day29_no_car&utm_content=reply_link"
+    },
+    {
+      "id": "day30_ecosystem_recap",
+      "label": "Day 30｜【総まとめ】2027統一選まで0円の5サービス一覧",
+      "product": "PoliSide",
+      "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
+      "parent": "「政治の挑戦を、ひとりにしない。」\nこの1ヶ月でご紹介してきた5つの仕組みをまとめます。\n\n①PoliStart：出馬手続き解説リスト\n②PoliStep：活動マップ＆ペース\n③PoliDash：ポスター最短ルート\n④PoliReport：領収書AI＆様式出力\n⑤PoliSide：伴走＆HP制作\n\nURLはリプ欄👇",
+      "reply": "▼ 5サービスまとめ・初回60分無料相談\nhttps://poliside.net/?utm_source=x&utm_medium=organic_social&utm_campaign=day30_recap_top&utm_content=reply_link\n\n・PoliStart：https://polistep.jp/start?utm_source=x&utm_medium=organic_social&utm_campaign=day30_start&utm_content=reply_link\n・PoliStep：https://polistep.jp/?utm_source=x&utm_medium=organic_social&utm_campaign=day30_step&utm_content=reply_link\n・PoliDash：https://polidash.jp/?utm_source=x&utm_medium=organic_social&utm_campaign=day30_dash&utm_content=reply_link\n・PoliReport：https://polistep.jp/report?utm_source=x&utm_medium=organic_social&utm_campaign=day30_report&utm_content=reply_link"
     }
   ],
   "sister_guides": [
+    {
+      "id": "polistart:checklist",
+      "product": "PoliStart",
+      "title": "PoliStart｜出馬手続きチェックリスト・手順解説・サポート【無料】",
+      "lead": "政治団体設立届・立候補届出・事前審査書類・供託金・証紙申請まで、ややこしい出馬手続きを手順解説＆サポート付きチェックリストで迷わず管理できます。",
+      "url": "https://polistep.jp/start"
+    },
+    {
+      "id": "polireport:receipt-ai",
+      "product": "PoliReport",
+      "title": "PoliReport｜領収書AI自動仕分け・政治資金収支報告書出力【無料開放中】",
+      "lead": "領収書をスマホ撮影するだけでAIが費目を自動仕分けし、選管の規定フォーマット（様式第14号）データ出力まで一括で効率化します。",
+      "url": "https://polistep.jp/report"
+    },
     {
       "id": "polistep:simulator",
       "product": "PoliStep",
