@@ -171,6 +171,22 @@
       gap: 5px;
     }
     .sample-ribbon__back:hover { text-decoration: underline; }
+    .sample-ribbon__alt {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(244, 185, 66, 0.16);
+      border: 1px solid rgba(244, 185, 66, 0.45);
+      color: #FCD34D;
+      text-decoration: none;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .sample-ribbon__alt:hover { background: #D94B2B; border-color: #D94B2B; color: #FFFFFF; }
 
     /* ===== Inline PoliSide Tech Annotation Chip (Toggleable) ===== */
     .tech-note {
@@ -976,6 +992,7 @@
       <div class="sample-ribbon__left">
         <span class="sample-ribbon__badge">PoliSide 制作サンプル</span>
         <span>架空モデル「山田 太郎」の公式HP</span>
+        <a href="/demo/yamada-taro-pop/" class="sample-ribbon__alt">動き＆イラスト融合型も見る <i class="fas fa-arrow-right"></i></a>
       </div>
       <div class="sample-ribbon__right">
         <button type="button" class="tip-toggle" id="tipToggle" aria-pressed="true">
@@ -1371,6 +1388,7 @@
           <p class="poliside-promo__desc">LINE公式連携・SNS連動・AIEO/SEO対応まで、PoliSideが伴走して構築します。</p>
         </div>
         <div class="poliside-promo__actions">
+          <a href="/demo/yamada-taro-pop/" class="btn-outline-light">動き＆融合型サンプルも見る <i class="fas fa-arrow-right"></i></a>
           <a href="/#pricing" class="btn-outline-light"><i class="fas fa-arrow-left"></i> 料金・条件を見る</a>
           <a href="https://lin.ee/en5smI7" target="_blank" rel="noopener" class="btn-line"><i class="fab fa-line"></i> 無料相談を予約する</a>
         </div>

@@ -47,7 +47,7 @@
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" crossorigin="anonymous"><style>.animate-on-scroll{opacity:1!important;transform:none!important}</style></noscript>
   <link rel="stylesheet" href="css/style.css?v=20261212c">
   <link rel="stylesheet" href="css/emo-home.css?v=20261220b">
-  <link rel="stylesheet" href="css/slim-home.css?v=20261220d">
+  <link rel="stylesheet" href="css/slim-home.css?v=20261226a">
 
   <!-- JSON-LD: WebSite / Organization / Service -->
   <script type="application/ld+json">
@@ -283,41 +283,52 @@
           <div class="sp-swipe-dots" data-swipe-dots="services" aria-label="スライド切り替え"></div>
         </div>
 
-        <!-- Yamada Taro Demo Showcase -->
-        <div class="hp-mockup-showcase animate-on-scroll" aria-label="候補者HP制作サンプル">
-          <div>
-            <span class="hp-mockup-showcase__eyebrow"><i class="fas fa-desktop"></i> 制作サンプル公開中</span>
-            <h3 class="hp-mockup-showcase__title">実際につくるHPのイメージを、<br>サンプルサイトで見られます。</h3>
-            <p class="hp-mockup-showcase__desc">
-              架空の候補者「山田 太郎」のサイトを公開しています。スマホでの見やすさやLINEへの誘導など、気軽に触ってみてください。
-            </p>
-            <div class="slim-demo-pills">
+        <!-- Yamada Taro 2-Pattern Demo Showcase -->
+        <div id="demo" class="hp-mockup-showcase hp-mockup-showcase--dual animate-on-scroll" aria-label="候補者HP制作サンプル（2パターン）">
+          <div class="slim-demo-head">
+            <div>
+              <span class="hp-mockup-showcase__eyebrow"><i class="fas fa-layer-group"></i> 制作サンプル 2パターン公開中</span>
+              <h3 class="hp-mockup-showcase__title">雰囲気に合わせて選べる、<br class="sp-only">2つの候補者HPサンプル。</h3>
+              <p class="hp-mockup-showcase__desc">
+                架空の候補者「山田 太郎」をモデルに、2種類のデザインを公開しています。スマホでの見やすさやLINEへの誘導など、気軽に触って比べてみてください。
+              </p>
+            </div>
+            <div class="slim-demo-pills slim-demo-pills--head">
               <span class="slim-demo-pill"><i class="fas fa-check"></i> 公式LINE連携</span>
               <span class="slim-demo-pill"><i class="fas fa-check"></i> SNS連動</span>
               <span class="slim-demo-pill"><i class="fas fa-check"></i> AIEO / SEO標準</span>
             </div>
-            <div class="hp-demo-actions">
-              <a href="/demo/yamada-taro/" class="hp-demo-btn">
-                <span>制作サンプル（山田 太郎 HP）を見る</span>
-                <i class="fas fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
           </div>
-          <div class="hp-mockup-stage">
-            <a href="/demo/yamada-taro/" class="hp-demo-link" aria-label="制作サンプル 山田太郎公式HPを開く">
-              <div class="hp-demo-browser">
-                <div class="hp-mockup-pc__bar">
-                  <span class="hp-mockup-pc__dot"></span>
-                  <span class="hp-mockup-pc__dot"></span>
-                  <span class="hp-mockup-pc__dot"></span>
-                  <span class="hp-mockup-pc__url">https://poliside.net/demo/yamada-taro/</span>
-                </div>
-                <img src="images/demo-yamada-pc.webp?v=20261212c" alt="山田太郎 候補者公式HP制作サンプル（PC画面）" width="960" height="555" loading="lazy" class="hp-demo-browser__img">
+
+          <div class="slim-demo-grid">
+            <a href="/demo/yamada-taro-pop/" class="slim-demo-card slim-demo-card--pop">
+              <div class="slim-demo-card__thumb">
+                <span class="slim-demo-card__badge slim-demo-card__badge--pop">NEW / 動き＆イラスト融合型</span>
+                <img src="images/demo-yamada-pop-pc.webp?v=20261226a" alt="山田太郎 候補者公式HP 動き＆イラスト融合型サンプル（PC画面）" width="960" height="540" loading="lazy">
               </div>
-              <div class="hp-demo-phone" aria-hidden="true">
-                <img src="images/demo-yamada-sp.webp?v=20261212c" alt="山田太郎 候補者公式HP制作サンプル（スマホ画面）" width="340" height="653" loading="lazy" class="hp-demo-phone__img">
+              <div class="slim-demo-card__body">
+                <h4 class="slim-demo-card__title">街並みズーム × 実写切り抜き融合</h4>
+                <p class="slim-demo-card__desc">親しみやすさ・記憶残り重視。スクロールで街の中へズームして公約を案内。</p>
+                <span class="slim-demo-card__cta slim-demo-card__cta--pop">
+                  <span>動き＆融合型を見る</span>
+                  <i class="fas fa-arrow-up-right-from-square"></i>
+                </span>
               </div>
-              <span class="hp-demo-float-tip"><i class="fas fa-hand-pointer"></i> タップして実ページを見る</span>
+            </a>
+
+            <a href="/demo/yamada-taro/" class="slim-demo-card">
+              <div class="slim-demo-card__thumb">
+                <span class="slim-demo-card__badge">CLASSIC / 王道シンプル型</span>
+                <img src="images/demo-yamada-pc.webp?v=20261212c" alt="山田太郎 候補者公式HP 王道シンプル型サンプル（PC画面）" width="960" height="555" loading="lazy">
+              </div>
+              <div class="slim-demo-card__body">
+                <h4 class="slim-demo-card__title">実写写真ベース・クリーン構成</h4>
+                <p class="slim-demo-card__desc">清潔感・信頼感重視。すでにある街頭や対話の写真を活かした定番構成。</p>
+                <span class="slim-demo-card__cta">
+                  <span>王道シンプル型を見る</span>
+                  <i class="fas fa-arrow-up-right-from-square"></i>
+                </span>
+              </div>
             </a>
           </div>
         </div>

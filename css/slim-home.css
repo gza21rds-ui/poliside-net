@@ -266,6 +266,168 @@ body[data-theme="1"].is-slim .hp-mockup-showcase__desc {
   font-size: 0.72rem;
 }
 
+/* 2-Pattern Dual Demo Showcase */
+body[data-theme="1"].is-slim .hp-mockup-showcase.hp-mockup-showcase--dual {
+  display: block;
+  padding: 32px 32px 30px;
+}
+
+.slim-demo-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.slim-demo-head > div:first-child {
+  max-width: 620px;
+}
+
+body[data-theme="1"].is-slim .hp-mockup-showcase--dual .hp-mockup-showcase__desc {
+  margin-bottom: 0;
+}
+
+.slim-demo-pills--head {
+  margin-bottom: 0;
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+.slim-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.slim-demo-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #F8FAFC;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.slim-demo-card--pop {
+  border-color: rgba(251, 146, 60, 0.55);
+  background: rgba(255, 247, 237, 0.09);
+}
+
+.slim-demo-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.26);
+}
+
+.slim-demo-card--pop:hover {
+  border-color: #FDBA74;
+}
+
+.slim-demo-card__thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #FAF5EC;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.slim-demo-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.slim-demo-card:hover .slim-demo-card__thumb img {
+  transform: scale(1.03);
+}
+
+.slim-demo-card__badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  background: rgba(15, 23, 42, 0.88);
+  color: #E0F2FE;
+  border: 1px solid rgba(125, 211, 252, 0.5);
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+  backdrop-filter: blur(4px);
+}
+
+.slim-demo-card__badge--pop {
+  background: #DF6B27;
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.slim-demo-card__body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.slim-demo-card__title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.38;
+}
+
+.slim-demo-card__desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.62;
+  color: #D7E5E3;
+  flex: 1;
+}
+
+.slim-demo-card__cta {
+  margin-top: 8px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.slim-demo-card:hover .slim-demo-card__cta {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.slim-demo-card__cta--pop {
+  background: #DF6B27;
+  border-color: #DF6B27;
+  box-shadow: 0 6px 16px rgba(223, 107, 39, 0.28);
+}
+
+.slim-demo-card--pop:hover .slim-demo-card__cta--pop {
+  background: #EA580C;
+  border-color: #EA580C;
+}
+
 /* ---------- PRICING: Unified 2-card + 1-line Flow + Collapsible Legal ---------- */
 body[data-theme="1"].is-slim .pricing-grid-wrap {
   max-width: 920px;
@@ -1068,6 +1230,28 @@ body[data-theme="1"].is-slim .floating-btn.is-shown {
   body[data-theme="1"].is-slim .hp-mockup-showcase {
     padding: 22px 18px;
     gap: 20px;
+  }
+
+  body[data-theme="1"].is-slim .hp-mockup-showcase.hp-mockup-showcase--dual {
+    padding: 22px 16px 20px;
+  }
+
+  .slim-demo-head {
+    margin-bottom: 16px;
+    gap: 12px;
+  }
+
+  .slim-demo-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .slim-demo-card__body {
+    padding: 15px 16px 16px;
+  }
+
+  .slim-demo-card__title {
+    font-size: 1rem;
   }
 
   body[data-theme="1"].is-slim .hp-mockup-showcase__title {
