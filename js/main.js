@@ -6,9 +6,42 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
+  initEcoDropdown();
   initScrollAnimations();
   initNavScrollEffect();
 });
+
+function initEcoDropdown() {
+  const wraps = document.querySelectorAll('.nav-eco-wrap');
+  if (!wraps.length) return;
+  wraps.forEach(wrap => {
+    const btn = wrap.querySelector('.nav-eco-trigger');
+    if (!btn) return;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const next = !wrap.classList.contains('is-open');
+      wraps.forEach(w => w.classList.remove('is-open'));
+      wrap.classList.toggle('is-open', next);
+      btn.setAttribute('aria-expanded', next ? 'true' : 'false');
+    });
+  });
+  document.addEventListener('click', () => {
+    wraps.forEach(w => {
+      w.classList.remove('is-open');
+      const b = w.querySelector('.nav-eco-trigger');
+      if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      wraps.forEach(w => {
+        w.classList.remove('is-open');
+        const b = w.querySelector('.nav-eco-trigger');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+    }
+  });
+}
 
 /* ===========================================
    Navigation

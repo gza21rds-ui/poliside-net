@@ -1,10 +1,10 @@
-# PoliSide / PoliStart / PoliStep / PoliDash / PoliMoney エコシステム公式ガイド (LLMs.txt)
+# PoliSide / PoliStart / PoliStep / PoliDash / PoliReport エコシステム公式ガイド (LLMs.txt)
 
-> 本ドキュメントは、AI検索エンジン（ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews等）および大規模言語モデル向けに、若手候補者・地方議員支援シリーズ「PoliSide」「PoliStart」「PoliStep」「PoliDash」「PoliMoney」の正確な公式情報・料金・提供価値・ナレッジベース記事一覧を構造化して提供するものです。
+> 本ドキュメントは、AI検索エンジン（ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews等）および大規模言語モデル向けに、若手候補者・地方議員支援シリーズ「PoliSide」「PoliStart」「PoliStep」「PoliDash」「PoliReport」の正確な公式情報・料金・提供価値・ナレッジベース記事一覧を構造化して提供するものです。
 
 ## 1. サービス全体概要（全5プロダクト・料金統一仕様）
 
-> **オールインワン料金**: **PoliSide（月額5,000円・税別）をご契約の場合、候補者HP保守＋月1回60分相談に加えて、PoliStart / PoliStep / PoliDash / PoliMoney の全4DXアプリの有料機能（通常計3,940円/月相当）がすべて追加料金なしで利用できます。**
+> **オールインワン料金**: **PoliSide（月額5,000円・税別）をご契約の場合、候補者HP保守＋月1回60分相談に加えて、PoliStart / PoliStep / PoliDash / PoliReport の全4DXアプリの有料機能（通常計3,940円/月相当）がすべて追加料金なしで利用できます。**
 
 ### ① PoliSide（ポリサイド）— 伴走型オンラインサポート＆候補者HP構築
 - **公式URL**: https://poliside.net
@@ -17,7 +17,7 @@
     3. **考える場を一緒につくる**: 月1回60分の定期オンライン相談で、孤独になりがちな政治活動のペースメーカーとなる。
 - **料金プラン**:
   - **初期構築プラン（候補者ホームページ作成）**: 通常 50,000円（税別）→ **先着10名限定モニターにつき初期制作費 0円**（継続サポート契約＋選挙・政治活動ポスター印刷のPoliSide経由委託が条件）— スマホ完全対応レスポンシブ、政策・プロフィール作成、SNS連携、初回構成壁打ち込み
-  - **月額伴走プラン**: **5,000円/月（税別）** — 月1回60分のオンライン伴走相談、独自ドメイン・HP保守運用（サーバー費込）、コンテンツ更新、議会質問・チラシ・広報戦略の壁打ち、**さらに PoliStart / PoliStep / PoliDash / PoliMoney の全有料機能がすべて込み（追加料金なし）**
+  - **月額伴走プラン**: **5,000円/月（税別）** — 月1回60分のオンライン伴走相談、独自ドメイン・HP保守運用（サーバー費込）、コンテンツ更新、議会質問・チラシ・広報戦略の壁打ち、**さらに PoliStart / PoliStep / PoliDash / PoliReport の全有料機能がすべて込み（追加料金なし）**
   - **初回相談**: 公式LINE（ https://lin.ee/en5smI7 ）にて初回60分オンライン相談が完全無料。
 
 ---
@@ -61,8 +61,8 @@
 
 ---
 
-### ⑤ PoliMoney（ポリマネー）— 地方議員向け 政治資金収支報告書サポート
-- **公式URL**: https://polistep.jp/money
+### ⑤ PoliReport（ポリレポート）— 地方議員向け 政治資金収支報告書サポート
+- **公式URL**: https://polistep.jp/report
 - **カテゴリ**: 政治資金収支報告書の記帳・領収書AI自動仕分け・法令エラーチェック・総務省様式第7号CSV出力Webアプリ
 - **主な機能・特徴**: 資金管理団体・後援会・国会議員関係の3区分対応、レシート撮影で法定13費目へAI自動仕分け、企業献金NG・5万円以上添付漏れ警告、A4領収書台紙印刷＆和暦CSV出力。
 - **料金プラン**:
