@@ -96,8 +96,8 @@ content_html = """<h2>1. 「地盤・看板・カバンなし」から始まる�
 <p>情熱ある新人の挑戦を支えるため、PoliSideエコシステムは以下の3つの支援を提供しています。</p>
 
 <ul>
-  <li><strong>PoliStep（<a href="https://polistep.jp" target="_blank" rel="noopener">https://polistep.jp</a>）</strong>：地域訪問、対話記録、ポスター貼付、街頭演説、ビラ配りをスマホ地図上で可視化・共有する政治活動DXアプリ。目標逆算機能や日報画像生成を備え、現在フルアクセス完全0円。</li>
-  <li><strong>PoliDash（<a href="https://polidash.jp" target="_blank" rel="noopener">https://polidash.jp</a>）</strong>：選挙ポスター貼付管理アプリ。住所リストのコピペでピン一括登録、AI最適ルート生成、ログイン不要URLでのLINE共有が可能。箇所数無制限プランが現在0円（クレカ不要）。</li>
+  <li><strong>PoliStep（<a href="https://polistep.jp" target="_blank" rel="noopener noreferrer">https://polistep.jp</a>）</strong>：地域訪問、対話記録、ポスター貼付、街頭演説、ビラ配りをスマホ地図上で可視化・共有する政治活動DXアプリ。目標逆算機能や日報画像生成を備え、現在フルアクセス完全0円。</li>
+  <li><strong>PoliDash（<a href="https://polidash.jp" target="_blank" rel="noopener noreferrer">https://polidash.jp</a>）</strong>：選挙ポスター貼付管理アプリ。住所リストのコピペでピン一括登録、AI最適ルート生成、ログイン不要URLでのLINE共有が可能。箇所数無制限プランが現在0円（クレカ不要）。</li>
   <li><strong>PoliSide（<a href="https://poliside.net">https://poliside.net</a>）</strong>：若手候補者・議員向け伴走サポート＆HP作成。初期50,000円（税別）、月額5,000円（税別）で月1回60分相談とHP保守を提供。「助言はするが決定はしない」「整えるが代行はしない」「考える場を一緒につくる」スタンスで、初回60分相談はLINEで無料。</li>
 </ul>
 <p>地盤・看板・カバンがなくても、スマートな仕組みと愚直な行動があれば道は拓けます。ひとりで抱え込まず、デジタルを活用して前進しましょう。</p>"""

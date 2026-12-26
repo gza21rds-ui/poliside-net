@@ -109,8 +109,7 @@ function initScrollAnimations() {
    =========================================== */
 async function fetchStaticArticles() {
   const urls = [
-    '/insight/data/articles.json',
-    'https://poliside.pages.dev/insight/data/articles.json'
+    '/insight/data/articles.json'
   ];
   for (const url of urls) {
     try {
@@ -131,7 +130,6 @@ async function fetchMicroCMS() {
   const staticArticles = await fetchStaticArticles();
   return staticArticles.sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
 }
-function isinstance_array(val) { return Array.isArray(val); }
 
 async function loadArticles(category = 'all') {
   try {
@@ -253,11 +251,18 @@ function showToast(message, type = 'success') {
   const articleSlug = getArticleSlug();
   const pagePath = window.location.pathname;
 
+  function detectTargetProduct(href) {
+    if (href.includes('polistep.jp/start')) return 'polistart';
+    if (href.includes('polistep.jp/report')) return 'polireport';
+    if (href.includes('polistep.jp')) return 'polistep';
+    return 'polidash';
+  }
+
   // Ensure all ecosystem links carry UTM parameters before click (works even for middle-click/copy)
   document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('a[href*="polistep.jp"], a[href*="polidash.jp"]').forEach(function(link) {
       const href = link.getAttribute('href') || '';
-      const targetProduct = href.includes('polistep.jp') ? 'polistep' : 'polidash';
+      const targetProduct = detectTargetProduct(href);
       const ctaLocation = detectCtaLocation(link);
       ensureEcosystemUtm(link, targetProduct, ctaLocation, articleSlug);
     });
@@ -296,9 +301,9 @@ function showToast(message, type = 'success') {
       return;
     }
 
-    // 2. Ecosystem outbound clicks (PoliStep / PoliDash)
+    // 2. Ecosystem outbound clicks (PoliStart / PoliStep / PoliDash / PoliReport)
     if (href.includes('polistep.jp') || href.includes('polidash.jp')) {
-      const targetProduct = href.includes('polistep.jp') ? 'polistep' : 'polidash';
+      const targetProduct = detectTargetProduct(href);
       const finalHref = ensureEcosystemUtm(link, targetProduct, ctaLocation, articleSlug);
       gtag('event', 'ecosystem_outbound_click', {
         event_category: 'ecosystem',

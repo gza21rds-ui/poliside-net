@@ -16,14 +16,17 @@
   
   <!-- OGP Tags (JavaScript will inject canonical dynamically) -->
   <meta property="og:type" content="article">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=20261226" sizes="any">
+  <link rel="icon" href="/favicon.svg?v=20261226" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261226">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#F47B20">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
-  <link rel="stylesheet" href="../css/style.css?v=20261113">
+  <link rel="stylesheet" href="/css/style.css?v=20261226e">
   <style>
     .article-header { padding: 40px 0; text-align: center; background: var(--color-bg-alt); }
     .article-meta { font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 16px; }
@@ -43,9 +46,8 @@
   <!-- Navigation -->
   <nav class="nav" role="navigation" aria-label="メインナビゲーション">
     <div class="nav__inner">
-      <a href="/" class="nav__logo" style="display:flex; align-items:center; gap:10px;">
-        <img src="../favicon.svg" alt="PoliSide Icon" style="width:26px; height:26px; border-radius:6px; box-shadow: 0 2px 6px rgba(249,115,22,0.3);">
-        PoliSide
+      <a href="/" class="nav__logo" aria-label="PoliSide ホーム">
+        <img src="/images/brand/poliside-logo-light.svg?v=20261226d" alt="PoliSide" class="nav__logo-img">
       </a>
       <div class="nav__links" id="mobile-menu">
         <a href="/" class="nav__link">TOP</a>
@@ -58,6 +60,7 @@
         <span></span><span></span><span></span>
       </button>
     </div>
+    <div class="nav__overlay"></div>
   </nav>
 
   <main>
@@ -99,7 +102,7 @@
   <footer class="footer">
     <div class="footer__inner">
       <div class="footer__top">
-        <span class="footer__logo">PoliSide</span>
+        <span class="footer__logo"><img src="/images/brand/poliside-logo-light.svg?v=20261226d" alt="PoliSide" class="footer__logo-img"></span>
         <div class="footer__links">
           <a href="/" class="footer__link">TOP</a>
           <a href="/insight/" class="footer__link">政治活動ノウハウ記事</a>
@@ -117,7 +120,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261221"></script>
+  <script src="/js/main.js?v=20261226e" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', async () => {
       const urlParams = new URLSearchParams(window.location.search);

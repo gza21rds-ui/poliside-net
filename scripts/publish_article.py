@@ -28,7 +28,7 @@ TOPIC_QUEUE_PATH = os.path.join(BASE_DIR, "insight", "data", "topic_queue.json")
 SITEMAP_PATH = os.path.join(BASE_DIR, "sitemap.xml")
 HOME_HTML_PATH = os.path.join(BASE_DIR, "index.html")
 INSIGHT_INDEX_PATH = os.path.join(BASE_DIR, "insight", "index.html")
-MAIN_JS_VERSION = "20261214"
+MAIN_JS_VERSION = "20261226e"
 
 LLMS_TXT_PATHS = [
     os.path.join(BASE_DIR, "llms.txt"),
@@ -104,13 +104,13 @@ def build_mid_article_cta_html(primary_product, slug):
           <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">2027年統一地方選キャンペーンで全機能0円。スマホ1つで活動記録・目標逆算・SNS日報生成まで完結します。</p>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#EA580C; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#EA580C; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
             <i class="fas fa-calculator"></i> 10秒ノルマ試算（登録不要）
           </a>
-          <a href="{polistep_url}" data-cta-location="article_mid_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+          <a href="{polistep_url}" data-cta-location="article_mid_polistep" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
             <i class="fas fa-shoe-prints"></i> PoliStepを無料で試す
           </a>
-          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
             <i class="fab fa-line"></i> 0円HP・無料LINE相談
           </a>
         </div>
@@ -126,13 +126,13 @@ def build_mid_article_cta_html(primary_product, slug):
           <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">住所リストを貼るだけで地図化＆スタッフへLINE共有。告示日当日のポスター貼りを最速で完了できます。</p>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="{url}" data-cta-location="article_mid_polidash" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#10B981; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+          <a href="{url}" data-cta-location="article_mid_polidash" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#10B981; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
             <i class="fas fa-map-location-dot"></i> PoliDashを無料で試す
           </a>
-          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#fff; color:#0284C7; border:1px solid #BAE6FD; padding:10px 14px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#fff; color:#0284C7; border:1px solid #BAE6FD; padding:10px 14px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
             <i class="fas fa-shoe-prints"></i> 活動ノルマ試算（PoliStep）
           </a>
-          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.84rem; white-space:nowrap;">
             <i class="fab fa-line"></i> 0円HP・無料LINE相談
           </a>
         </div>
@@ -144,13 +144,13 @@ def build_mid_article_cta_html(primary_product, slug):
         <div style="flex: 1 1 320px;">
           <div style="font-size: 0.76rem; font-weight: 800; color: #0284C7; letter-spacing: 0.04em; margin-bottom: 4px;">無料DXツール × 先着10名・初期HP制作0円モニター</div>
           <div style="font-size: 1.05rem; font-weight: 800; color: #0F172A; margin-bottom: 4px;">まずは10秒で「1日の活動ノルマ＆費用」を無料試算しませんか？</div>
-          <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">姉妹アプリ<strong>PoliStep</strong>は全機能0円・登録不要シミュレーター公開中。候補者HPもPoliSideなら先着10名で<strong>初期制作費0円</strong>（月額5,000円〜）です。</p>
+          <p style="margin: 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">姉妹アプリ<strong>PoliStep</strong>は全機能0円・登録不要シミュレーター公開中。候補者HPもPoliSideなら先着10名で<strong>初期制作費0円</strong>（月額5,000円税別・全4DXアプリ込み）です。</p>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:7px; background:#0284C7; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem; white-space:nowrap;">
+          <a href="{polistep_sim_url}" data-cta-location="article_mid_polistep_simulator" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#0284C7; color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem; white-space:nowrap;">
             <i class="fas fa-calculator"></i> 無料で活動ノルマ試算（PoliStep）
           </a>
-          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:7px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_mid_line" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#06C755; color:#fff; padding:11px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem; white-space:nowrap;">
             <i class="fab fa-line"></i> 0円HP・無料LINE相談
           </a>
         </div>
@@ -187,10 +187,10 @@ def build_product_spotlight_html(primary_product, slug):
             日々の地域訪問・対話記録・ポスター貼付・街頭演説・ビラ配りをスマホ地図上でワンタップ記録。目標日からの1日あたりのノルマ自動逆算や、SNS・LINEグループへの日報画像自動生成まで完全無料でサポートします。候補者HP構築もPoliSideで<strong>先着10名・初期制作費0円モニター</strong>受付中。
           </p>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:12px 24px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.95rem;">
+            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#0EA5E9; color:#fff; padding:12px 24px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.95rem;">
               <i class="fas fa-shoe-prints"></i> PoliStepを無料で始める
             </a>
-            <a href="{polistep_sim}" data-cta-location="article_spotlight_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 20px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.9rem;">
+            <a href="{polistep_sim}" data-cta-location="article_spotlight_polistep_simulator" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 20px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.9rem;">
               <i class="fas fa-calculator"></i> 10秒活動ノルマ試算（登録不要）
             </a>
             <a href="/#pricing" data-cta-location="article_spotlight_poliside_zero" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
@@ -208,10 +208,10 @@ def build_product_spotlight_html(primary_product, slug):
             掲示場所の住所リストをコピペするだけで地図上にピンを一括自動配置。AIがスタッフ人数や移動手段に合わせて最適な巡回ルートを自動生成し、ログイン不要の専用URLをLINEで送るだけでリアルタイムに進捗を同期できます。
           </p>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="{polidash_primary}" data-cta-location="article_spotlight_polidash" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#10B981; color:#fff; padding:12px 24px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.95rem;">
+            <a href="{polidash_primary}" data-cta-location="article_spotlight_polidash" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#10B981; color:#fff; padding:12px 24px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.95rem;">
               <i class="fas fa-map-location-dot"></i> PoliDash 公式サイトを見る（無料）
             </a>
-            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep_sub" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 20px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.9rem;">
+            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep_sub" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 20px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.9rem;">
               <i class="fas fa-shoe-prints"></i> 日々の地域活動記録は PoliStep（無料）
             </a>
             <a href="/#pricing" data-cta-location="article_spotlight_poliside_zero" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
@@ -229,16 +229,16 @@ def build_product_spotlight_html(primary_product, slug):
             選挙準備で最優先すべきは日々の行動量の可視化。無料アプリ<strong>「PoliStep」</strong>なら、スマホ地図での地域回り記録・1日ノルマの自動逆算・SNS日報生成が完全0円で使えます。さらに<strong>PoliSide</strong>では先着10名限定で<strong>候補者HP初期制作費0円モニター</strong>（通常5万円・月額5,000円〜）も受付中です。
           </p>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#0284C7; color:#fff; padding:12px 22px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.92rem;">
+            <a href="{polistep_primary}" data-cta-location="article_spotlight_polistep" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#0284C7; color:#fff; padding:12px 22px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.92rem;">
               <i class="fas fa-shoe-prints"></i> PoliStepを無料で始める（活動DX）
             </a>
-            <a href="{polistep_sim}" data-cta-location="article_spotlight_polistep_simulator" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
+            <a href="{polistep_sim}" data-cta-location="article_spotlight_polistep_simulator" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0284C7; border:1.5px solid #7DD3FC; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">
               <i class="fas fa-calculator"></i> 10秒ノルマ試算
             </a>
             <a href="/#pricing" data-cta-location="article_spotlight_poliside" style="display:inline-flex; align-items:center; gap:8px; background:#F97316; color:#fff; padding:12px 20px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.9rem;">
               <i class="fas fa-handshake-angle"></i> 初期HP制作0円モニターを見る
             </a>
-            <a href="{polidash_primary}" data-cta-location="article_spotlight_polidash_sub" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem;">
+            <a href="{polidash_primary}" data-cta-location="article_spotlight_polidash_sub" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0F172A; border:1px solid #CBD5E1; padding:12px 16px; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.86rem;">
               <i class="fas fa-map-location-dot" style="color:#10B981;"></i> PoliDash（ポスター管理）
             </a>
           </div>
@@ -256,14 +256,14 @@ def build_bottom_cta_html(slug):
       <h3 style="color:#fff; font-size:1.4rem; margin-bottom:12px;">まずは、ひとりで抱えないことから。</h3>
       <p style="color:#CBD5E1; font-size:0.98rem; line-height:1.8; margin-bottom:24px;">
         PoliSideは、若手候補者・若手議員の「隣に立つ」伴走型サポートです。<br>
-        日々の政治活動の地図記録（<a href="{polistep_bottom}" data-cta-location="article_bottom_polistep" target="_blank" rel="noopener" style="color:#38BDF8; text-decoration:underline;">PoliStep・無料</a>）・ポスター貼付管理（<a href="{polidash_bottom}" data-cta-location="article_bottom_polidash" target="_blank" rel="noopener" style="color:#34D399; text-decoration:underline;">PoliDash・無料</a>）・初期制作費0円モニターHPまで、初回60分無料でご相談いただけます。
+        日々の政治活動の地図記録（<a href="{polistep_bottom}" data-cta-location="article_bottom_polistep" target="_blank" rel="noopener noreferrer" style="color:#38BDF8; text-decoration:underline;">PoliStep・無料</a>）・ポスター貼付管理（<a href="{polidash_bottom}" data-cta-location="article_bottom_polidash" target="_blank" rel="noopener noreferrer" style="color:#34D399; text-decoration:underline;">PoliDash・無料</a>）・初期制作費0円モニターHPまで、初回60分無料でご相談いただけます。
       </p>
       <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:12px;">
-        <a href="https://lin.ee/en5smI7" data-cta-location="article_bottom_line" target="_blank" rel="noopener" class="cta-btn">
+        <a href="https://lin.ee/en5smI7" data-cta-location="article_bottom_line" target="_blank" rel="noopener noreferrer" class="cta-btn">
           <i class="fab fa-line" style="font-size:1.3rem;"></i>
           <span>0円HP・無料相談を予約（LINE）</span>
         </a>
-        <a href="{polistep_bottom_btn}" data-cta-location="article_bottom_polistep_btn" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:999px; background:#0284C7; color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem;">
+        <a href="{polistep_bottom_btn}" data-cta-location="article_bottom_polistep_btn" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:999px; background:#0284C7; color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem;">
           <i class="fas fa-shoe-prints"></i> PoliStepを無料で始める
         </a>
         <a href="/#pricing" data-cta-location="article_bottom_pricing" style="display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border-radius:999px; background:rgba(255,255,255,0.1); color:#fff; text-decoration:none; font-weight:700; font-size:0.92rem;">
@@ -489,6 +489,8 @@ def generate_static_html(article_data, all_articles=None):
   <meta property="og:type" content="article">
   <meta property="og:url" content="{page_url}">
   <meta property="og:image" content="{abs_thumb}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:site_name" content="PoliSide">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
@@ -506,7 +508,7 @@ def generate_static_html(article_data, all_articles=None):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
-  <link rel="stylesheet" href="../../css/style.css?v=20261113">
+  <link rel="stylesheet" href="../../css/style.css?v=20261226e">
   <style>
     .article-header {{ padding: 110px 0 48px; text-align: center; background: var(--color-bg-alt); border-bottom: 1px solid var(--color-border); }}
     .article-meta {{ font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 16px; }}
@@ -534,13 +536,13 @@ def generate_static_html(article_data, all_articles=None):
   <!-- Navigation -->
   <nav class="nav" role="navigation" aria-label="メインナビゲーション">
     <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo" aria-label="PoliSide ホーム"><img src="/images/brand/poliside-logo-light.svg?v=20261226d" alt="PoliSide" class="nav__logo-img"></a>
+      <a href="/" class="nav__logo" aria-label="PoliSide ホーム"><img src="/images/brand/poliside-logo-light.svg?v=20261226d" alt="PoliSide" class="nav__logo-img"></a>
       <div class="nav__links" id="mobile-menu">
         <a href="/" class="nav__link">TOP</a>
         <a href="/insight/" class="nav__link">政治活動ノウハウ記事</a>
         <a href="/#can" class="nav__link">サービス</a>
         <a href="/#pricing" class="nav__link">料金</a>
-        <a href="https://lin.ee/en5smI7" data-cta-location="article_nav_line" target="_blank" rel="noopener" class="nav__link nav__link--cta">
+        <a href="https://lin.ee/en5smI7" data-cta-location="article_nav_line" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--cta">
           <i class="fab fa-line"></i> LINE相談
         </a>
       </div>
@@ -606,7 +608,7 @@ def generate_static_html(article_data, all_articles=None):
     {build_bottom_cta_html(slug)}
 
     <div style="text-align:center; padding-bottom: 64px;">
-      <a href="../index.html" class="btn-back"><i class="fas fa-arrow-left"></i> 政治活動ノウハウ記事一覧へ戻る</a>
+      <a href="/insight/" class="btn-back"><i class="fas fa-arrow-left"></i> 政治活動ノウハウ記事一覧へ戻る</a>
     </div>
   </main>
 
@@ -615,17 +617,17 @@ def generate_static_html(article_data, all_articles=None):
       <div class="footer__top">
         <span class="footer__logo"><img src="/images/brand/poliside-logo-light.svg?v=20261226d" alt="PoliSide" class="footer__logo-img"></span>
         <div class="footer__links">
-          <a href="../../index.html" class="footer__link">TOP</a>
-          <a href="../index.html" class="footer__link">政治活動ノウハウ記事</a>
-          <a href="{polidash_footer}" data-cta-location="article_footer_polidash" target="_blank" rel="noopener" class="footer__link">PoliDash（ポスター管理）</a>
-          <a href="{polistep_footer}" data-cta-location="article_footer_polistep" target="_blank" rel="noopener" class="footer__link">PoliStep（活動記録DX）</a>
-          <a href="https://lin.ee/en5smI7" data-cta-location="article_footer_line" target="_blank" rel="noopener" class="footer__link">LINE相談</a>
+          <a href="/" class="footer__link">TOP</a>
+          <a href="/insight/" class="footer__link">政治活動ノウハウ記事</a>
+          <a href="{polidash_footer}" data-cta-location="article_footer_polidash" target="_blank" rel="noopener noreferrer" class="footer__link">PoliDash（ポスター管理）</a>
+          <a href="{polistep_footer}" data-cta-location="article_footer_polistep" target="_blank" rel="noopener noreferrer" class="footer__link">PoliStep（活動記録DX）</a>
+          <a href="https://lin.ee/en5smI7" data-cta-location="article_footer_line" target="_blank" rel="noopener noreferrer" class="footer__link">LINE相談</a>
         </div>
       </div>
       <div class="footer__legal">
-        <a href="../../terms.html">利用規約</a>
-        <a href="../../privacy.html">プライバシーポリシー</a>
-        <a href="../../law.html">特定商取引法に基づく表記</a>
+        <a href="/terms">利用規約</a>
+        <a href="/privacy">プライバシーポリシー</a>
+        <a href="/law">特定商取引法に基づく表記</a>
       </div>
       <div class="footer__bottom">
         <p class="footer__copy">&copy; 2026 PoliSide. All rights reserved.</p>
@@ -858,18 +860,18 @@ def refresh_existing_posts_seo(all_articles):
 
         # 1. Replace inline onclick add_line with unified data-cta-location (avoid double-fire & capture location)
         page = re.sub(
-            r'<a href="https://lin\.ee/en5smI7" onclick="[^"]*" target="_blank" rel="noopener" class="nav__link nav__link--cta">',
-            '<a href="https://lin.ee/en5smI7" data-cta-location="article_nav_line" target="_blank" rel="noopener" class="nav__link nav__link--cta">',
+            r'<a href="https://lin\.ee/en5smI7" onclick="[^"]*" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--cta">',
+            '<a href="https://lin.ee/en5smI7" data-cta-location="article_nav_line" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--cta">',
             page,
         )
         page = re.sub(
-            r'<a href="https://lin\.ee/en5smI7" onclick="[^"]*" target="_blank" rel="noopener" class="cta-btn">',
-            '<a href="https://lin.ee/en5smI7" data-cta-location="article_bottom_line" target="_blank" rel="noopener" class="cta-btn">',
+            r'<a href="https://lin\.ee/en5smI7" onclick="[^"]*" target="_blank" rel="noopener noreferrer" class="cta-btn">',
+            '<a href="https://lin.ee/en5smI7" data-cta-location="article_bottom_line" target="_blank" rel="noopener noreferrer" class="cta-btn">',
             page,
         )
         page = page.replace(
-            '<a href="https://lin.ee/en5smI7" target="_blank" rel="noopener" class="footer__link">LINE相談</a>',
-            '<a href="https://lin.ee/en5smI7" data-cta-location="article_footer_line" target="_blank" rel="noopener" class="footer__link">LINE相談</a>',
+            '<a href="https://lin.ee/en5smI7" target="_blank" rel="noopener noreferrer" class="footer__link">LINE相談</a>',
+            '<a href="https://lin.ee/en5smI7" data-cta-location="article_footer_line" target="_blank" rel="noopener noreferrer" class="footer__link">LINE相談</a>',
         )
 
         # 2. Add UTMs to PoliStep / PoliDash links across sections
@@ -992,14 +994,14 @@ def refresh_existing_posts_seo(all_articles):
         clean_url = f"https://poliside.net/insight/posts/{slug}"
         page = page.replace(f"https://poliside.net/insight/posts/{slug}.html", clean_url)
         page = page.replace("https://poliside.net/insight/index.html", "https://poliside.net/insight/")
-        page = page.replace('href="../../index.html"', 'href="/"')
+        page = page.replace('href="/"', 'href="/"')
         page = page.replace('href="../../index.html#', 'href="/#')
         page = page.replace('href="/#lineup" class="nav__link">サービス</a>', 'href="/#can" class="nav__link">サービス</a>')
-        page = page.replace('href="../index.html"', 'href="/insight/"')
-        page = page.replace('href="../../terms.html"', 'href="/terms"')
-        page = page.replace('href="../../privacy.html"', 'href="/privacy"')
-        page = page.replace('href="../../law.html"', 'href="/law"')
-        page = re.sub(r'js/main\.js\?v=\d+', 'js/main.js?v=20261221', page)
+        page = page.replace('href="/insight/"', 'href="/insight/"')
+        page = page.replace('href="/terms"', 'href="/terms"')
+        page = page.replace('href="/privacy"', 'href="/privacy"')
+        page = page.replace('href="/law"', 'href="/law"')
+        page = re.sub(r'js/main\.js\?v=\d+', 'js/main.js?v=20261226e', page)
 
         # 6. Sync <title>, meta description, OGP/Twitter tags from articles.json
         t_esc = html_lib.escape(art["title"], quote=True)
