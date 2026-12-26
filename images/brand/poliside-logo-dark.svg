@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 100" width="780" height="200" role="img" aria-label="PoliSide Logo">
+  <g transform="translate(8, 5) scale(0.9)">
+    <path d="M 16 24 C 16 14 23 10 32 10 L 56 10 C 75 10 88 22 88 39 C 88 56 75 68 56 68 L 47 68 C 43 68 42 70 42 74 L 42 78 C 42 86 36 92 29 92 C 22 92 16 86 16 78 Z" fill="#FFFFFF"/>
+    <path d="M 42 71 C 42 58 43 51 47 45" fill="none" stroke="#161E2E" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M 46 47 C 36 47 26 41 25 28 C 36 28 45 35 46 47 Z" fill="#161E2E"/>
+    <path d="M 47 47 C 48 31 59 22 75 23 C 74 39 63 48 47 47 Z" fill="#161E2E"/>
+    <path d="M 49 45 C 55 39 62 34 68 30" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="104" y="69" font-family="'Fredoka', 'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', 'Nunito', ui-rounded, sans-serif" font-size="54" font-weight="700" letter-spacing="-0.4" paint-order="stroke fill" stroke-linejoin="round" stroke-linecap="round">
+    <tspan fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2">Poli</tspan><tspan fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2">Side</tspan>
+  </text>
+</svg>

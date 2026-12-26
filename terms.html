@@ -16,13 +16,16 @@
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://poliside.net/terms">
 
-  <!-- Favicon -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#C76A45">
+  <!-- Favicon & PWA -->
+  <link rel="icon" href="/favicon.ico?v=20261226" sizes="any">
+  <link rel="icon" href="/favicon.svg?v=20261226" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261226">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#F47B20">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" as="style">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" as="style">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -30,9 +33,9 @@
 
     <nav class="nav" role="navigation" aria-label="メインナビゲーション">
     <div class="nav__inner">
-      <a href="/" class="nav__logo" style="display:flex; align-items:center; gap:10px;">
-        <img src="favicon.svg" alt="PoliSide Icon" style="width:26px; height:26px; border-radius:6px; box-shadow: 0 2px 6px rgba(249,115,22,0.3);">
-        PoliSide
+      <a href="/" class="nav__logo" style="display:flex; align-items:center; gap:9px;">
+        <img src="/favicon.svg?v=20261226" alt="PoliSide" style="width:30px; height:30px; display:block;">
+        <span>Poli<span style="color:#F47B20;">Side</span></span>
       </a>
       <div class="nav__links" id="mobile-menu">
         <a href="/" class="nav__link">TOP</a>
@@ -156,7 +159,7 @@
     <footer class="footer">
     <div class="footer__inner">
       <div class="footer__top">
-        <span class="footer__logo">PoliSide</span>
+        <span class="footer__logo" style="display:inline-flex; align-items:center; gap:8px;"><img src="/favicon.svg?v=20261226" alt="PoliSide" style="width:26px; height:26px; display:block;"><span>Poli<span style="color:#F47B20;">Side</span></span></span>
         <div class="footer__links">
           <a href="/" class="footer__link">TOP</a>
           <a href="/insight/" class="footer__link">政治活動ノウハウ記事</a>

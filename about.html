@@ -23,24 +23,27 @@
   <meta property="og:description" content="PoliSideは、若手候補者・若手議員の「隣に立つ」伴走型サポートです。HP作成から継続的な政治活動相談まで、あなたの挑戦に寄り添います。">
   <meta property="og:url" content="https://poliside.net/about">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://poliside.net/ogp.jpg?v=3">
+  <meta property="og:image" content="https://poliside.net/ogp.png?v=20261226">
   <meta property="og:site_name" content="PoliSide">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:image:width" content="1376">
-  <meta property="og:image:height" content="768">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PoliSideとは - 政治の挑戦を、ひとりにしない伴走型サポート">
-  <meta name="twitter:description" content="PoliSideは、若手候補者・若手議員の「隣に立つ」伴走型サポートです。HP作成から継続的な政治活動相談まで。">
-  <meta name="twitter:image" content="https://poliside.net/ogp.jpg?v=3">
+  <meta name="twitter:description" content="PoliSideは、若手候補者・若手議員の「隣に立つ」伴走型サポートです。月額5,000円（税別）でHP保守・月次相談＋PoliStart/PoliStep/PoliDash/PoliMoneyの全サービスが込み。">
+  <meta name="twitter:image" content="https://poliside.net/ogp.png?v=20261226">
 
-  <!-- Favicon -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#C76A45">
+  <!-- Favicon & PWA -->
+  <link rel="icon" href="/favicon.ico?v=20261226" sizes="any">
+  <link rel="icon" href="/favicon.svg?v=20261226" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261226">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#F47B20">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" as="style">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" as="style">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -49,9 +52,9 @@
   <!-- Navigation -->
     <nav class="nav" role="navigation" aria-label="メインナビゲーション">
     <div class="nav__inner">
-      <a href="/" class="nav__logo" style="display:flex; align-items:center; gap:10px;">
-        <img src="favicon.svg" alt="PoliSide Icon" style="width:26px; height:26px; border-radius:6px; box-shadow: 0 2px 6px rgba(249,115,22,0.3);">
-        PoliSide
+      <a href="/" class="nav__logo" style="display:flex; align-items:center; gap:9px;">
+        <img src="/favicon.svg?v=20261226" alt="PoliSide" style="width:30px; height:30px; display:block;">
+        <span>Poli<span style="color:#F47B20;">Side</span></span>
       </a>
       <div class="nav__links" id="mobile-menu">
         <a href="/" class="nav__link">TOP</a>
@@ -290,14 +293,24 @@
         <p class="link-card__desc" style="font-size:.92rem;">選挙・議会・政策に関する知見をまとめた記事メディア。</p>
         <span class="link-card__arrow">記事を読む <i class="fas fa-arrow-right"></i></span>
       </a>
+      <a href="https://polistep.jp/start?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_polistart" data-cta-location="about_polistart" target="_blank" rel="noopener" class="link-card animate-on-scroll" style="max-width:300px;flex:1;">
+        <h3 class="link-card__title">PoliStart（出馬手続き・無料）</h3>
+        <p class="link-card__desc" style="font-size:.92rem;">供託金・公費負担上限・必要書類＆逆算スケジュールを登録不要で試算。</p>
+        <span class="link-card__arrow">無料で試す <i class="fas fa-arrow-right"></i></span>
+      </a>
       <a href="https://polistep.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_polistep" data-cta-location="about_polistep" target="_blank" rel="noopener" class="link-card animate-on-scroll" style="max-width:300px;flex:1;">
-        <h3 class="link-card__title">PoliStep（活動記録DX・無料）</h3>
-        <p class="link-card__desc" style="font-size:.92rem;">日々の地域訪問・駅頭・目標逆算・SNS日報をスマホ地図で無料可視化。</p>
+        <h3 class="link-card__title">PoliStep（活動記録DX）</h3>
+        <p class="link-card__desc" style="font-size:.92rem;">日々の地域訪問・駅頭・目標逆算・SNS日報をスマホ地図で可視化。PoliSide契約者は全機能込み。</p>
         <span class="link-card__arrow">無料で試す <i class="fas fa-arrow-right"></i></span>
       </a>
       <a href="https://polidash.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_polidash" data-cta-location="about_polidash" target="_blank" rel="noopener" class="link-card animate-on-scroll" style="max-width:300px;flex:1;">
-        <h3 class="link-card__title">PoliDash（ポスター管理・無料）</h3>
-        <p class="link-card__desc" style="font-size:.92rem;">公営ポスター掲示場の地図化・AI巡回ルート作成・LINE共有を完全無料化。</p>
+        <h3 class="link-card__title">PoliDash（ポスター管理）</h3>
+        <p class="link-card__desc" style="font-size:.92rem;">公営ポスター掲示場の地図化・AI巡回ルート作成・LINE共有。PoliSide契約者はPlus機能込み。</p>
+        <span class="link-card__arrow">詳しく見る <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <a href="https://polistep.jp/money?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_polimoney" data-cta-location="about_polimoney" target="_blank" rel="noopener" class="link-card animate-on-scroll" style="max-width:300px;flex:1;">
+        <h3 class="link-card__title">PoliMoney（収支報告書管理）</h3>
+        <p class="link-card__desc" style="font-size:.92rem;">レシート撮影で法定13費目へ自動仕分け＆総務省様式CSV出力。PoliSide契約者は標準プラン込み。</p>
         <span class="link-card__arrow">詳しく見る <i class="fas fa-arrow-right"></i></span>
       </a>
     </div>
@@ -307,12 +320,14 @@
     <footer class="footer">
     <div class="footer__inner">
       <div class="footer__top">
-        <span class="footer__logo">PoliSide</span>
+        <span class="footer__logo" style="display:inline-flex; align-items:center; gap:8px;"><img src="/favicon.svg?v=20261226" alt="PoliSide" style="width:26px; height:26px; display:block;"><span>Poli<span style="color:#F47B20;">Side</span></span></span>
         <div class="footer__links">
           <a href="/" class="footer__link">TOP</a>
           <a href="/insight/" class="footer__link">政治活動ノウハウ記事</a>
-          <a href="https://polistep.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_footer_polistep" data-cta-location="about_footer_polistep" target="_blank" rel="noopener" class="footer__link">PoliStep（活動記録DX）</a>
-          <a href="https://polidash.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_footer_polidash" data-cta-location="about_footer_polidash" target="_blank" rel="noopener" class="footer__link">PoliDash（ポスター管理）</a>
+          <a href="https://polistep.jp/start?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_footer_polistart" data-cta-location="about_footer_polistart" target="_blank" rel="noopener" class="footer__link">PoliStart</a>
+          <a href="https://polistep.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_footer_polistep" data-cta-location="about_footer_polistep" target="_blank" rel="noopener" class="footer__link">PoliStep</a>
+          <a href="https://polidash.jp/?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_footer_polidash" data-cta-location="about_footer_polidash" target="_blank" rel="noopener" class="footer__link">PoliDash</a>
+          <a href="https://polistep.jp/money?utm_source=poliside&utm_medium=referral&utm_campaign=about&utm_content=about_footer_polimoney" data-cta-location="about_footer_polimoney" target="_blank" rel="noopener" class="footer__link">PoliMoney</a>
           <a href="https://lin.ee/en5smI7" target="_blank" rel="noopener" class="footer__link">LINE相談</a>
         </div>
       </div>
@@ -336,7 +351,7 @@
     "@type": "Organization",
     "name": "PoliSide",
     "url": "https://poliside.net",
-    "logo": "https://poliside.net/ogp.jpg",
+    "logo": "https://poliside.net/ogp.png?v=20261226",
     "description": "若手候補者・若手議員の「隣に立つ」伴走型サポート。HP作成から継続的な政治活動相談まで、あなたの挑戦に寄り添います。",
     "contactPoint": {
       "@type": "ContactPoint",
