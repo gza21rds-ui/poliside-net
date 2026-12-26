@@ -534,10 +534,7 @@ def generate_static_html(article_data, all_articles=None):
   <!-- Navigation -->
   <nav class="nav" role="navigation" aria-label="メインナビゲーション">
     <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo" style="display:flex; align-items:center; gap:9px;">
-        <img src="/favicon.svg?v=20261226" alt="PoliSide" style="width:30px; height:30px; display:block;">
-        <span>Poli<span style="color:#F47B20;">Side</span></span>
-      </a>
+      <a href="../../index.html" class="nav__logo" aria-label="PoliSide ホーム"><img src="/images/brand/poliside-logo-light.svg?v=20261226d" alt="PoliSide" class="nav__logo-img"></a>
       <div class="nav__links" id="mobile-menu">
         <a href="/" class="nav__link">TOP</a>
         <a href="/insight/" class="nav__link">政治活動ノウハウ記事</a>
@@ -616,7 +613,7 @@ def generate_static_html(article_data, all_articles=None):
   <footer class="footer">
     <div class="footer__inner">
       <div class="footer__top">
-        <span class="footer__logo" style="display:inline-flex; align-items:center; gap:8px;"><img src="/favicon.svg?v=20261226" alt="PoliSide" style="width:26px; height:26px; display:block;"><span>Poli<span style="color:#F47B20;">Side</span></span></span>
+        <span class="footer__logo"><img src="/images/brand/poliside-logo-light.svg?v=20261226d" alt="PoliSide" class="footer__logo-img"></span>
         <div class="footer__links">
           <a href="../../index.html" class="footer__link">TOP</a>
           <a href="../index.html" class="footer__link">政治活動ノウハウ記事</a>
