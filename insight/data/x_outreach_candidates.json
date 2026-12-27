@@ -1,0 +1,332 @@
+[
+  {
+    "name": "よしざわ 美紀",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "愛知・名古屋市議選（昭和区）2027",
+    "handle": "@myossy1990",
+    "x_url": "https://x.com/myossy1990",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200675",
+    "note": "会社員・NPO法人理事・4歳児育児中。子育て支援・税金の使い道を発信（未出馬）"
+  },
+  {
+    "name": "たねもと まい",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "和歌山・和歌山市議選 2027",
+    "handle": "@mai_tanemoto",
+    "x_url": "https://x.com/mai_tanemoto",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199273",
+    "note": "3児の母・主婦・投資家。X/Instaで市政課題や地域情報を発信（未出馬）"
+  },
+  {
+    "name": "山本 りょう",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "愛知・常滑市議選 2027",
+    "handle": "@ryo_yamamoto_x",
+    "x_url": "https://x.com/ryo_yamamoto_x",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/201255",
+    "note": "元民間企業・Uターン活動中。市議会傍聴レポートや広報誌を発信（未出馬）"
+  },
+  {
+    "name": "たじま ゆいみ",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "東京・国立市議選 2027",
+    "handle": "@tajima_yuimi",
+    "x_url": "https://x.com/tajima_yuimi",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/201183",
+    "note": "外資系IT出身・保育士資格保有・2児の母。街頭活動や動画発信中（未出馬）"
+  },
+  {
+    "name": "小木 いくお",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "東京・文京区長選 2027",
+    "handle": "@Koboku_Ikuo",
+    "x_url": "https://x.com/Koboku_Ikuo",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200818",
+    "note": "元政策秘書・AWS/GovTech出身。フォロワー1.2万人で教育・住宅政策を発信（未出馬）"
+  },
+  {
+    "name": "清水 宣弥",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "愛知・一宮市議選 2027",
+    "handle": "@ShimizuSenya",
+    "x_url": "https://x.com/ShimizuSenya",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200659",
+    "note": "会社代表・元参院秘書。タウンミーティングや後援会活動を発信（未出馬）"
+  },
+  {
+    "name": "ひぐち たかし",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "福岡・新宮町長選 2027",
+    "handle": "@taka_hig_shingu",
+    "x_url": "https://x.com/taka_hig_shingu",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/201481",
+    "note": "元福岡市職員（建築15年）・一級建築士・元JICA。2026年11月X開設（未出馬）"
+  },
+  {
+    "name": "筒井 てるお",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "東京・江戸川区議選 2027",
+    "handle": "@tsutsuiteruo",
+    "x_url": "https://x.com/tsutsuiteruo",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199958",
+    "note": "区審議会委員・防災士。特別支援学級視察や地域活動を発信（未出馬）"
+  },
+  {
+    "name": "石井 ともひろ",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "東京・世田谷区議選 2027",
+    "handle": "@nekoze2024",
+    "x_url": "https://x.com/nekoze2024",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199623",
+    "note": "会社員・防災士・3児の父。政務活動費透明化の取り組みを発信（未出馬）"
+  },
+  {
+    "name": "山本 しんいち",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "群馬・太田市議選 2027",
+    "handle": "@786kJij",
+    "x_url": "https://x.com/786kJij",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199552",
+    "note": "元太田市職員（2026年4月退職）。行政と民間の翻訳者として発信（未出馬）"
+  },
+  {
+    "name": "たかはた まもる",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "岡山・岡山市議選（北区）2027",
+    "handle": "@MamoruTakahata",
+    "x_url": "https://x.com/MamoruTakahata",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200580",
+    "note": "JA職員20年・消防団員。地域生活・農業について活発に発信（未出馬）"
+  },
+  {
+    "name": "伊藤 ひろあき",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "福岡・久留米市議選 2027",
+    "handle": "@ito_kurume",
+    "x_url": "https://x.com/ito_kurume",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/201456",
+    "note": "32歳・フリースクール運営。2027年4月無所属出馬予定を明記（未出馬）"
+  },
+  {
+    "name": "ながき じゅん",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "東京・世田谷区議選 2027",
+    "handle": "@zun32539",
+    "x_url": "https://x.com/zun32539",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199798",
+    "note": "無所属・障がい当事者配信者。連日更新・多SNS展開中（未出馬）"
+  },
+  {
+    "name": "大すき ゆうや",
+    "tier": "tier1_independent",
+    "party": "無所属",
+    "area": "千葉・県議選 2027",
+    "handle": "@osuki_chi_ichi",
+    "x_url": "https://x.com/osuki_chi_ichi",
+    "go2senkyo_url": "",
+    "note": "38歳弁護士・3児の父。完全無所属で独自発信中（未出馬）"
+  },
+  {
+    "name": "平 りさこ",
+    "tier": "tier2_party_rookie",
+    "party": "チームみらい",
+    "area": "東京・品川区議選 2027",
+    "handle": "@risako_in_mirai",
+    "x_url": "https://x.com/risako_in_mirai",
+    "go2senkyo_url": "",
+    "note": "品川区・IT広報・行政DX志向。区議選初挑戦（※国政出馬歴あり）"
+  },
+  {
+    "name": "伊賀 けんと",
+    "tier": "tier2_party_rookie",
+    "party": "維新",
+    "area": "東京・港区議選 2027",
+    "handle": "@igakento_i",
+    "x_url": "https://x.com/igakento_i",
+    "go2senkyo_url": "",
+    "note": "33歳新人。品川駅港南口等で毎日駅立ち発信中"
+  },
+  {
+    "name": "さいとう 渉",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "東京・練馬区議選 2027",
+    "handle": "@wsn2027",
+    "x_url": "https://x.com/wsn2027",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199431",
+    "note": "42歳・現役会社員・2児の父。毎日ブログ更新＆全SNS運用（未出馬）"
+  },
+  {
+    "name": "のと 勝也",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "東京・渋谷区議選 2027",
+    "handle": "@notokatsu36",
+    "x_url": "https://x.com/notokatsu36",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200907",
+    "note": "渋谷区政策委員・元渋谷区役所職員13年。街頭・地域活動を発信（未出馬）"
+  },
+  {
+    "name": "佐々木 たくま",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "大阪・堺市議選（北区）2027",
+    "handle": "@sasaki_takuma_",
+    "x_url": "https://x.com/sasaki_takuma_",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199523",
+    "note": "堺市北区政策委員・会社員20年。防犯・教育政策を発信（未出馬）"
+  },
+  {
+    "name": "吉田 ゆうや",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "大阪・大阪市議選（城東区）2027",
+    "handle": "@YUYA_0015",
+    "x_url": "https://x.com/YUYA_0015",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199977",
+    "note": "28歳・金融機関勤務。駅立ち・ポスティング等を活発に発信（未出馬）"
+  },
+  {
+    "name": "わたなべ 祐司",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "千葉・県議選（柏市）2027",
+    "handle": "@yuji_wtnb",
+    "x_url": "https://x.com/yuji_wtnb",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/201538",
+    "note": "43歳・千葉大特任助教。柏駅等で駅頭活動中（未出馬）"
+  },
+  {
+    "name": "ごとう 優大",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "大阪・枚方市議選 2027",
+    "handle": "@GotoYudai_072",
+    "x_url": "https://x.com/GotoYudai_072",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200523",
+    "note": "35歳・NTT西日本社員。AI・成長産業への関心が高い（未出馬）"
+  },
+  {
+    "name": "松原 なおき",
+    "tier": "tier2_party_rookie",
+    "party": "自民",
+    "area": "東京・世田谷区議選 2027",
+    "handle": "@naoki_setagaya",
+    "x_url": "https://x.com/naoki_setagaya",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200850",
+    "note": "40歳・品川隣区。小1の壁・防災等を発信（未出馬）"
+  },
+  {
+    "name": "岩佐 やすひろ",
+    "tier": "tier2_party_rookie",
+    "party": "維新",
+    "area": "神奈川・県議選（川崎市中原区）2027",
+    "handle": "@iwasa1101",
+    "x_url": "https://x.com/iwasa1101",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200828",
+    "note": "40歳・獣医師・商店街理事長。地域密着でブログ更新中（未出馬）"
+  },
+  {
+    "name": "安田 かずひろ",
+    "tier": "tier2_party_rookie",
+    "party": "公明",
+    "area": "愛知・名古屋市議選（北区）2027",
+    "handle": "@YasudaKazugogo",
+    "x_url": "https://x.com/YasudaKazugogo",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/199906",
+    "note": "43歳。地域イベント・防災等を発信（未出馬）"
+  },
+  {
+    "name": "鈴木 みつえ",
+    "tier": "tier2_party_rookie",
+    "party": "日本保守",
+    "area": "東京・世田谷区議選 2027",
+    "handle": "@Suzuki_mitsue_",
+    "x_url": "https://x.com/Suzuki_mitsue_",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/200366",
+    "note": "下北沢駅等で朝の挨拶活動を発信（未出馬）"
+  },
+  {
+    "name": "杉浦 たかし",
+    "tier": "tier2_party_rookie",
+    "party": "減税日本",
+    "area": "愛知・名古屋市議選（千種区）2027",
+    "handle": "@Sugiura_NGY",
+    "x_url": "https://x.com/Sugiura_NGY",
+    "go2senkyo_url": "https://go2senkyo.com/seijika/201019",
+    "note": "34歳・元警察官＆行政書士。SNS整備済み（未出馬）"
+  },
+  {
+    "name": "中嶋 真由美",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "愛知・県議選（名古屋市中区）2027",
+    "handle": "@nakashima_1985",
+    "x_url": "https://x.com/nakashima_1985",
+    "go2senkyo_url": "",
+    "note": "元保育士・3児の母。隙間時間で駅立ち継続中"
+  },
+  {
+    "name": "和田 涼汰",
+    "tier": "tier2_party_rookie",
+    "party": "国民",
+    "area": "愛知・県議選（名古屋市西区）2027",
+    "handle": "@wada_ryota2027",
+    "x_url": "https://x.com/wada_ryota2027",
+    "go2senkyo_url": "",
+    "note": "30歳新人。教育NPO・まちづくり・参院秘書経験"
+  },
+  {
+    "name": "広瀬 たけし",
+    "tier": "tier2_party_rookie",
+    "party": "維新",
+    "area": "神奈川・川崎市議選（多摩区）2027",
+    "handle": "@take_c_hiro",
+    "x_url": "https://x.com/take_c_hiro",
+    "go2senkyo_url": "",
+    "note": "介護現場出身。連日の朝立ちをX・noteで継続発信"
+  },
+  {
+    "name": "浅沼 ゆうき",
+    "tier": "tier2_party_rookie",
+    "party": "立憲",
+    "area": "埼玉・さいたま市議選（大宮区）2027",
+    "handle": "@asanumayuki",
+    "x_url": "https://x.com/asanumayuki",
+    "go2senkyo_url": "",
+    "note": "35歳・1歳児育児中・元参院公設秘書。駅頭や現地確認を投稿"
+  },
+  {
+    "name": "石井 直人",
+    "tier": "tier2_party_rookie",
+    "party": "自民",
+    "area": "大阪・府議選（大阪市都島区）2027",
+    "handle": "@NaotoIshii28588",
+    "x_url": "https://x.com/NaotoIshii28588",
+    "go2senkyo_url": "",
+    "note": "41歳・元航空管制官。自民大阪府連2027公認新人"
+  },
+  {
+    "name": "佐久間 ゆい",
+    "tier": "tier2_party_rookie",
+    "party": "参政",
+    "area": "東京・練馬区議選 2027",
+    "handle": "@sakumayui22",
+    "x_url": "https://x.com/sakumayui22",
+    "go2senkyo_url": "",
+    "note": "40歳・漫画家。2026年10月から精力的に投稿中"
+  }
+]

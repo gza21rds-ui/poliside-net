@@ -1,0 +1,46 @@
+name: Daily X Outreach Candidates to Slack (@PoliSide_jp)
+
+on:
+  schedule:
+    # 毎日 08:00 JST (前日 23:00 UTC) に@PoliSide_jp用フォロー＆いいね候補5名をSlack通知
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: poliside-main-git-push
+  cancel-in-progress: false
+
+jobs:
+  notify-daily-x-outreach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Notify daily outreach candidate list to Slack
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python3 scripts/daily_x_outreach_slack.py
+
+      - name: Commit outreach history
+        run: |
+          git config user.name "PoliSide X Outreach Notifier"
+          git config user.email "actions@github.com"
+          git add insight/data/x_outreach_history.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(sns): record daily X outreach candidate notification history"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "No outreach history changes to commit."
+          fi
