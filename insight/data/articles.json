@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-048",
+    "title": "初当選した新人地方議員の「最初の100日間」ロードマップ｜会派選び・委員会・議会質問・活動発信の優先順位",
+    "slug": "first-term-councilor-first-100-days-roadmap",
+    "category": "議会",
+    "lead": "初当選した新人地方議員が、任期スタートからの「最初の100日間」で迷わず動くためのロードマップ。会派選びの判断軸、委員会の希望出し、初一般質問の準備、支援者への活動発信まで優先順位を整理しました。",
+    "polidash_note": "任期中のポスター管理や次期に向けた地域データの蓄積にもデジタル管理の習慣が活きてきます。",
+    "polistep_note": "当選後も地域からの相談や挨拶回りをPoliStepに記録しておくと、議会質問のリアルな根拠データになります。",
+    "published_at": "2026-12-27T09:00:00+09:00",
+    "thumbnail": "/images/insight/first-general-question-local-council-guide.jpg",
+    "static_url": "/insight/posts/first-term-councilor-first-100-days-roadmap",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-047",
     "title": "有権者が投票直前に必ず見る「選挙公報」の作り方｜限られた枠で記憶に残るレイアウトとキャッチコピー設計",
     "slug": "election-bulletin-senkyo-koho-copywriting-guide",
