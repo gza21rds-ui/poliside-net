@@ -79,14 +79,16 @@ def generate_post_with_gemini(item: dict) -> str:
 
     if api_key:
         prompt = (
-            "あなたは若手政治家・地方選挙の新人候補者を支援する「PoliSide（PoliStart・PoliStep・PoliDash・PoliReport・PoliSide運営）」のX公式アカウント運用担当です。\n"
-            "以下の記事をもとに、保存・ブックマークしたくなるX（旧Twitter）の親ポスト本文を1本だけ作成してください。\n\n"
-            "【絶対条件】\n"
+            "あなたは2019年に27歳で無所属出馬し38票差で落選した経験を持つ、高野ヨウスケの個人Xアカウント（@takano_yosuke）の投稿作成パートナーです。\n"
+            "現在は政治活動DXの5サービス（PoliStart・PoliStep・PoliDash・PoliReport・PoliSide）を2027年統一地方選まで無料開放中です。\n"
+            "以下の記事をもとに、2026年のXで伸びやすい「個人アカウントの一人称リアル投稿」を1本だけ作成してください。\n\n"
+            "【2026年Xで伸びる絶対条件】\n"
             "- X無料アカウントの文字数上限（全角130文字以内・改行込みで厳密に260ウェイト以内）に収めること。\n"
-            "- URLは絶対に含めないこと（URLは別リプライに貼ります）。\n"
-            "- ハッシュタグ（#）は付けないこと。\n"
-            "- 押し売り感を出さず、実務に役立つ具体ポイントやチェック項目を3行程度で簡潔にまとめること。\n"
-            "- 最後は「詳しくはリプ欄👇」または「チェックリストはリプ欄👇」等で締めること。\n"
+            "- 冒頭1〜2行に読者の手が止まる「実体験・本音・具体的な数字」フックを置くこと。\n"
+            "- 企業公式っぽい硬い口調・宣伝臭を消し、後でブックマークしたくなる具体ポイントを3行程度でまとめること。\n"
+            "- 最後に会話（リプライ）が生まれる自然な一言の問いかけを入れ、「（詳細はリプ欄👇）」等で締めること。\n"
+            "- URLとハッシュタグ（#）は絶対に含めないこと。\n"
+            "- 本業（LINEヤフー等）の社名・特定政党への偏りは絶対に含めないこと。\n"
             "- 出力はポスト本文のみ（前置き・解説・引用符・マークダウン記号なし）。\n\n"
             f"関連プロダクト: {product}\n"
             f"記事タイトル: {title}\n"
@@ -169,7 +171,7 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
                 "product": entry["product"],
                 "account": entry.get(
                     "account",
-                    "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+                    "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
                 ),
                 "parent": trim_to_x_weight(entry["parent"]),
                 "reply": entry["reply"],
@@ -238,7 +240,7 @@ def select_next_post(queue_data: dict, articles: list, history: list) -> dict:
         "id": chosen["id"],
         "label": f"{chosen['product']}｜{short_title[:28]}",
         "product": chosen["product"],
-        "account": "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+        "account": "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
         "parent": parent_text,
         "reply": reply_text,
         "source": "auto_rotation_5services_balanced",
@@ -250,7 +252,7 @@ def send_slack(webhook_url: str, post: dict, date_str: str):
     r_weight = x_weight(post["reply"])
     account_note = post.get(
         "account",
-        "🏢 公式（@PoliSide_jp）で投稿 ／ 👤 個人（@takano_yosuke）からはリポスト・引用推奨",
+        "👤 個人（@takano_yosuke）で投稿 ／ 🏢 公式（@PoliSide_jp）からは引用・リポスト推奨",
     )
 
     blocks = [
@@ -309,7 +311,7 @@ def send_slack(webhook_url: str, post: dict, date_str: str):
             "elements": [
                 {
                     "type": "mrkdwn",
-                    "text": "💡 おすすめ投稿時間：朝 7:30〜8:30 または 夜 20:00〜21:30　|　<https://x.com/compose/post|Xの投稿画面を開く ↗>",
+                    "text": "💡 投稿時間：朝 7:30〜8:30 または 夜 20:00〜21:30　|　💬 リプライがついたら必ず返信すると伸びます　|　<https://x.com/compose/post|Xの投稿画面を開く ↗>",
                 }
             ],
         },
