@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-049",
+    "title": "政治団体設立の最短手順｜後援会を作らず最小2名で届出を完了し政治活動を始める実務ガイド",
+    "slug": "local-election-political-group-registration-minimal-setup",
+    "category": "選挙",
+    "lead": "政党や大きな後ろ盾がない新人候補者にとって、大掛かりな後援会づくりは不要です。適法な政治活動（駅頭・チラシ・地域回り）を始めるために必要な「最小2名での政治団体設立届出」の最短手順と書類一覧を解説します。",
+    "polidash_note": "政治団体を設立し活動が軌道に乗ったら、告示日当日のポスター管理はPoliDash（無料）で万全に整えましょう。",
+    "polistep_note": "届出が完了した翌日から駅頭や地域対話をスタートし、日々の実績をPoliStepに記録していきましょう。",
+    "published_at": "2026-12-28T09:00:00+09:00",
+    "thumbnail": "/images/insight/independent-candidate-without-jiban-kanban-kaban.jpg",
+    "static_url": "/insight/posts/local-election-political-group-registration-minimal-setup",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-048",
     "title": "初当選した新人地方議員の「最初の100日間」ロードマップ｜会派選び・委員会・議会質問・活動発信の優先順位",
     "slug": "first-term-councilor-first-100-days-roadmap",

@@ -830,7 +830,8 @@
     "primary_product": "PoliSide",
     "aeo_question": "新人候補者が大掛かりな後援会を作らずに、最小限の人員と手続きで政治団体を設立して政治活動を始める手順は何ですか？",
     "thumbnail": "/images/insight/independent-candidate-without-jiban-kanban-kaban.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-28T09:00:00+09:00"
   },
   {
     "id": "topic-050",
