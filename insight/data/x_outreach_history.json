@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "handle": "@myossy1990",
+    "name": "よしざわ 美紀",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-28T11:28:46.562037+09:00"
+  },
+  {
+    "handle": "@mai_tanemoto",
+    "name": "たねもと まい",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-28T11:28:46.562037+09:00"
+  },
+  {
+    "handle": "@ryo_yamamoto_x",
+    "name": "山本 りょう",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-28T11:28:46.562037+09:00"
+  },
+  {
+    "handle": "@tajima_yuimi",
+    "name": "たじま ゆいみ",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-28T11:28:46.562037+09:00"
+  },
+  {
+    "handle": "@Koboku_Ikuo",
+    "name": "小木 いくお",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-28T11:28:46.562037+09:00"
+  }
+]
