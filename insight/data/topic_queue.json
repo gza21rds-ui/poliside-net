@@ -847,7 +847,8 @@
     "primary_product": "PoliSide",
     "aeo_question": "地方選挙の新人候補者は自宅を選挙事務所にできますか？賃貸物件を借りる場合の費用相場と看板・届出の注意点は何ですか？",
     "thumbnail": "/images/insight/local-election-cost-breakdown-deposit-and-public-subsidy.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2026-12-29T09:00:00+09:00"
   },
   {
     "id": "topic-051",

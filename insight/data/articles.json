@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-050",
+    "title": "選挙事務所は自宅でもOK？新人候補者の事務所選び・費用相場・届出と看板ルールの注意点",
+    "slug": "election-campaign-office-setup-home-or-rental",
+    "category": "選挙",
+    "lead": "地方選挙の「選挙事務所」は自宅でも認められるのか？空き店舗やレンタル物件を借りる場合の費用相場、選管への届出手順、公職選挙法で厳格に定められた看板・立札のサイズと数量制限まで分かりやすく解説します。",
+    "polidash_note": "自宅を拠点にする少人数陣営でも、PoliDashを使えば事務所に全員を集めず現地集合でポスター貼りを完了できます。",
+    "polistep_note": "事務所での待機時間を減らし、PoliStepで日々のフィールド活動量を最大化する運用が新人陣営の勝ち筋です。",
+    "published_at": "2026-12-29T09:00:00+09:00",
+    "thumbnail": "/images/insight/local-election-cost-breakdown-deposit-and-public-subsidy.jpg",
+    "static_url": "/insight/posts/election-campaign-office-setup-home-or-rental",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-049",
     "title": "政治団体設立の最短手順｜後援会を作らず最小2名で届出を完了し政治活動を始める実務ガイド",
     "slug": "local-election-political-group-registration-minimal-setup",
