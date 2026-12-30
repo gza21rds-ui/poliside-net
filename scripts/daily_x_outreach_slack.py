@@ -17,7 +17,7 @@ JST = timezone(timedelta(hours=9))
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CANDIDATES_PATH = os.path.join(BASE_DIR, "insight", "data", "x_outreach_candidates.json")
 HISTORY_PATH = os.path.join(BASE_DIR, "insight", "data", "x_outreach_history.json")
-BATCH_SIZE = 5
+BATCH_SIZE = 15
 
 TIER_LABEL = {
     "tier1_independent": "🥇 無所属・新人",
@@ -54,7 +54,7 @@ def send_slack(webhook_url: str, batch: list, remaining: int, date_str: str):
             "type": "header",
             "text": {
                 "type": "plain_text",
-                "text": f"🎯 今日の@PoliSide_jp フォロー＆いいね候補（{date_str}）",
+                "text": f"🎯 今日のX＆Threads フォロー候補（{len(batch)}名｜{date_str}）",
                 "emoji": True,
             },
         },
@@ -72,7 +72,10 @@ def send_slack(webhook_url: str, batch: list, remaining: int, date_str: str):
 
     for idx, c in enumerate(batch, 1):
         tier_txt = TIER_LABEL.get(c.get("tier", ""), "新人")
-        links = f"<{c['x_url']}|Xを開く ({c['handle']}) ↗>"
+        links = f"<{c['x_url']}|X ({c['handle']}) ↗>"
+        if c.get("instagram_handle"):
+            ig = c["instagram_handle"].lstrip("@")
+            links += f"　|　<https://www.threads.net/@{ig}|Threads ↗>　|　<https://www.instagram.com/{ig}|Insta ↗>"
         if c.get("go2senkyo_url"):
             links += f"　|　<{c['go2senkyo_url']}|選挙ドットコム ↗>"
         blocks.append({
@@ -90,9 +93,9 @@ def send_slack(webhook_url: str, batch: list, remaining: int, date_str: str):
 
     blocks.append({"type": "divider"})
     footer_lines = [
-        "💡 *運用目安（手動・凍結防止）:* フォロー1日5〜10名・いいね2〜3投稿ずつまで。党派バランスも確認のうえご判断ください。"
+        "💡 *運用目安（手動・凍結防止）:* フォローしない人は飛ばしてOKです。Xは `@PoliSide_jp`、Threadsは `@takano_shinagawacity` から無理のない範囲でフォロー＆いいねしてください（1日フォロー10名・いいね30件目安）。"
     ]
-    if remaining <= 5:
+    if remaining <= 15:
         footer_lines.append("⚠️ *残りリストが少なくなりました。追加リサーチで補充してください！*")
 
     blocks.append({
@@ -100,7 +103,7 @@ def send_slack(webhook_url: str, batch: list, remaining: int, date_str: str):
         "elements": [{"type": "mrkdwn", "text": "\n".join(footer_lines)}],
     })
 
-    fallback_text = f"🎯 今日の@PoliSide_jp フォロー＆いいね候補（{date_str}）: " + ", ".join(
+    fallback_text = f"🎯 今日のX＆Threads フォロー候補（{len(batch)}名｜{date_str}）: " + ", ".join(
         f"{c['name']}({c['handle']})" for c in batch
     )
     payload = json.dumps({"text": fallback_text, "blocks": blocks}).encode("utf-8")
@@ -145,8 +148,8 @@ def main():
         print(f"     {c['x_url']} | {c['note']}")
 
     if dry_run:
-        if remaining <= 5:
-            print("[WARN] Remaining list is low (<= 5). Please replenish.")
+        if remaining <= 15:
+            print("[WARN] Remaining list is low (<= 15). Please replenish.")
         return
 
     if not webhook_url:
