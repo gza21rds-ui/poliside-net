@@ -58,5 +58,35 @@
     "name": "山本 しんいち",
     "tier": "tier1_independent",
     "sent_at": "2026-12-29T13:28:40.487395+09:00"
+  },
+  {
+    "handle": "@MamoruTakahata",
+    "name": "たかはた まもる",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-30T12:06:28.602301+09:00"
+  },
+  {
+    "handle": "@ito_kurume",
+    "name": "伊藤 ひろあき",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-30T12:06:28.602301+09:00"
+  },
+  {
+    "handle": "@zun32539",
+    "name": "ながき じゅん",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-30T12:06:28.602301+09:00"
+  },
+  {
+    "handle": "@osuki_chi_ichi",
+    "name": "大すき ゆうや",
+    "tier": "tier1_independent",
+    "sent_at": "2026-12-30T12:06:28.602301+09:00"
+  },
+  {
+    "handle": "@risako_in_mirai",
+    "name": "平 りさこ",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2026-12-30T12:06:28.602301+09:00"
   }
 ]
