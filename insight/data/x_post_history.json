@@ -28,5 +28,11 @@
     "label": "Day 4｜【PoliStep】紙の住宅地図を卒業する活動マップDX",
     "sent_at": "2026-12-30T12:00:31.666165+09:00",
     "parent_weight": 243
+  },
+  {
+    "id": "day05_polidash_route",
+    "label": "Day 5｜【PoliDash】選挙ポスター掲示板の最短ルート自動化",
+    "sent_at": "2026-12-31T12:05:13.002089+09:00",
+    "parent_weight": 274
   }
 ]
