@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-052",
+    "title": "初めての「選挙運動費用収支報告書」の作り方｜領収書管理・出納責任者の実務と提出期限ミスを防ぐコツ",
+    "slug": "election-income-expense-report-accounting-basics",
+    "category": "選挙",
+    "lead": "当選・落選にかかわらず全候補者に提出義務がある「選挙運動費用収支報告書」。出納責任者の選任、選挙運動費用の法定上限額、領収書が必須になる金額ライン、15日以内の提出期限を守る実務管理術を解説します。",
+    "polidash_note": "ポスター印刷・貼付に関わる経費も見積書・領収書をきちんと分け、公費負担分と自己負担分を整理しましょう。",
+    "polistep_note": "告示日前の政治活動費と告示日後の選挙運動費を明確に区分できるよう、日々の活動記録をPoliStepで残しておくと整理が楽になります。",
+    "published_at": "2026-12-31T09:00:00+09:00",
+    "thumbnail": "/images/insight/election-filing-documents-pre-examination-checklist.jpg",
+    "static_url": "/insight/posts/election-income-expense-report-accounting-basics",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-051",
     "title": "選挙ポスター＆公式HPで損しない写真撮影ガイド｜20〜40代候補者の服装・表情・撮影費用の目安",
     "slug": "candidate-portrait-photo-shooting-and-clothing-guide",
