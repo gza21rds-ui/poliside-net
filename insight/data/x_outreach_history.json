@@ -178,5 +178,95 @@
     "name": "長野 あや子",
     "tier": "tier1_independent",
     "sent_at": "2026-12-31T12:12:35.062194+09:00"
+  },
+  {
+    "handle": "@igakento_i",
+    "name": "伊賀 けんと",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@wsn2027",
+    "name": "さいとう 渉",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@notokatsu36",
+    "name": "のと 勝也",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@sasaki_takuma_",
+    "name": "佐々木 たくま",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@YUYA_0015",
+    "name": "吉田 ゆうや",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@yuji_wtnb",
+    "name": "わたなべ 祐司",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@GotoYudai_072",
+    "name": "ごとう 優大",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@naoki_setagaya",
+    "name": "松原 なおき",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@iwasa1101",
+    "name": "岩佐 やすひろ",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@YasudaKazugogo",
+    "name": "安田 かずひろ",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@Suzuki_mitsue_",
+    "name": "鈴木 みつえ",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@Sugiura_NGY",
+    "name": "杉浦 たかし",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@nakashima_1985",
+    "name": "中嶋 真由美",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@wada_ryota2027",
+    "name": "和田 涼汰",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
+  },
+  {
+    "handle": "@take_c_hiro",
+    "name": "広瀬 たけし",
+    "tier": "tier2_party_rookie",
+    "sent_at": "2027-01-01T12:22:02.781741+09:00"
   }
 ]
