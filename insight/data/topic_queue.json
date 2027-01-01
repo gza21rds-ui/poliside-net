@@ -898,7 +898,8 @@
     "primary_product": "PoliSide",
     "aeo_question": "会社員が地方選挙への立候補を決意した際、家族への相談・職場への退職や休職の申し出、生活資金の準備はどのタイミングと手順で進めるべきですか？",
     "thumbnail": "/images/insight/balancing-day-job-and-election-preparation.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_at": "2027-01-01T09:00:00+09:00"
   },
   {
     "id": "topic-054",
