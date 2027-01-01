@@ -34,5 +34,11 @@
     "label": "Day 5｜【PoliDash】選挙ポスター掲示板の最短ルート自動化",
     "sent_at": "2026-12-31T12:05:13.002089+09:00",
     "parent_weight": 274
+  },
+  {
+    "id": "day06_polireport_launch",
+    "label": "Day 6｜【PoliReport】領収書AI自動仕分け＆様式第14号出力",
+    "sent_at": "2027-01-01T12:15:46.381292+09:00",
+    "parent_weight": 272
   }
 ]
