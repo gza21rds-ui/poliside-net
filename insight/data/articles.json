@@ -1,5 +1,19 @@
 [
   {
+    "id": "topic-054",
+    "title": "初めての街頭演説・駅頭スピーチ「3分構成テンプレート」｜足を止めてもらう話し方と機材チェックリスト",
+    "slug": "street-speech-script-3-minute-structure-for-beginners",
+    "category": "発信",
+    "lead": "初めて駅前に立つ新人候補者のための「3分スピーチ構成テンプレート」を公開。通勤客が通り過ぎる10秒で記憶に残る話し方、最低限揃えるべきマイク・のぼり機材一式、道路使用許可など法的ルールまで網羅しました。",
+    "polidash_note": "告示日以降の街頭演説やポスター貼付と並行して、陣営全体の動きをPoliDash等で効率化しましょう。",
+    "polistep_note": "いつ・どの駅で・何分立ったかをPoliStepに記録し続けると、反応が良かった時間帯や場所がデータで見えてきます。",
+    "published_at": "2027-01-02T09:00:00+09:00",
+    "thumbnail": "/images/insight/morning-station-speech-tips-for-beginners.jpg",
+    "static_url": "/insight/posts/street-speech-script-3-minute-structure-for-beginners",
+    "primary_product": "PoliSide",
+    "published": true
+  },
+  {
     "id": "topic-053",
     "title": "立候補を決意したら最初にやるべき「家族・職場への相談」の進め方｜退職タイミングと生活資金の現実ライン",
     "slug": "family-and-workplace-conversation-before-running-for-office",
