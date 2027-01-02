@@ -40,5 +40,11 @@
     "label": "Day 6｜【PoliReport】領収書AI自動仕分け＆様式第14号出力",
     "sent_at": "2027-01-01T12:15:46.381292+09:00",
     "parent_weight": 272
+  },
+  {
+    "id": "day07_poliside_zero_yen",
+    "label": "Day 7｜【PoliSide】先着10名・初期HP制作0円モニター",
+    "sent_at": "2027-01-02T11:56:03.543369+09:00",
+    "parent_weight": 255
   }
 ]
